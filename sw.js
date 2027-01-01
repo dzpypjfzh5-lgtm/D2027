@@ -1,6 +1,7 @@
 /* D2027 Service Worker: caches the entire PWA for full offline play.
-   Uses a dedicated d2027- cache prefix so it never collides with other apps on github.io. */
-const CACHE = 'd2027-v3';
+   Uses a dedicated d2027- cache prefix so it never collides with other apps on github.io.
+   Assets are served cache-first, so bump CACHE whenever any file below changes or players keep the old version. */
+const CACHE = 'd2027-v4';
 const FILES = [
   './',
   'index.html',
@@ -35,8 +36,9 @@ const FILES = [
   'data/quotes.js'
 ];
 
+// cache: 'reload' skips the browser's HTTP cache, so a new version never stores stale files.
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
@@ -51,14 +53,18 @@ self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const u = new URL(e.request.url);
   if (u.origin !== location.origin) return;
-  const req = e.request.mode === 'navigate' ? new Request(new URL('./', self.registration.scope)) : e.request;
-  e.respondWith(
-    caches.match(req).then(hit => hit || fetch(e.request).then(res => {
-      if (res.ok && res.type === 'basic') {
-        const copy = res.clone();
-        caches.open(CACHE).then(c => c.put(req, copy));
-      }
+  const nav = e.request.mode === 'navigate';
+  e.respondWith(caches.open(CACHE).then(async c => {
+    const shell = () => c.match(new URL('./', self.registration.scope));
+    const hit = await (nav ? shell() : c.match(e.request));
+    if (hit) return hit;
+    try {
+      const res = await fetch(e.request);
+      if (!nav && res.ok && res.type === 'basic') e.waitUntil(c.put(e.request, res.clone()));
       return res;
-    }).catch(() => caches.match(new URL('./', self.registration.scope))))
-  );
+    } catch (_) {
+      // Only a page load may fall back to the HTML shell; a script must fail so the game can offer a retry.
+      return (nav && await shell()) || Response.error();
+    }
+  }));
 });

@@ -37,6 +37,7 @@ Data validation & automated Playwright tests:
 ```bash
 node tests/validate-data.js
 python3 tests/play.py
+python3 tests/regressions.py
 ```
 
 ## Licence & Attribution

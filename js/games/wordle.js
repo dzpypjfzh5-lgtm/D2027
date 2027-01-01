@@ -35,7 +35,7 @@
     for (const t of tiers) { pool = open.filter(t); if (pool.length) break; }
     if (!pool.length) pool = L.filter(l => l.id !== after && fits(l) && (!catId || l.cat.id === catId));
     const pick = pool[Math.floor(Math.random() * pool.length)];
-    if (!fits(pick)) D20.toast('You’ve solved every ' + n + '-letter word' + (catId ? ' in this season' : ''));
+    if (!fits(pick)) D20.toast('No other unsolved ' + n + '-letter words' + (catId ? ' in this season' : ''));
     if (s.state[pick.id] && s.state[pick.id].over) D20.putSave('wordle', x => { delete x.state[pick.id]; });
     return pick;
   }
@@ -50,7 +50,7 @@
   D20.register({
     id: 'wordle', day: 1, name: 'Roll for Word', nyt: 'in the manner of Wordle',
     tag: 'One Dimension 20 word, a handful of guesses', color: '#6d28d9', print: ['d20', 'buzzer'],
-    unit: 'Word', files: ['data/wordle.js'], total: D20_DATA.counts.wordle, levels, next,
+    unit: 'Word', plural: 'words', files: ['data/wordle.js'], total: D20_DATA.counts.wordle, levels, next,
     skip: (l, s) => !s.state[l.id] && !!len() && l.w.length !== len(),
     get help() {
       const hc = D20.settings.contrast;
@@ -170,7 +170,8 @@
         D20.toast('Letter ' + (S.hint + 1) + ' is ' + target[S.hint]);
       }
       function key(k) {
-        if (S.over || busy) return;
+        if (S.over) return false;
+        if (busy) return;
         const r = rows[S.g.length].el;
         if (k === 'BACK') cur = cur.slice(0, -1);
         else if (k === 'ENTER') {

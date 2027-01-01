@@ -1,4 +1,4 @@
-/* D2027: Dimension 20 & Dropout puzzle shell shared by all seven games. Zero build step, offline-first PWA. */
+/* D2027: Dimension 20 & Dropout puzzle shell shared by all eight games. Zero build step, offline-first PWA. */
 (function () {
   'use strict';
   const D20 = window.D20 = { games: [], byId: {} };
@@ -162,7 +162,8 @@
     }
     try { await navigator.clipboard.writeText(full); D20.toast('Copied to clipboard'); return; } catch (_) {}
     const ta = el('textarea', { readonly: true, style: 'position:fixed;left:-999px' }); ta.value = full; document.body.append(ta); ta.select();
-    try { document.execCommand('copy'); D20.toast('Copied to clipboard'); } catch (_) { D20.toast('Couldn’t copy that'); } ta.remove();
+    let copied = false; try { copied = document.execCommand('copy'); } catch (_) {}
+    ta.remove(); D20.toast(copied ? 'Copied to clipboard' : 'Couldn’t copy that');
   };
 
   // ---------- Celebration burst ----------
@@ -277,10 +278,12 @@
           else if (secs) { note = p.t ? (secs < p.t ? 'New best time' : 'Best ' + D20.fmt(p.t)) : ''; rec.t = p.t ? Math.min(p.t, secs) : secs; }
           rec.at = rec.at || Date.now(); s.done[level.id] = rec;
         });
+        let auto = 0;
         const show = () => {
+          clearTimeout(auto);
           const sheet = D20.sheet(r.title, [
             r.stars ? el('div.star-line', { html: STAR(r.stars) }) : null,
-            allDone() ? el('p.time-line', { text: 'Natural 20! All ' + levelsOf(def).length + ' seasons finished.' }) : null,
+            r.won !== false && allDone() ? el('p.time-line', { text: 'Natural 20! All ' + levelsOf(def).length + ' ' + (def.plural || 'seasons') + ' finished.' }) : null,
             r.body || null,
             secs ? el('p.time-line', { text: 'Time ' + D20.fmt(secs) + (note ? ' · ' + note : '') }) : null,
             el('div.row-btns', {},
@@ -293,7 +296,7 @@
         };
         ctx.doneBar(show, r);
         if (r.won !== false) D20.burst();
-        setTimeout(() => { if (current === me) show(); }, D20.reduced() ? 100 : r.delay == null ? 700 : r.delay);
+        auto = setTimeout(() => { if (current === me) show(); }, D20.reduced() ? 100 : r.delay == null ? 700 : r.delay);
       },
       doneBar(show, r) {
         if (me.timer) me.timer.stop();
@@ -372,7 +375,7 @@
       choice('Dome sparkles', 'Ambient floating light motes on the front page.', 'sparkles', [[false, 'Off'], [true, 'On']]),
       choice('High contrast', 'Orange and blue instead of green and gold in Roll for Word.', 'contrast', [[false, 'Off'], [true, 'On']]),
       el('p.muted', { text: STORAGE_OK ? 'Progress is saved locally in this browser on this device. Add D2027 to your home screen to play offline.' : 'This browser is refusing to save anything, so progress will be lost when the page closes.' }),
-      el('button.btn.ghost.danger', { text: 'Erase all progress', onclick: () => D20.confirm('Erase everything?', 'Every finished season and board in progress will be cleared. This can’t be undone.', 'Erase it', () => { D20.games.forEach(g => store.del('g:' + g.id)); store.del('lastGame'); hubY = 0; D20.closeSheets(); if (location.hash === '#/' || !location.hash) hub(); else location.hash = '#/'; D20.toast('Fresh character sheet'); }) })
+      el('button.btn.ghost.danger', { text: 'Erase all progress', onclick: () => D20.confirm('Erase everything?', 'Every finished season and board in progress will be cleared. This can’t be undone.', 'Erase it', () => { unmount(); D20.games.forEach(g => store.del('g:' + g.id)); store.del('lastGame'); hubY = 0; if (location.hash === '#/' || !location.hash) hub(); else location.hash = '#/'; D20.toast('Fresh character sheet'); }) })
     ]);
   }
 
@@ -415,7 +418,7 @@
     const die = '<g transform="translate(200 84)">'
       + '<polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="' + (isDrop ? '#2d2308' : '#2e1065') + '" stroke="' + (all ? '#fee123' : isDrop ? '#fee123' : '#c084fc') + '" stroke-width="3"/>'
       + '<polygon points="0,-38 34,20 -34,20" fill="' + (all ? '#ca8a04' : isDrop ? '#b45309' : '#6d28d9') + '" stroke="#fde047" stroke-width="2"/>'
-      + '<path d="M0-54v16M47-27l-13 47M-47-27l13 47M0 54l34-34M0 54-34 20M47-27 0-38-47-27" stroke="#fde047" stroke-width="1.3" opacity=".75"/>'
+      + '<path d="M0-54v16M47-27l-13 47M-47-27l13 47M0 54l34-34M0 54-34 20M47-27 0-38-47-27" fill="none" stroke="#fde047" stroke-width="1.3" opacity=".75"/>'
       + '<text x="0" y="12" text-anchor="middle" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="26" fill="' + (all ? '#fffbeb' : '#fff') + '">20</text>'
       + '</g>';
 
@@ -547,11 +550,15 @@
     }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (!current || !current.game || !current.game.onKey) return;
-    let k = e.key;
+    let k = e.key; const focus = document.activeElement, native = tabbed && focus && /^(BUTTON|A)$/.test(focus.tagName);
     if (/^[a-z]$/i.test(k)) k = k.toUpperCase();
     else if (k === 'Backspace' || k === 'Delete') k = 'BACK';
-    else if (k === 'Enter') { if (tabbed && document.activeElement && /^(BUTTON|A)$/.test(document.activeElement.tagName)) return; k = 'ENTER'; }
-    if (current.game.onKey(k, e) !== false && (k === ' ' || k.slice(0, 5) === 'Arrow' || k === 'BACK' || k === 'ENTER' || k === 'Tab')) e.preventDefault();
+    else if (k === 'Enter') { if (native) return; k = 'ENTER'; }
+    else if (k === ' ' && native) return;
+    const handled = current.game.onKey(k, e) !== false;
+    // A game that uses Tab itself (the crosswords) leaves focus where it was, so Enter and Space stay with the game.
+    if (k === 'Tab' && handled && document.activeElement === focus) tabbed = false;
+    if (handled && (k === ' ' || k.slice(0, 5) === 'Arrow' || k === 'BACK' || k === 'ENTER' || k === 'Tab')) e.preventDefault();
   });
 
   D20.start = function () {

@@ -11,6 +11,6 @@
   </g>
   <polygon points="256,64 424,160 424,352 256,448 88,352 88,160" fill="#6d28d9" stroke="#fee123" stroke-width="14" stroke-linejoin="round"/>
   <polygon points="256,120 374,332 138,332" fill="#8b5cf6" stroke="#fde047" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M256 64v56M424 160l-50 172M88 160l50 172M256 448l118-116M256 448 138 332M424 160 256 120 88 160" stroke="#fde047" stroke-width="7" opacity=".82"/>
+  <path d="M256 64v56M424 160l-50 172M88 160l50 172M256 448l118-116M256 448 138 332M424 160 256 120 88 160" fill="none" stroke="#fde047" stroke-width="7" opacity=".82"/>
   <text x="256" y="294" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="112" fill="#ffffff">20</text>
 </svg>

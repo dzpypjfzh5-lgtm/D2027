@@ -40,7 +40,8 @@
         wrap.innerHTML = '';
         wrap.append(el('div.qt-card', {},
           el('span.qt-kicker', { text: ctx.level.icon + ' ' + ctx.level.name + ' · QUOTE ' + (idx + 1) + ' OF ' + Q.length }),
-          el('blockquote.qt-line', { text: '“' + D20.typo(q.q) + '”' })));
+          // Lines carry their own outer quotation marks, so any quotes inside them become single. Clues are questions, not speech.
+          el('blockquote.qt-line', { text: '“' + D20.typo(q.q).replace(/“/g, '‘').replace(/”/g, '’') + '”' })));
 
         const opts = el('div.um-opts', {}, q.opts.map((opt, oi) => {
           let cls = '';

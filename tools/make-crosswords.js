@@ -267,6 +267,7 @@ function generateSuite(mode) {
   const out = [];
   const globalUseCount = {};
   const clueUseCount = {};
+  const past = [];
   const startTime = Date.now();
 
   for (let si = 0; si < SEASONS.length; si++) {
@@ -316,6 +317,8 @@ function generateSuite(mode) {
 
       const f = fillGrid(m, n, idx, budget, force);
       if (!f) continue;
+      // Skip a fill that is mostly the same words as an earlier puzzle in this suite.
+      if (past.some(ws => f.words.filter(w => ws.has(w)).length * 2 >= f.words.length)) continue;
 
       const sHits = f.words.filter(w => sw.has(w)).length;
       const dHits = f.words.filter(w => ALL_D20.has(w)).length;
@@ -330,6 +333,7 @@ function generateSuite(mode) {
     }
 
     if (!best) throw new Error(`Failed to generate ${mode} for ${s.id}`);
+    past.push(new Set(best.f.words));
     best.f.words.forEach(w => { globalUseCount[w] = (globalUseCount[w] || 0) + 1; });
     const puz = serializePuzzle(s, n, best.mask, best.f, clueUseCount);
     out.push(puz);

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Static validation suite for D2027: verifies all 7 puzzle datasets, 25 season IDs,
+/* Static validation suite for D2027: verifies all 8 puzzle datasets, 25 season IDs,
    crossword connectivity/clues/enumerations, Strands grids, Box of Doom solutions,
    Um Actually answer bounds, SW file list, and zero nycrimesmas storage/cache leakage. */
 'use strict';
@@ -81,6 +81,7 @@ function checkCrosswords(name, expectedSize) {
   const arr = D[name];
   checkSeasonAlign(name, arr);
   let totalClues = 0;
+  const wordSets = [];
   arr.forEach(p => {
     if (p.w !== expectedSize || p.h !== expectedSize) fail(`${name} ${p.id}: expected ${expectedSize}x${expectedSize}`);
     if (p.g.length !== p.w * p.h) fail(`${name} ${p.id}: grid length mismatch`);
@@ -128,6 +129,11 @@ function checkCrosswords(name, expectedSize) {
     }
     if (slotA !== p.a.length) fail(`${name} ${p.id}: across clue count ${p.a.length} != ${slotA}`);
     if (slotD !== p.d.length) fail(`${name} ${p.id}: down clue count ${p.d.length} != ${slotD}`);
+    wordSets.forEach(o => {
+      const shared = [...seen].filter(w => o.words.has(w));
+      if (shared.length * 2 >= seen.size) fail(`${name} ${p.id}: near-duplicate of ${o.id} (shares ${shared.length}/${seen.size} words)`);
+    });
+    wordSets.push({ id: p.id, words: seen });
   });
   ok(`${name}: ${arr.length} ${expectedSize}x${expectedSize} grids, ${totalClues} verified clues`);
 }
@@ -208,13 +214,48 @@ D.quotes.forEach(d => {
 });
 ok(`Quote the Dome: ${D.quotes.length} decks, ${totalQuotes} iconic quotes`);
 
+// Who plays whom, for the seasons where this deck once had it wrong. Checks both 'Character (Actor)' and 'Actor (Character)'.
+const CAST = {
+  shriek: { 'Megan': 'Ally Beardsley', 'Tuti': 'Lily Du', 'Seven': 'Dani Fernandez', 'Terry': 'Ify Nwadiwe' },
+  coffin: { 'Wetzel': 'Carlos Luna', 'Aleksandr': 'Izzy Roland', 'Squing': 'Zac Oyama', 'May Wong': 'Erika Ishii' },
+  mentopolis: { 'Imelda': 'Siobhan Thompson', 'Anastasia': 'Danielle Radford', 'The Fix': 'Hank Green', 'Hunch': 'Mike Trapp', 'Conrad': 'Alex Song-Xia', 'Dan Fucks': 'Freddie Wong' },
+  gladlands: { 'Quinn': 'Ally Beardsley', 'Tess': 'Kimia Behpoornia', 'Poppy': 'Oscar Montoya', 'Herbie': 'Oscar Montoya', 'Kokomo': 'Jacob Wysocki', 'Connor Kawasaki': 'Zac Oyama', 'Hugi': 'Vic Michaelis' },
+  toylight: { 'Cutie Pie': 'Emily Axford', 'Calypso': 'Ally Beardsley', 'Constance': 'Siobhan Thompson', 'Baba': 'Siobhan Thompson', 'Wyon': 'Lou Wilson', 'Pimploe': 'Lou Wilson', 'Tinsley': 'Zac Oyama', 'Clyde': 'Brian Murphy' },
+  dadq: { 'Gertrude': 'Bob the Drag Queen', 'Princess': 'Alaska Thunderfuck', 'Twyla': 'Jujubee', 'Troyánn': 'Monét X Change' },
+  acofaf: { 'Rue': 'Oscar Montoya', 'BINX': 'Surena Marie', 'Gwyndolin': 'Surena Marie', 'Prince Andhera': 'Omar Najam' }
+};
+let castChecked = 0;
+// "Drago & Wetzel (Jasmine Bhullar & Carlos Luna)" is checked as two people.
+const people = o => {
+  const m = o.match(/^(.+?) \((.+)\)$/); if (!m) return [o];
+  const a = m[1].split(' & '), b = m[2].split(' & ');
+  return a.length > 1 && a.length === b.length ? a.map((x, i) => `${x} (${b[i]})`) : [o];
+};
+D.quotes.forEach(d => d.q.forEach((q, qi) => q.opts.flatMap(people).forEach(o => {
+  const m = o.match(/^(.+?) \((.+)\)$/), cast = CAST[d.id]; if (!m || !cast) return;
+  for (const c in cast) {
+    const [who, as] = m[1].startsWith(c) ? [m[2], m[1]] : m[2].startsWith(c) ? [m[1], m[2]] : [];
+    if (!who) continue;
+    castChecked++; if (who !== cast[c]) fail(`quotes ${d.id} q${qi}: "${o}", but ${cast[c]} plays ${as}`);
+  }
+})));
+ok(`Quote the Dome casting: ${castChecked} options agree with the cast list`);
+
+// The right answer must not stand out by its shape: chance is about 31 of 125, and it was 115 before the options were rewritten.
+const longest = D.umactually.reduce((n, d) => n + d.q.filter(q => q.opts[q.a].length >= Math.max(...q.opts.map(o => o.length))).length, 0);
+if (longest > totalUm * 0.36) fail(`Um, Actually: the correct option is the longest in ${longest} of ${totalUm} questions, which gives the answer away`);
+D.umactually.forEach(d => d.q.forEach((q, qi) => q.opts.forEach(o => {
+  if (/\(|!$/.test(o)) fail(`umactually ${d.id} q${qi}: "${o}" has brackets or a closing "!"; move the extra detail to why`);
+})));
+ok(`Um, Actually options: the correct one is longest in ${longest} of ${totalUm}, with no brackets or closing exclamation marks`);
+
 // 9. Index counts match
 const C = D.counts;
 if (C.wordle !== totalW || C.mini !== 25 || C.dome !== 25 || C.boxofdoom !== 25 || C.bonds !== 25 || C.strands !== 25 || C.umactually !== 25 || C.umquestions !== totalUm || C.quotes !== 25 || C.quotecount !== totalQuotes) {
   fail(`data/index.js counts mismatch: ${JSON.stringify(C)}`);
 } else ok(`data/index.js counts match (${JSON.stringify(C)})`);
 
-// 9. Service worker file existence & namespace isolation
+// 10. Service worker file existence & namespace isolation
 const swText = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 const filesMatch = swText.match(/const FILES = \[([\s\S]*?)\];/);
 if (!filesMatch) fail('sw.js: could not parse FILES');
@@ -224,7 +265,10 @@ else {
     if (f === './') return;
     if (!fs.existsSync(path.join(ROOT, f))) fail(`sw.js lists missing file: ${f}`);
   });
-  ok(`sw.js lists ${swFiles.length} valid cached assets`);
+  const needed = [...fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').matchAll(/(?:src|href)="([^"#:]+\.(?:js|css|png|svg|webmanifest|woff2))"/g)].map(m => m[1].replace(/^\.\//, ''))
+    .concat(fs.readdirSync(path.join(ROOT, 'data')).filter(f => f.endsWith('.js')).map(f => 'data/' + f), fs.readdirSync(path.join(ROOT, 'js/games')).map(f => 'js/games/' + f));
+  needed.forEach(f => { if (!swFiles.includes(f)) fail(`sw.js does not cache ${f}, so it will be missing offline`); });
+  ok(`sw.js lists ${swFiles.length} valid cached assets, including everything the page loads`);
 }
 if (/cm:|crimesmas-/i.test(swText + fs.readFileSync(path.join(ROOT, 'js/core.js'), 'utf8') + fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8'))) {
   fail('Found nycrimesmas cm:/crimesmas- leakage in core/index/sw!');
