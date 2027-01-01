@@ -55,7 +55,7 @@
     { id: 'bloodkeep', g: [
       { n: 'The Vile Villains', w: ['LEILAND', 'MAGGIE', 'LILITH', 'SOKHBARR'] },
       { n: 'Cast Members of Bloodkeep', w: ['MATT MERCER', 'MIKE TRAPP', 'ERIKA ISHII', 'IFY NWADIWE'] },
-      { n: 'More Party Members & Companions', w: ['EFINK', 'MARKUS', 'KRAZ-THUN', 'JOHN FEATHERS'] },
+      { n: 'More Names in the Bloodkeep', w: ['EFINK', 'MARKUS', 'ZAUL’NAZH', 'JOHN FEATHERS'] },
       { n: 'Lord of the Rings Parody Tropes', w: ['VOLCANO', 'DARK LORD', 'HALFLINGS', 'BONES'] }
     ] },
     { id: 'tiny', g: [
@@ -68,13 +68,13 @@
       { n: 'Pirates of Leviathan PCs', w: ['SUNNY', 'CHEESE', 'MYRTLE', 'MARCID'] },
       { n: 'Guest Players on Leviathan', w: ['MARISHA RAY', 'CARLOS LUNA', 'AABRIA IYENGAR', 'KRYSTINA ARIELLE'] },
       { n: 'More Pirate Crew & Titles', w: ['JACK BRAKKOW', 'BOB GAINGLYNN', 'TYPHOON', 'STORMCRANK'] },
-      { n: 'Floating City Hazards', w: ['INSURANCE', 'SHARKS', 'PLANK', 'SPYRE'] }
+      { n: 'World & Dangers of Leviathan', w: ['INSURANCE', 'SHARKS', 'PLANK', 'SPYRE'] }
     ] },
     { id: 'mice', g: [
       { n: 'Loam Hall Investigators', w: ['SYLVESTER', 'DAISY', 'LARS', 'GANGIE'] },
       { n: 'CollegeHumor / Dropout Cast Here', w: ['GRANT O’BRIEN', 'SAM REICH', 'KATIE MAROVITCH', 'REKHA SHANKAR'] },
       { n: 'Other Suspects & PCs', w: ['BUCKSTER $ BOYD', 'VICAR PRESCOTT', 'SQUIRE BADGER', 'COTTONBOTTOM'] },
-      { n: 'Animal Species at the Table', w: ['FOX', 'SKUNK', 'BULLFROG', 'GECKO'] }
+      { n: 'Animal Species at the Table', w: ['FOX', 'RACCOON', 'WEASEL', 'PECCARY'] }
     ] },
     { id: 'mismag', g: [
       { n: 'The Pilot Program Four', w: ['EVAN KELMP', 'WHITNEY JAMMER', 'DREAM', 'SAM BLACK'] },
@@ -83,21 +83,21 @@
       { n: 'Iconic Season 1 & 2 Bits', w: ['EAT TRASH', 'KIDS ON BROOMS', 'CODE CRIMSON', 'BIRD FACTS'] }
     ] },
     { id: 'seven', g: [
-      { n: 'The Seven Maidens (Part 1)', w: ['ANTIOPE', 'KATJA', 'PENNY', 'DANIELLE'] },
-      { n: 'The Seven Maidens (Part 2)', w: ['OSTENTATIA', 'SAM NIGHTINGALE', 'ZELDA', 'HORSE GIRLS'] },
+      { n: 'Members of the Seven Maidens', w: ['ANTIOPE', 'KATJA', 'PENNY', 'DANIELLE'] },
+      { n: 'More Maidens (& Their Vibe)', w: ['OSTENTATIA', 'SAM NIGHTINGALE', 'ZELDA', 'HORSE GIRLS'] },
       { n: 'Cast of The Seven', w: ['IZZY ROLAND', 'BECCA SCOTT', 'PERSEPHONE', 'REKHA SHANKAR'] },
       { n: 'Spyre & Senior Year Elements', w: ['AGUEFORT', 'TALESPIRE', 'BELLES', 'GRADUATION'] }
     ] },
     { id: 'shriek', g: [
       { n: 'Bram University Seniors', w: ['TERRY TALBO', 'MEGAN MIRROR', 'TUTI IV', 'SEVEN'] },
-      { n: 'Horror Parentage', w: ['WEREWOLF', 'BLOODY MARY', 'MUMMY', 'RING GHOST'] },
-      { n: 'Cast & GM of Shriek Week', w: ['IFY NWADIWE', 'ALLY BEARDSLEY', 'LILY DU', 'DANI FERNANDEZ'] },
-      { n: 'Monster College Life', w: ['DATING SIM', 'MYTHIC SYSTEM', 'BRAM U', 'GABE HICKS'] }
+      { n: 'What the Seniors Are', w: ['WEREWOLF', 'GHOST', 'MUMMY', 'VAMPIRE'] },
+      { n: 'Cast of Shriek Week', w: ['IFY NWADIWE', 'ALLY BEARDSLEY', 'LILY DU', 'DANI FERNANDEZ'] },
+      { n: 'Monster College Life', w: ['DATING SIM', 'MYTHIC SYSTEM', 'BRAM U', 'CLUB FAIR'] }
     ] },
     { id: 'coffin', g: [
       { n: 'Dracula’s Road-Trip Entourage', w: ['SQUING', 'WETZEL', 'MAY WONG', 'ALEKSANDR'] },
       { n: 'Cast & GM of Coffin Run', w: ['JASMINE BHULLAR', 'ZAC OYAMA', 'IZZY ROLAND', 'ERIKA ISHII'] },
-      { n: 'Running Gags & Traits', w: ['EATS LETTERS', 'CAN’T READ', 'DRACULA', 'TRANSYLVANIA'] },
+      { n: 'Running Gags & Traits', w: ['EATS LETTERS', 'CAN’T READ', 'CAT SCAN', 'MIRROR TALKS'] },
       { n: 'Vampire Road-Trip Essentials', w: ['COFFIN', 'CARRIAGE', 'SUNLIGHT', 'STAKE'] }
     ] },
     { id: 'acofaf', g: [
@@ -109,20 +109,20 @@
     { id: 'ravening', g: [
       { n: 'The Ravening War Party', w: ['DELISSANDRO', 'RAPHANIEL', 'KARNA', 'COLIN'] },
       { n: 'Cast & Guest DM', w: ['MATT MERCER', 'ANJALI BHIMANI', 'LOU WILSON', 'ZAC OYAMA'] },
-      { n: 'Food Identities of the PCs', w: ['PROVOLONE', 'RADISH', 'MEAT LANDS', 'PEACH'] },
+      { n: 'Food Identities of the PCs', w: ['PROVOLONE', 'RADISH', 'MEAT LANDS', 'MANGO'] },
       { n: 'Calorum Prequel Staples', w: ['LADY AMANGEAUX', 'TWENTY YEARS', 'COMIDA', 'BULB'] }
     ] },
     { id: 'dadq', g: [
       { n: 'The Questing Queens', w: ['GERTRUDE', 'TWYLA', 'PRINCESS', 'TROYÁNN'] },
       { n: 'RuPaul’s Drag Race Cast', w: ['BOB', 'JUJUBEE', 'ALASKA', 'MONÉT'] },
-      { n: 'Character Ancestries & Classes', w: ['ORC BARBARIAN', 'FAIRY RANGER', 'IMMORTAL WITCH', 'MERMAID ROGUE'] },
+      { n: 'Character Ancestries & Classes', w: ['ORC BARBARIAN', 'FAIRY RANGER', 'TIEFLING SORCERER', 'MERFOLK ARCHER'] },
       { n: 'Iconic Queens Lore', w: ['PINK SKIRT', 'UNDERWORLD', 'VENOMLANDS', 'FOEHAMMER'] }
     ] },
     { id: 'mentopolis', g: [
-      { n: 'Prefrontal PIs', w: ['HUNCH CURIO', 'IMELDA PULSE', 'CONRAD SCHINTZ', 'THE FIX'] },
+      { n: 'PIs Whose Concepts Are on the Board', w: ['HUNCH CURIO', 'IMELDA PULSE', 'CONRAD SCHINTZ', 'THE FIX'] },
       { n: 'More Brain Citizens', w: ['ANASTASIA', 'DAN FUCKS', 'STACY FAKENAME', 'DON AVARICCI'] },
       { n: 'Cast of Mentopolis', w: ['HANK GREEN', 'FREDDIE WONG', 'MIKE TRAPP', 'ALEX SONG-XIA'] },
-      { n: 'Inside Elias Hodge’s Mind', w: ['CURIOSITY', 'HYPERFIXATION', 'CONSCIENCE', 'IMPULSE'] }
+      { n: 'What Those PIs Personify', w: ['CURIOSITY', 'HYPERFIXATION', 'CONSCIENCE', 'IMPULSE'] }
     ] },
     { id: 'burrow', g: [
       { n: 'The Stoat Family (Part 1)', w: ['TULA', 'VIOLA', 'THORN VALE', 'AVA'] },

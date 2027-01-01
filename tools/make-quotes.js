@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const SEASONS = require('../data/seasons');
 
-// Format per item: { q, opts: [correct, d1, d2, d3], ctx } — options get deterministically shuffled on build!
+// Format per item: { q, opts: [correct, d1, d2, d3], ctx } (add clue: true when q is a question, not a spoken line) — options get deterministically shuffled on build!
 const RAW = {
   fh: [
     {
@@ -79,7 +79,7 @@ const RAW = {
     },
     {
       q: 'You lied!!',
-      opts: ['Amethar Rocks (Lou Wilson)', 'Jet Rocks (Emily Axford)', 'Ruby Rocks (Siobhan Thompson)', 'Sacharina Frostwhip (Emily Axford)'],
+      opts: ['Amethar Rocks (Lou Wilson)', 'Jet Rocks (Emily Axford)', 'Ruby Rocks (Siobhan Thompson)', 'Saccharina Frostwhip (Emily Axford)'],
       ctx: 'Lou Wilson’s thunderous, iconic reaction as King Amethar after Calroy Cruller’s jaw-dropping betrayal.'
     },
     {
@@ -199,7 +199,7 @@ const RAW = {
   toylight: [
     {
       q: 'Well, no, that depends on a number of factors — yeah, a lot of you will die. I’m going to be honest, you’re going to all have to fight.',
-      opts: ['The Intrepid Heroes briefing the nursery toys', 'Miss Adelaide (Brennan Lee Mulligan)', 'The Underlord (Brennan Lee Mulligan)', 'Baba the Bear (Emily Axford)'],
+      opts: ['The Intrepid Heroes briefing the nursery toys', 'Miss Adelaide (Brennan Lee Mulligan)', 'The Underlord (Brennan Lee Mulligan)', 'Baba the Bear (Siobhan Thompson)'],
       ctx: 'Zero sugar-coating in Toylight’s premiere “Sing A Song of Six” when the tiny nursery toys nervously ask if they’ll all be okay!'
     },
     {
@@ -209,7 +209,7 @@ const RAW = {
     },
     {
       q: 'I think if you’re the healers, though, don’t run into battle! — “Well, we drew lots to see who would work where.”',
-      opts: ['The nursery toy militia (Brennan Lee Mulligan)', 'Calypso the Kewpie Doll (Emily Axford)', 'Constance (Siobhan Thompson)', 'Cutie Pie (Ally Beardsley)'],
+      opts: ['The nursery toy militia (Brennan Lee Mulligan)', 'Cutie Pie the Kewpie Doll (Emily Axford)', 'Constance (Siobhan Thompson)', 'Calypso (Ally Beardsley)'],
       ctx: 'Toylight’s hilarious Episode 1 logistics crisis: Adelaide’s nursery toys assigned battlefield medics completely at random.'
     },
     {
@@ -219,7 +219,7 @@ const RAW = {
     },
     {
       q: 'We’ll go talk to Blue Henry instead of asking everybody else — thank you so much.',
-      opts: ['The Toylight Party (Episode 1)', 'Baba the Bear (Emily Axford)', 'Pimploe (Zac Oyama)', 'The Tea Candle Knight (Brennan Lee Mulligan)'],
+      opts: ['The Toylight Party (Episode 1)', 'Baba the Bear (Siobhan Thompson)', 'Pimploe (Lou Wilson)', 'The Tea Candle Knight (Brennan Lee Mulligan)'],
       ctx: 'Trying to keep nursery morale intact while tracking down Blue Henry from Miss Adelaide’s bedside table.'
     }
   ],
@@ -246,7 +246,7 @@ const RAW = {
     },
     {
       q: '…Okay, well. Looks like I made the right move.',
-      opts: ['John Feathers the bribed Eagle (Brennan Lee Mulligan)', 'Olag the Orc (Brennan Lee Mulligan)', 'Zaul’nazh (Brennan Lee Mulligan)', 'Kraz-Thun (Brennan Lee Mulligan)'],
+      opts: ['John Feathers the bribed Eagle (Brennan Lee Mulligan)', 'Olag the Orc (Brennan Lee Mulligan)', 'Zaul’nazh (Brennan Lee Mulligan)', 'Hamhead (Brennan Lee Mulligan)'],
       ctx: 'After Markus bribes a noble Tolkien-style eagle into switching to the evil side and it witnesses the villains’ volcanic carnage.'
     }
   ],
@@ -318,7 +318,7 @@ const RAW = {
     {
       q: 'We are free from the police, free from the bad guys, and this little piggy’s going wee-wee-wee all the way home… Two thoughts occurred to me and I’m sticking this out because justice is at hand!',
       opts: ['Buckster $ Boyd (Sam Reich)', 'Sylvester Cross (Grant O’Brien)', 'Lars Vandenchomp (Ally Beardsley)', 'Gangie Green (Katie Marovitch)'],
-      ctx: 'Sam Reich’s billionaire hog instantly reversing course the second Brennan reminds him of the murder contract still hanging over his head.'
+      ctx: 'Sam Reich’s oil-baron peccary instantly reversing course the second Brennan reminds him of the murder contract still hanging over his head.'
     },
     {
       q: 'I am a very modern, spirited, progressive woman — and I’m also 6’8”, so let’s just break their skulls.',
@@ -388,44 +388,46 @@ const RAW = {
   shriek: [
     {
       q: 'The rocks can’t hurt my body — I’m a werewolf!',
-      opts: ['Terry Talbo (Ify Nwadiwe)', 'Megan Mirror (Lily Du)', 'Tuti IV (Dani Fernandez)', 'Seven (Ally Beardsley)'],
+      opts: ['Terry Talbo (Ify Nwadiwe)', 'Megan Mirror (Ally Beardsley)', 'Tuti IV (Lily Du)', 'Seven (Dani Fernandez)'],
       ctx: 'Classic monster-college bravado at Bram University where dating-sim charisma matters as much as monster parentage.'
     },
     {
-      q: 'Look, my mom is literally Bloody Mary — mirrors are kind of a family thing.',
-      opts: ['Megan Mirror (Lily Du)', 'Seven (Ally Beardsley)', 'Tuti IV (Dani Fernandez)', 'Terry Talbo (Ify Nwadiwe)'],
-      ctx: 'Lily Du leaning all the way into Bram University’s iconic horror-legacy social scene.'
+      clue: true,
+      q: 'Which Bram University senior is a ghost, a psychology major, and the Ring Ghost’s sister?',
+      opts: ['Megan Mirror (Ally Beardsley)', 'Seven (Dani Fernandez)', 'Tuti IV (Lily Du)', 'Terry Talbo (Ify Nwadiwe)'],
+      ctx: 'Megan Mirror, Ally Beardsley’s ghost student at Bram University.'
     },
     {
       q: 'I’m an ancient mummy princess trying to survive senior year and a campus mystery.',
-      opts: ['Tuti IV (Dani Fernandez)', 'Megan Mirror (Lily Du)', 'Seven (Ally Beardsley)', 'Terry Talbo (Ify Nwadiwe)'],
-      ctx: 'Dani Fernandez bringing royal undead glamour to Gabe Hicks’s Mythic-system monster dating sim.'
+      opts: ['Tuti IV (Lily Du)', 'Megan Mirror (Ally Beardsley)', 'Seven (Dani Fernandez)', 'Terry Talbo (Ify Nwadiwe)'],
+      ctx: 'Lily Du bringing royal undead glamour to Gabe Hicks’s Mythic-system monster dating sim.'
     },
     {
-      q: 'Crawling out of a haunted TV screen is honestly great cardio.',
-      opts: ['Seven (Ally Beardsley)', 'Megan Mirror (Lily Du)', 'Terry Talbo (Ify Nwadiwe)', 'Tuti IV (Dani Fernandez)'],
-      ctx: 'Ally Beardsley’s Ring-ghost senior Seven navigating college crushes and eldritch campus drama.'
+      clue: true,
+      q: 'Which Bram University senior is a vampire, an accounting major, and the daughter of The Count?',
+      opts: ['Seven (Dani Fernandez)', 'Megan Mirror (Ally Beardsley)', 'Terry Talbo (Ify Nwadiwe)', 'Tuti IV (Lily Du)'],
+      ctx: 'Seven, Dani Fernandez’s vampire. The Count loves to count, so of course his daughter studies accounting.'
     },
     {
       q: 'Roll for… flirting? Yes, in this system, flirting is a core combat stat.',
-      opts: ['Gabe Hicks (GM)', 'Ify Nwadiwe (Terry)', 'Ally Beardsley (Seven)', 'Lily Du (Megan)'],
+      opts: ['Gabe Hicks (GM)', 'Ify Nwadiwe (Terry)', 'Dani Fernandez (Seven)', 'Ally Beardsley (Megan)'],
       ctx: 'Shriek Week’s signature twist on Dimension 20: using the Mythic system to turn senior-year monster romance into high-stakes mechanics.'
     }
   ],
   coffin: [
     {
       q: 'I’ve heard of a CAT scan, but…',
-      opts: ['Squing (Zac Oyama)', 'Wetzel (Izzy Roland)', 'May Wong (Erika Ishii)', 'Aleksandr (Carlos Luna)'],
+      opts: ['Squing (Zac Oyama)', 'Wetzel (Carlos Luna)', 'May Wong (Erika Ishii)', 'Aleksandr (Izzy Roland)'],
       ctx: 'Squing repeatedly shouting this setup mid-battle while attacking werewolves because he doesn’t actually know what a CAT scan is and hopes someone else supplies a punchline!'
     },
     {
       q: 'Hey, buddy. You’re doing good. No need to cry in the bathtub.',
-      opts: ['Wetzel (Izzy Roland)', 'Squing (Zac Oyama)', 'May Wong (Erika Ishii)', 'Dracula (Jasmine Bhullar)'],
+      opts: ['Wetzel (Carlos Luna)', 'Squing (Zac Oyama)', 'May Wong (Erika Ishii)', 'Dracula (Jasmine Bhullar)'],
       ctx: 'Wetzel giving himself an encouraging pep talk in his pocket mirror — before accidentally upsetting vampire May Wong, who has no reflection.'
     },
     {
       q: 'Welcome to the streets, fool!',
-      opts: ['Aleksandr / Carlos Luna', 'Squing (Zac Oyama)', 'Wetzel (Izzy Roland)', 'May Wong (Erika Ishii)'],
+      opts: ['Wetzel (Carlos Luna)', 'Squing (Zac Oyama)', 'Aleksandr (Izzy Roland)', 'May Wong (Erika Ishii)'],
       ctx: 'Carlos Luna’s beloved, endlessly quotable Coffin Run battle cry.'
     },
     {
@@ -435,7 +437,7 @@ const RAW = {
     },
     {
       q: 'Look, I can’t read — so obviously I’m just going to eat this letter.',
-      opts: ['Squing (Zac Oyama)', 'Wetzel (Izzy Roland)', 'May Wong (Erika Ishii)', 'Dimitri the Bat (Jasmine Bhullar)'],
+      opts: ['Squing (Zac Oyama)', 'Wetzel (Carlos Luna)', 'May Wong (Erika Ishii)', 'Dimitri the Bat (Jasmine Bhullar)'],
       ctx: 'Squing’s all-time greatest running gag across Coffin Run: whenever handed crucial written clues, he simply devours the parchment.'
     }
   ],
@@ -447,7 +449,7 @@ const RAW = {
     },
     {
       q: 'To new friendships, and getting better at a double-bladed scimitar over time!',
-      opts: ['Prince Andhera (Omar Najam)', 'Captain K.P. Hob (Brennan Lee Mulligan)', 'Lord Squak Airavis (Lou Wilson)', 'Gwyndolin Thistle-hop (Oscar Montoya)'],
+      opts: ['Prince Andhera (Omar Najam)', 'Captain K.P. Hob (Brennan Lee Mulligan)', 'Lord Squak Airavis (Lou Wilson)', 'Rue (Oscar Montoya)'],
       ctx: 'Sweet, earnest Prince Andhera raising an adorably specific toast at the Regency-era Bloom.'
     },
     {
@@ -501,8 +503,8 @@ const RAW = {
     },
     {
       q: 'Let me be clear: I am an orc barbarian in a pink skirt, and I am NOT running away.',
-      opts: ['Gertrude (Bob the Drag Queen)', 'Princess (Alaska Thunderfuck)', 'Troyánn (Monét X Change)', 'Twyla (Jujubee)'],
-      ctx: 'Bob the Drag Queen instantly becoming a natural D&D strategist while keeping Gertrude’s runway silhouette spotless.'
+      opts: ['Princess (Alaska Thunderfuck)', 'Gertrude (Bob the Drag Queen)', 'Troyánn (Monét X Change)', 'Twyla (Jujubee)'],
+      ctx: 'Alaska’s Princess Foehammer, the axe-wielding orc barbarian in the pink skirt.'
     },
     {
       q: 'Have you tried jumping in a pencil skirt?!',
@@ -510,30 +512,31 @@ const RAW = {
       ctx: 'Peak Dungeons and Drag Queens combat logic — because tactical grid movement must always account for couture.'
     },
     {
-      q: 'Wait, Brennan — you’re telling me my mermaid rogue gets Sneak Attack EVERY turn if an ally is standing right next to them?!',
+      clue: true,
+      q: 'Which of the Questing Queens is a merfolk fighter and an Arcane Archer?',
       opts: ['Troyánn (Monét X Change)', 'Princess (Alaska Thunderfuck)', 'Twyla (Jujubee)', 'Gertrude (Bob the Drag Queen)'],
-      ctx: 'Monét X Change unlocking the sacred joy of Rogue Sneak Attack dice as the Questing Queens storm the Underworld.'
+      ctx: 'Monét X Change’s Troyánn, the Questing Queens’ archer from under the sea.'
     },
     {
       q: 'My immortal witch did not leave her tower for mediocre drama — roll the dice, darling.',
-      opts: ['Princess (Alaska Thunderfuck)', 'Gertrude (Bob the Drag Queen)', 'Twyla (Jujubee)', 'Troyánn (Monét X Change)'],
-      ctx: 'Alaska bringing pure dry-deadpan glamour to the Questing Queens across both beloved seasons.'
+      opts: ['Gertrude (Bob the Drag Queen)', 'Princess (Alaska Thunderfuck)', 'Twyla (Jujubee)', 'Troyánn (Monét X Change)'],
+      ctx: 'Bob the Drag Queen’s Gertrude, the tiefling sorcerer known as the Witch of the Frostmoon.'
     }
   ],
   mentopolis: [
     {
       q: 'You think people make choices? No, people think they make choices. They think they’re going to steer right or steer left, but they didn’t build the roads. The big choices already got made for them a long time ago.',
-      opts: ['The Fix (Hank Green)', 'Hunch Curio (Mike Trapp)', 'Conrad Schintz (Alex Song-Xia)', 'Imelda Pulse (Danielle Radford)'],
+      opts: ['The Fix (Hank Green)', 'Hunch Curio (Mike Trapp)', 'Conrad Schintz (Alex Song-Xia)', 'Imelda Pulse (Siobhan Thompson)'],
       ctx: 'Hank Green dropping an unexpectedly bone-chilling noir monologue as Elias Hodge’s personification of Hyperfixation.'
     },
     {
       q: 'What are you, four separate dogs?!',
-      opts: ['Hunch Curio (Mike Trapp)', 'The Fix (Hank Green)', 'Dan Fucks (Freddie Wong)', 'Anastasia Tension (Siobhan Thompson)'],
+      opts: ['Hunch Curio (Mike Trapp)', 'The Fix (Hank Green)', 'Dan Fucks (Freddie Wong)', 'Anastasia Tension (Danielle Radford)'],
       ctx: 'Mike Trapp’s hardboiled detective Curiosity losing all noir composure in one of Mentopolis’s funniest outbursts.'
     },
     {
       q: 'Here’s a fun fact about octopuses — and why you’re about to have a very bad night.',
-      opts: ['The Fix (Hank Green)', 'Conrad Schintz (Alex Song-Xia)', 'Hunch Curio (Mike Trapp)', 'Imelda Pulse (Danielle Radford)'],
+      opts: ['The Fix (Hank Green)', 'Conrad Schintz (Alex Song-Xia)', 'Hunch Curio (Mike Trapp)', 'Imelda Pulse (Siobhan Thompson)'],
       ctx: 'Hank Green’s signature Mentopolis bit: weaponizing genuine, weirdly specific science trivia as noir mobster intimidation.'
     },
     {
@@ -543,7 +546,7 @@ const RAW = {
     },
     {
       q: 'I’m literally Elias’s Conscience — somebody has to keep this skull from catching fire!',
-      opts: ['Conrad Schintz (Alex Song-Xia)', 'Anastasia Tension (Siobhan Thompson)', 'Imelda Pulse (Danielle Radford)', 'Hunch Curio (Mike Trapp)'],
+      opts: ['Conrad Schintz (Alex Song-Xia)', 'Anastasia Tension (Danielle Radford)', 'Imelda Pulse (Siobhan Thompson)', 'Hunch Curio (Mike Trapp)'],
       ctx: 'Alex Song-Xia’s plucky newsboy-cap Conscience trying heroically to steer the Prefrontal PIs toward doing the right thing.'
     }
   ],
@@ -631,12 +634,12 @@ const RAW = {
   gladlands: [
     {
       q: 'I don’t know how to learn my way out of this, and I don’t have anything else that I know how to do.',
-      opts: ['Hugi (Vic Michaelis)', 'Poppy Persona (Oscar Montoya)', 'Kokomo (Jacob Wysocki)', 'Quinn Wedbush (Kimia Behpoornia)'],
+      opts: ['Hugi (Vic Michaelis)', 'Poppy Persona (Oscar Montoya)', 'Kokomo (Jacob Wysocki)', 'Quinn Wedbush (Ally Beardsley)'],
       ctx: 'Vic Michaelis delivering an absolute acting masterclass in Episode 5 (“A Hugi Minute”) that left Brennan weeping at the table.'
     },
     {
       q: 'You just gotta let me do me.',
-      opts: ['Connor’s Dad (Gladlands Ep. 5)', 'Kokomo (Jacob Wysocki)', 'Herbie Miggs (Ally Beardsley)', 'Poppy Persona (Oscar Montoya)'],
+      opts: ['Connor’s Dad (Gladlands Ep. 5)', 'Kokomo (Jacob Wysocki)', 'Quinn Wedbush (Ally Beardsley)', 'Poppy Persona (Oscar Montoya)'],
       ctx: 'The simultaneously hilarious and devastating Gladlands Episode 5 moment right before Connor’s dad rolls down a hill knowing he can’t get back up.'
     },
     {
@@ -646,7 +649,7 @@ const RAW = {
     },
     {
       q: 'Hold everything — I’m busting out my flute-dagger to lift the Wasteland’s spirits!',
-      opts: ['Kokomo (Jacob Wysocki)', 'Poppy Persona (Oscar Montoya)', 'Hugi (Vic Michaelis)', 'Quinn Wedbush (Kimia Behpoornia)'],
+      opts: ['Kokomo (Jacob Wysocki)', 'Poppy Persona (Oscar Montoya)', 'Hugi (Vic Michaelis)', 'Quinn Wedbush (Ally Beardsley)'],
       ctx: 'Jacob Wysocki’s joyful drifter Kokomo bringing beach-loving Good Vibes to the parched post-apocalyptic Gladlands.'
     },
     {
@@ -707,7 +710,7 @@ for (const s of SEASONS) {
     }
     const a = tagged.findIndex(x => x.ok);
     dist[a]++;
-    return { q: item.q, opts: tagged.map(x => x.text), a, ctx: item.ctx };
+    return { ...(item.clue && { clue: true }), q: item.q, opts: tagged.map(x => x.text), a, ctx: item.ctx };
   });
   out.push({ id: s.id, q: qs });
 }

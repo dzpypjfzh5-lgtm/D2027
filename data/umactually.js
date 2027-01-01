@@ -495,7 +495,7 @@
         "why": "Pure Lord of the Rings villain-workplace-comedy perfection! (Misfits and Magic is the Harry Potter parody.)"
       },
       {
-        "s": "The Vile Villains cast features Matthew Mercer as dread knight Leiland, Mike Trapp as blood-mage ranger Sokhbarr, and Amy Vorpahl as spider-lady Lilith.",
+        "s": "The Vile Villains cast features Matthew Mercer as dread knight Leiland, Mike Trapp as beast-master ranger Sokhbarr, and Amy Vorpahl as spider-lady Lilith.",
         "opts": [
           "Um, actually, Leiland is a cheerful halfling bard.",
           "Um, actually, Matthew Mercer played Sokhbarr.",
@@ -506,7 +506,7 @@
         "why": "Erika Ishii’s terrifyingly sweet spider-lady Lilith + Amy Vorpahl’s chaotic Efink Murderdeath!"
       },
       {
-        "s": "Also sitting at the Bloodkeep table are Rekha Shankar as barbarian warlord Maggie and Ify Nwadiwe as shadow monk Markus St. Vincent, led by guest Game Master Aabria Iyengar.",
+        "s": "Also sitting at the Bloodkeep table are Rekha Shankar as barbarian warlord Maggie and Ify Nwadiwe as rogue Markus St. Vincent, led by guest Game Master Aabria Iyengar.",
         "opts": [
           "Um, actually, Ify Nwadiwe wasn’t in Bloodkeep.",
           "Um, actually, Brennan Lee Mulligan DMed Escape from the Bloodkeep, not Aabria Iyengar.",
@@ -544,7 +544,7 @@
     "id": "tiny",
     "q": [
       {
-        "s": "Tiny Heist teams Brennan Lee Mulligan up with the McElroy family plus Dropout’s Lily Du as bug-folk bruiser Agnes and Jessica Ross as living calculator TI-83.",
+        "s": "Tiny Heist teams Brennan Lee Mulligan up with the McElroy family plus Dropout’s Lily Du as fairy bard Agnes and Jessica Ross as living calculator TI-83.",
         "opts": [
           "Um, actually, Lily Du plays TI-83 and Jessica Ross plays Agnes!",
           "Um, actually, TI-83 is played by Griffin McElroy.",
@@ -555,12 +555,12 @@
         "why": "Swapped! Lily Du’s deadpan living graphing calculator TI-83 and Jessica Ross’s Agnes!"
       },
       {
-        "s": "Among the McElroys in Tiny Heist, Justin McElroy plays multi-persona action figure Rick Diggins, while dad Clint McElroy plays speedy toy-car driver Car-Go Jones.",
+        "s": "Among the McElroys in Tiny Heist, Justin McElroy plays multi-persona action figure Rick Diggins, while dad Clint McElroy plays transforming toy car Car-Go Jones.",
         "opts": [
           "Um, actually, Clint McElroy did not play in Tiny Heist.",
           "Um, actually, Justin McElroy plays Bean.",
           "Um, actually, Rick Diggins is a fairy, not an action figure.",
-          "Um, actually, Clint McElroy plays dung-beetle artificer Boomer Coleoptera (Travis plays Car-Go Jones)."
+          "Um, actually, Clint McElroy plays Hercules-beetle fighter Boomer Coleoptera (Travis plays Car-Go Jones)."
         ],
         "a": 3,
         "why": "Clint plays Boomer Coleoptera, Travis plays Car-Go Jones, and Justin plays Rick Diggins (and Digginsaurus Rick!)."
@@ -569,7 +569,7 @@
         "s": "Rounding out the crew, Griffin McElroy plays Bean, a towering six-foot human security guard patrolling the suburban mansion.",
         "opts": [
           "Um, actually, Griffin McElroy was the DM of Tiny Heist.",
-          "Um, actually, Bean is a tiny mushroom-hatted fairy rogue, not a six-foot human.",
+          "Um, actually, Bean is a tiny Bittyfolk monk, not a six-foot human.",
           "Um, actually, there are no tiny characters in Tiny Heist.",
           "Um, actually, Bean is played by Travis McElroy."
         ],
@@ -648,11 +648,11 @@
         "why": "Aabria made her D20 debut as Myrtle here before taking the GM chair in Misfits and Magic!"
       },
       {
-        "s": "Alongside Carlos Luna’s beloved kobold Cheese Stormcrank, the pirates band together to stop an ancient red dragon cult from destroying Leviathan.",
+        "s": "Alongside Carlos Luna’s beloved gnome Cheese Stormcrank, the pirates band together to stop an ancient red dragon cult from destroying Leviathan.",
         "opts": [
           "Um, actually, Leviathan is completely destroyed in Episode 1.",
           "Um, actually, Carlos Luna played Sunny Biscotto.",
-          "Um, actually, Cheese Stormcrank is an elf, not a kobold.",
+          "Um, actually, Cheese Stormcrank is an elf, not a gnome.",
           "Um, actually, the pirates are trying to stop an evil insurance company from destroying Leviathan!"
         ],
         "a": 3,
@@ -668,14 +668,14 @@
         "opts": [
           "Um, actually, Sam Reich was the DM of Mice & Murder.",
           "Um, actually, Grant O’Brien plays Lars Vandenchomp.",
-          "Um, actually, Sam Reich plays oil-baron bullfrog Buckster $ Boyd (Raphael Chestang plays Vicar Ian Prescott).",
+          "Um, actually, Sam Reich plays oil-baron peccary Buckster $ Boyd (Raphael Chestang plays Vicar Ian Prescott).",
           "Um, actually, Mice & Murder is a sci-fi space opera."
         ],
         "a": 2,
-        "why": "Buckster $ Boyd — the only bullfrog tycoon with a literal dollar sign in his name!"
+        "why": "Buckster $ Boyd — the only peccary tycoon with a literal dollar sign in his name!"
       },
       {
-        "s": "Rounding out the Loam Hall guests are Katie Marovitch as shady gecko Gangie Green, Rekha Shankar as skunk Daisy D’umpstaire, and Ally Beardsley as a mischievous alley cat named Lars Vandenchomp.",
+        "s": "Rounding out the Loam Hall guests are Katie Marovitch as shady weasel Gangie Green, Rekha Shankar as raccoon Daisy D’umpstaire, and Ally Beardsley as a mischievous alley cat named Lars Vandenchomp.",
         "opts": [
           "Um, actually, Ally Beardsley did not appear in Mice & Murder.",
           "Um, actually, Rekha Shankar plays Gangie Green.",
@@ -686,12 +686,12 @@
         "why": "Lars Vandenchomp is Sylvester’s devoted, massive, good-boy hound!"
       },
       {
-        "s": "Sam Reich’s bullfrog tycoon Buckster Boyd is memorably styled with an ampersand (&) as his official middle name.",
+        "s": "Sam Reich’s peccary tycoon Buckster Boyd is memorably styled with an ampersand (&) as his official middle name.",
         "opts": [
           "Um, actually, Sam Reich plays Detective Sylvester Cross.",
           "Um, actually, Buckster has no middle name.",
           "Um, actually, his middle name is a dollar sign ($), not an ampersand — Buckster $ Boyd!",
-          "Um, actually, Buckster is a mouse, not a bullfrog."
+          "Um, actually, Buckster is a mouse, not a peccary."
         ],
         "a": 2,
         "why": "Buckster $ Boyd — pure CollegeHumor / Dropout energy."
@@ -792,7 +792,7 @@
           "Um, actually, The Seven takes place in Calorum."
         ],
         "a": 1,
-        "why": "Becca Scott’s Penny Luckstone + Brennan’s beloved satyr paladin Zelda Donovan!"
+        "why": "Becca Scott’s Penny Luckstone + Brennan’s beloved satyr barbarian Zelda Donovan!"
       },
       {
         "s": "For its combat encounters, The Seven used pure theatre of the mind with no visual maps of any kind.",
@@ -806,7 +806,7 @@
         "why": "TaleSpire! Those gorgeous 3D digital battle maps gave The Seven its signature look."
       },
       {
-        "s": "Rounding out the party are Rekha Shankar as horse-girl fighter Katja Cleaver, Erika Ishii as wood-elf druid Danielle Barkstock, and Persephone Valentine as Adaine Abernant.",
+        "s": "Rounding out the party are Rekha Shankar as horse-girl fighter Katja Cleaver, Erika Ishii as half-elf druid Danielle Barkstock, and Persephone Valentine as Adaine Abernant.",
         "opts": [
           "Um, actually, Erika Ishii did not appear in The Seven.",
           "Um, actually, Rekha Shankar plays Ostentatia Wallace.",
@@ -871,21 +871,21 @@
           "Um, actually, Ify Nwadiwe plays Tuti IV.",
           "Um, actually, Lily Du plays Terry Talbo.",
           "Um, actually, Ally Beardsley did not appear in Shriek Week.",
-          "Um, actually, Dani Fernandez plays Seven (a ring-ghost student), not Dracula."
+          "Um, actually, Dani Fernandez plays Seven (a vampire student), not Dracula."
         ],
         "a": 3,
-        "why": "Seven! Inspired by The Ring (seven days!)."
+        "why": "Seven! The Count’s daughter, who naturally majors in accounting."
       },
       {
         "s": "Ally Beardsley’s character Megan Mirror is the monstrous college-aged descendant of Frankenstein’s Monster.",
         "opts": [
           "Um, actually, Megan Mirror is a human exchange student.",
           "Um, actually, Megan Mirror is a werewolf.",
-          "Um, actually, Megan Mirror is the daughter of Bloody Mary, not Frankenstein’s Monster.",
+          "Um, actually, Megan Mirror is a ghost, not a descendant of Frankenstein’s Monster.",
           "Um, actually, Megan Mirror is played by Lily Du."
         ],
         "a": 2,
-        "why": "Bloody Mary — hence “Mirror”!"
+        "why": "Megan is a ghost studying psychology, and the Ring Ghost is her sister."
       },
       {
         "s": "Shriek Week premiered in November 2025 as Dimension 20’s twenty-fifth season.",
@@ -997,9 +997,9 @@
         "why": "The Green Hunter! Still waiting on that controversial Jeremy Renner casting."
       },
       {
-        "s": "Brennan Lee Mulligan plays ultra-honourable goblin officer Major K.P. Hob, whose slow-burn romance with Oscar Montoya’s Prince Andhera steals the hearts of the fandom.",
+        "s": "Brennan Lee Mulligan plays ultra-honourable bugbear officer Major K.P. Hob, whose slow-burn romance with Oscar Montoya’s Prince Andhera steals the hearts of the fandom.",
         "opts": [
-          "Um, actually, Major K.P. Hob is an elf, not a goblin.",
+          "Um, actually, Major K.P. Hob is an elf, not a bugbear.",
           "Um, actually, K.P. Hob hates romance and stays single.",
           "Um, actually, Oscar Montoya plays Delloso de la Rue (Omar Najam plays Prince Andhera)!",
           "Um, actually, Brennan Lee Mulligan plays Lord Squak."
@@ -1008,12 +1008,12 @@
         "why": "K.P. Hob & Delloso de la Rue — one of Dimension 20’s most swoon-worthy romances ever!"
       },
       {
-        "s": "Surena Marie plays goblin-raised warlock BINX Choppley (Gwyndolin Thistle-hop), while Delloso de la Rue’s devoted, secretly smitten owlbear attendant is named Boggy.",
+        "s": "Surena Marie plays Arcane Trickster rogue BINX Choppley (Gwyndolin Thistle-hop), while Delloso de la Rue’s devoted, secretly smitten satyr attendant is named Boggy.",
         "opts": [
           "Um, actually, Surena Marie plays Lady Chirp.",
           "Um, actually, Aabria Iyengar did not GM A Court of Fey & Flowers.",
           "Um, actually, BINX Choppley is a human fighter.",
-          "Um, actually, Rue’s devoted owlbear attendant is named Wuvvy (Boggy is Adaine’s frog in Fantasy High!)."
+          "Um, actually, Rue’s devoted satyr attendant is named Wuvvy (Boggy is Adaine’s frog in Fantasy High!)."
         ],
         "a": 3,
         "why": "Wuvvy! Everyone deserved a happy ending at the Bloom — especially Wuvvy."
@@ -1035,7 +1035,7 @@
         "why": "Matt Mercer stepping into the Dome to DM Brennan’s own food-politics world was a legendary crossover!"
       },
       {
-        "s": "In The Ravening War, Brennan Lee Mulligan plays unhinged radish cleric Bishop Raphaniel Charlock, while Zac Oyama returns to Calorum as King Amethar Rocks.",
+        "s": "In The Ravening War, Brennan Lee Mulligan plays unhinged radish clergyman Bishop Raphaniel Charlock, while Zac Oyama returns to Calorum as King Amethar Rocks.",
         "opts": [
           "Um, actually, Bishop Raphaniel is a chocolate bunny.",
           "Um, actually, Zac Oyama wasn’t in The Ravening War.",
@@ -1054,7 +1054,7 @@
           "Um, actually, Anjali Bhimani plays Lady Amangeaux Epicée du Peche, not Emily Axford."
         ],
         "a": 3,
-        "why": "Anjali Bhimani brought glorious peach-aristocrat drama as Lady Amangeaux!"
+        "why": "Anjali Bhimani brought glorious mango-aristocrat drama as Lady Amangeaux!"
       },
       {
         "s": "Set two hundred years after the events of A Crown of Candy, The Ravening War explores how the five food kingdoms peacefully united in harmony.",
@@ -1095,7 +1095,7 @@
         "why": "Alaska Thunderfuck, Bob the Drag Queen, Jujubee, and Monét X Change — an iconic quartet!"
       },
       {
-        "s": "The Questing Queens feature Bob as immortal witch Gertrude, Jujubee as fairy ranger Twyla, Monét as elf-mermaid assassin Troyánn, and Alaska as a posh high-elf wizard.",
+        "s": "The Questing Queens feature Bob as tiefling sorcerer Gertrude, Jujubee as fairy ranger Twyla, Monét as merfolk archer Troyánn, and Alaska as a posh high-elf wizard.",
         "opts": [
           "Um, actually, Troyánn is a dwarf paladin.",
           "Um, actually, Jujubee plays Gertrude.",
@@ -1177,15 +1177,15 @@
         "why": "Con. Schintz! Alex Song-Xia’s heartfelt performance as Elias’s battered conscience anchored the whole finale."
       },
       {
-        "s": "Brennan Lee Mulligan steals scenes as the panicking manifestation of Flight, who drives a getaway car under the totally inconspicuous alias “John Smith”.",
+        "s": "Danielle Radford plays the attention-grabbing Anastasia Tension (A. Tension), the toughest courtroom prosecutor in Mentopolis.",
         "opts": [
           "Um, actually, Mentopolis has no punny character names.",
-          "Um, actually, Flight is completely calm and fearless.",
-          "Um, actually, Flight’s hilariously bad fake alias is “Stacy Fakename”, not John Smith.",
-          "Um, actually, Flight is played by Freddie Wong."
+          "Um, actually, Anastasia Tension is a mob enforcer, not a prosecutor.",
+          "Um, actually, Anastasia Tension is a reporter, not a prosecutor.",
+          "Um, actually, Anastasia Tension is played by Freddie Wong."
         ],
         "a": 2,
-        "why": "STACY FAKENAME! Peak Brennan panic-improvisation."
+        "why": "A. Tension is a journalist, always chasing the next headline in Elias Hodge’s head."
       },
       {
         "s": "Mentopolis ran on D&D 5e with massive, multi-story physical miniatures of Elias Hodge’s brain built by Rick Perry’s art team.",
@@ -1275,7 +1275,7 @@
         "why": "Be kind, rewind! A magic VHS tape straight out of Dave’s Video World."
       },
       {
-        "s": "Dropout favourite Jacob Wysocki enters the Dome as lovable stoner Andy “Dang” Lightfoot, whose action-movie filmsona is Vin Diesel parody Vic Ethanol.",
+        "s": "Dropout favourite Jacob Wysocki enters the Dome as lovable stoner Andy “Dang” Litefoot, whose action-movie filmsona is Vin Diesel parody Vic Ethanol.",
         "opts": [
           "Um, actually, Jacob Wysocki plays Kingskin.",
           "Um, actually, Jacob Wysocki did not appear in Never Stop Blowing Up.",

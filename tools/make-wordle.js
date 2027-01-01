@@ -235,11 +235,11 @@ const RAW = {
       TRAPP: 'Mike Trapp, who played Sokhbarr (and created Um, Actually!).',
       MAGGIE: 'Rekha Shankar’s formidable barbarian warlord Maggie.',
       LILITH: 'Erika Ishii’s terrifyingly sweet spider-lady Lilith.',
-      MARKUS: 'Ify Nwadiwe’s shadow-monk Markus St. Vincent.',
+      MARKUS: 'Ify Nwadiwe’s rogue Markus St. Vincent, Captain of the Forgotten Fleet.',
       MERCER: 'Matthew Mercer’s Dimension 20 debut as the hapless Kraz-Thun / Leiland.',
       LEILAND: 'Matt Mercer’s dread knight who could not roll above a 5 to save his life.',
       VORPAHL: 'Amy Vorpahl, who played Efink Murderdeath.',
-      SOKHBARR: 'Mike Trapp’s blood-mage ranger with his beloved eagle-cat.',
+      SOKHBARR: 'Mike Trapp’s beast-master ranger with his beloved eagle-cat.',
       KRAZTHUN: 'Leiland’s grand, ominous true title.'
     }
   },
@@ -250,10 +250,10 @@ const RAW = {
     w7: ['DIGGINS','MCELROY','ROBBERY','INSECTS','HEISTED','GARAGES'],
     w8: ['BORROWER','BACKYARD','CRIMINAL','SUBURBAN','FIGURINE','PLANNING'],
     notes: {
-      BEAN: 'Griffin McElroy’s tiny mushroom-hatted fairy rogue.',
-      AGNES: 'Jessica Ross’s tough-as-nails bug-folk bruiser.',
-      CARGO: 'Car-Go Jones, Travis McElroy’s speedy toy-car driver.',
-      BOOMER: 'Clint McElroy’s dung-beetle artificer Boomer Coleoptera.',
+      BEAN: 'Griffin McElroy’s tiny Bittyfolk monk.',
+      AGNES: 'Jessica Ross’s fairy bard, who runs Shoeby’s Casino.',
+      CARGO: 'Car-Go Jones, Travis McElroy’s transforming toy car.',
+      BOOMER: 'Clint McElroy’s Hercules-beetle fighter Boomer Coleoptera.',
       DIGGINS: 'Rick Diggins — Justin McElroy’s multi-persona action figure (Digginsaurus Rick!).',
       MCELROY: 'Justin, Travis, Griffin, and Clint of The Adventure Zone & MBMBaM.'
     }
@@ -265,8 +265,8 @@ const RAW = {
     w7: ['TYPHOON','BRAKKOW','MARISHA','CORSAIR','UNLUCKY','ANCHORS'],
     w8: ['BISCOTTO','TREASURE','FLOATING','BOARDING','SEAFARER','CAPTAINS'],
     notes: {
-      SUNNY: 'Sunny Biscotto, Marisha Ray’s pirate artificer.',
-      CHEESE: 'Cheese Stormcrank, Carlos Luna’s beloved kobold pirate.',
+      SUNNY: 'Sunny Biscotto, Marisha Ray’s aarakocra paladin.',
+      CHEESE: 'Cheese Stormcrank, Carlos Luna’s beloved gnome wizard.',
       MYRTLE: 'Aabria Iyengar’s Dimension 20 debut as the sharp-witted Myrtle!',
       MARCID: 'B. Dave Walters’s swashbuckling Marcid the Typhoon.',
       TYPHOON: 'Marcid’s fearsome pirate moniker.',
@@ -284,13 +284,13 @@ const RAW = {
     notes: {
       LARS: 'Lars Vandenchomp, Ally Beardsley’s fiercely loyal hound.',
       LOAM: 'Loam Hall — the lavish country estate where Squire Badger meets his end.',
-      DAISY: 'Daisy D’umpstaire, Rekha Shankar’s observant skunk detective.',
-      VICAR: 'Vicar Ian Prescott, Raphael Chestang’s church-mouse clergyman.',
+      DAISY: 'Daisy D’umpstaire, Rekha Shankar’s raccoon rogue.',
+      VICAR: 'Vicar Ian Prescott, Raphael Chestang’s owl clergyman.',
       GRANT: 'Grant O’Brien — star detective Sylvester Cross (and Breaking News legend).',
       REKHA: 'Rekha Shankar, returning as Daisy D’umpstaire.',
       KATIE: 'Katie Marovitch — played Gangie Green (and later Dragon Master of On a Bus!).',
-      GANGIE: 'Gangie Green, Katie’s delightfully shady gecko.',
-      BUCKSTER: 'Buckster $ Boyd, Sam Reich’s oil-baron bullfrog with a dollar sign for a middle name.',
+      GANGIE: 'Gangie Green, Katie’s delightfully shady weasel.',
+      BUCKSTER: 'Buckster $ Boyd, Sam Reich’s oil-baron peccary with a dollar sign for a middle name.',
       PRESCOTT: 'Vicar Ian Prescott’s surname.'
     }
   },
@@ -320,13 +320,13 @@ const RAW = {
     notes: {
       PENNY: 'Penny Luckstone, Becca Scott’s halfling rogue.',
       KATJA: 'Katja Cleaver, Rekha Shankar’s horse-girl fighter.',
-      ZELDA: 'Zelda Donovan, Brennan’s sweet satyr paladin and Gorgug’s girlfriend.',
+      ZELDA: 'Zelda Donovan, Brennan’s sweet satyr barbarian and Gorgug’s girlfriend.',
       BECCA: 'Becca Scott, who brought Penny Luckstone to life.',
       ANTIOPE: 'Antiope Jones, Aabria Iyengar’s natural leader of The Seven.',
       CLEAVER: 'Katja’s surname.',
       WALLACE: 'Ostentatia Wallace, Izzy Roland’s glorious dwarf cleric.',
       MAIDENS: 'The Seven Maidens rescued from Kalvaxus’s crystal cages.',
-      DANIELLE: 'Danielle Barkstock, Erika Ishii’s wood-elf druid.',
+      DANIELLE: 'Danielle Barkstock, Erika Ishii’s half-elf druid.',
       BARONIES: 'Belles of the Baronies — one of The Seven’s all-time fan-favourite episodes.'
     }
   },
@@ -340,8 +340,8 @@ const RAW = {
       BRAM: 'Bram University, the prestigious monster/human college of Shriek Week.',
       TUTI: 'Tuti IV, Lily Du’s mummy royalty.',
       TERRY: 'Terry Talbo, Ify Nwadiwe’s werewolf heartthrob.',
-      MEGAN: 'Megan Mirror, Ally Beardsley’s Bloody Mary heiress.',
-      SEVEN: 'Dani Fernandez’s eerie ring-ghost student.',
+      MEGAN: 'Megan Mirror, Ally Beardsley’s ghostly psychology major.',
+      SEVEN: 'Dani Fernandez’s vampire, an accounting major whose dad is The Count.',
       MIRROR: 'Megan Mirror’s surname.'
     }
   },
@@ -353,7 +353,7 @@ const RAW = {
     w8: ['ROADTRIP','SUNLIGHT','MIDNIGHT','CARRIAGE','SANGUINE','BLOODRED'],
     notes: {
       SQUING: 'Lord Squing, Zac Oyama’s letter-eating vampire who cannot read.',
-      WETZEL: 'Carlos Luna’s delightfully slimy werewolf-bat henchman.',
+      WETZEL: 'Carlos Luna’s human vampire-to-be, never far from a pocket mirror.',
       COFFIN: 'The cramped transport carrying a nearly-dead Dracula home.',
       CARLOS: 'Carlos Luna, Wetzel’s player (and Cheese Stormcrank!).',
       JASMINE: 'Jasmine Bhullar, GM of Coffin Run (and Army Man in On a Bus!).',
@@ -368,10 +368,10 @@ const RAW = {
     w7: ['ANDHERA','DELLOSO','FEATHER','AIRAVIS','LETTERS','COURTLY'],
     w8: ['CHOPPLEY','GRABALBA','COURTIER','BLOSSOMS','FEATHERS','SCANDALS'],
     notes: {
-      BINX: 'BINX Choppley, Surena Marie’s goblin-raised warlock.',
+      BINX: 'BINX Choppley, Surena Marie’s Arcane Trickster rogue.',
       CHIRP: 'Lady Chirp Featherfowl, Emily Axford’s scheming bird-cousin.',
       SQUAK: 'Lord Squak Airavis, Lou Wilson’s cousin-in-crime and author of The Green Hunter.',
-      WUVVY: 'Rue’s devoted, deeply smitten owlbear attendant.',
+      WUVVY: 'Rue’s devoted, deeply smitten satyr attendant.',
       BLOOM: 'The once-a-century Fey social season at the heart of the campaign.',
       APOLLO: 'Prince Apollo — memorably defeated by Hob’s double Nat 20s.',
       GOBLIN: 'Major K.P. Hob’s deeply honourable (and chaotic) Court.',
@@ -395,7 +395,7 @@ const RAW = {
       THANE: 'Thane Delissandro Katzon, Lou Wilson’s towering Meat Lands warrior.',
       SOLARA: 'Karna’s surname.',
       KATZON: 'Delissandro’s surname.',
-      BISHOP: 'Bishop Raphaniel Charlock, Brennan’s utterly unhinged radish cleric.',
+      BISHOP: 'Bishop Raphaniel Charlock, Brennan’s utterly unhinged radish clergyman.',
       ANJALI: 'Anjali Bhimani, who played Lady Amangeaux Epicée du Peche.',
       RADISH: 'Bishop Raphaniel Charlock’s unassuming vegetable heritage.',
       CHARLOCK: 'Bishop Raphaniel Charlock — “We’re ALL going to die!”'
@@ -409,7 +409,7 @@ const RAW = {
     w8: ['GERTRUDE','MERMAIDS','QUESTING','FABULOUS','UNDERSEA','PALADINS'],
     notes: {
       TWYLA: 'Jujubee’s flirty, chaotic fairy ranger.',
-      MONET: 'Monét X Change, who plays elf-mermaid assassin Troyánn.',
+      MONET: 'Monét X Change, who plays merfolk archer Troyánn.',
       ALASKA: 'Alaska Thunderfuck, playing soft-spoken orc barbarian Princess Foehammer.',
       JUJUBEE: 'RuPaul’s Drag Race icon playing Twyla.',
       TROYANN: 'Monét X Change’s estranged underwater princess.',
@@ -434,9 +434,9 @@ const RAW = {
       CONRAD: 'Conrad Schintz (Con. Schintz!), Alex Song-Xia’s sweet conscience.',
       IMELDA: 'Imelda Pulse’s first name.',
       SCHINTZ: 'Conrad’s punny surname.',
-      TENSION: 'Anastasia Tension (A. Tension!), Danielle Radford’s courtroom powerhouse.',
+      TENSION: 'Anastasia Tension (A. Tension!), Danielle Radford’s dogged reporter.',
       FREDDIE: 'Freddie Wong.',
-      FAKENAME: 'Stacy Fakename (a.k.a. Flight), Brennan’s panicking getaway driver.',
+      FAKENAME: 'Stacy Fakename, the least convincing name in Mentopolis.',
       THALAMUS: 'Mr. Thalamus, a key Mentopolis brain landmark.',
       AVARICCI: 'Don Avaricci, the greedy mob boss of Mentopolis.',
       LOATHING: 'Madame Loathing — turned from foe to understood ally by Conrad.'
@@ -469,7 +469,7 @@ const RAW = {
     w7: ['ETHANOL','WENDELL','RUSSELL','WYSOCKI','NWADIWE','SHANKAR'],
     w8: ['KINGSKIN','JENNIFER','EXPLODED','DYNAMITE','CASSETTE','STUNTMAN'],
     notes: {
-      DANG: 'Andy “Dang” Lightfoot — Jacob Wysocki’s lovable stoner turned super-spy Greg Stocks.',
+      DANG: 'Andy “Dang” Litefoot — Jacob Wysocki’s lovable stoner turned super-spy Greg Stocks.',
       TAPE: 'The cursed VHS tape at Dave’s Video World that sucked everyone in.',
       PAULA: 'Paula Donvalson, Izzy Roland’s Midwestern divorcee turned loose-cannon cop Jack Manhattan.',
       JACOB: 'Jacob Wysocki — bringing loud, fearless chaos to the Dome.',
