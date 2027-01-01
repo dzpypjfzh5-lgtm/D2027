@@ -1,16 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
-      <stop offset="0%" stop-color="#4c1d95"/>
-      <stop offset="100%" stop-color="#120926"/>
-    </radialGradient>
-  </defs>
-  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
-  <g stroke="#7c3aed" stroke-width="5" fill="none" opacity=".45">
-    <polygon points="256,36 452,148 452,364 256,476 60,364 60,148"/>
-  </g>
-  <polygon points="256,64 424,160 424,352 256,448 88,352 88,160" fill="#6d28d9" stroke="#fee123" stroke-width="14" stroke-linejoin="round"/>
-  <polygon points="256,120 374,332 138,332" fill="#8b5cf6" stroke="#fde047" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M256 64v56M424 160l-50 172M88 160l50 172M256 448l118-116M256 448 138 332M424 160 256 120 88 160" fill="none" stroke="#fde047" stroke-width="7" opacity=".82"/>
-  <text x="256" y="294" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="112" fill="#ffffff">20</text>
+<defs><radialGradient id="bg" cy=".45" r=".65"><stop stop-color="#3b2478"/><stop offset="1" stop-color="#1b1138"/></radialGradient><clipPath id="c"><rect width="512" height="512" rx="108"/></clipPath></defs>
+<g clip-path="url(#c)"><path d="M0 0h512v512H0z" fill="url(#bg)"/><g fill="#c4b5fd" opacity=".1"><path d="M0 0h256L128 222zM256 0l128 222H128zM384 222l128 222H256z" opacity=".35"/><path d="M0 0l128 222L0 444zM512 0L384 222l128 222z" opacity=".7"/><path d="M128 222l128 222H0z" opacity=".5"/></g></g>
+<g transform="translate(256 256) scale(4.35)"><path d="M0-45 39-22.5v45L0 45-39 22.5v-45z" fill="#5b21b6"/><path d="M0-45-39-22.5-28 17z" fill="#fff" opacity=".16"/><path d="M0-45 39-22.5 28 17z" fill="#fff" opacity=".08"/><path d="M-28 17H28L0 45z" opacity=".22"/><path d="M0-45 39-22.5v45L0 45-39 22.5v-45zL-28 17H28zM-39-22.5-28 17-39 22.5M39-22.5 28 17 39 22.5M-28 17 0 45 28 17" fill="none" stroke="#fde047" stroke-width="2.6" stroke-linejoin="round"/></g><g fill="#fff"><path transform="translate(179.7 306) scale(0.1320 -0.1320)" d="M52 0V225Q52 362 172 386L357 423Q382 428 382 456V530Q382 560 352 560H72V638L139 690H358Q526 690 526 522V457Q526 320 406 296L221 259Q196 254 196 226V130H526V0Z"/><path transform="translate(256.0 306) scale(0.1320 -0.1320)" d="M52 168V522Q52 690 220 690H358Q526 690 526 522V168Q526 0 358 0H220Q52 0 52 168ZM196 160Q196 130 226 130H352Q382 130 382 160V530Q382 560 352 560H226Q196 560 196 530Z"/></g>
 </svg>

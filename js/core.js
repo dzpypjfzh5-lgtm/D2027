@@ -49,7 +49,7 @@
   D20.gameSave = gameSave; D20.putSave = putSave;
 
   // ---------- Settings ----------
-  const DEFAULTS = { look: 'auto', vibe: 'dome', timers: false, sparkles: true, contrast: false, seen: {} };
+  const DEFAULTS = { look: 'auto', vibe: 'dome', timers: false, contrast: false, seen: {} };
   const settings = D20.settings = Object.assign({}, DEFAULTS, isObj(store.get('settings', {})) ? store.get('settings', {}) : {});
   if (!isObj(settings.seen)) settings.seen = {};
   const vibe = () => settings.vibe === 'dropout' ? 'dropout' : 'dome';
@@ -67,23 +67,18 @@
   }
   if (darkQuery.addEventListener) darkQuery.addEventListener('change', applySettings);
 
-  // ---------- Per-game colour & print ----------
+  // ---------- Per-game colour ----------
   const rgb = h => [1, 3, 5].map(i => parseInt(h.substr(i, 2), 16));
   const mix = (a, b, k) => { const x = rgb(a), y = rgb(b); return '#' + x.map((v, i) => Math.round(v * k + y[i] * (1 - k)).toString(16).padStart(2, '0')).join(''); };
-  const printed = {};
-  function print(def) {
-    const m = def.print[vibe() === 'dropout' ? 1 : 0];
-    return printed[m] || (printed[m] = 'url("data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="66" height="52" viewBox="0 0 66 52"><g transform="translate(5 2) rotate(-12 11 11) scale(.34)">' + D20I.raw[m] + '</g><g transform="translate(38 28) rotate(12 11 11) scale(.34)">' + D20I.raw[m] + '</g></svg>') + '")');
-  }
   const LOOK = {
     light: { dome: '#f5f3fa', dropout: '#fdfaf0', wash: '#eae4f7', key: '#e1dbf0', k: [.05, .1, .15] },
     dark:  { dome: '#100c1e', dropout: '#151208', wash: '#231b3f', key: '#342a56', k: [.13, .17, .22] }
   };
   function dress() {
     const r = document.documentElement, b = document.body.style, def = current && current.def, L = LOOK[r.dataset.theme || 'light'];
-    ['--accent', '--on-accent', '--print', '--paper', '--wash', '--key'].forEach(k => b.removeProperty(k));
+    ['--accent', '--on-accent', '--paper', '--wash', '--key'].forEach(k => b.removeProperty(k));
     if (def) {
-      const v = { accent: def.color, 'on-accent': '#fff', print: print(def), paper: mix(def.color, L[vibe()], L.k[0]), wash: mix(def.color, L.wash, L.k[1]), key: mix(def.color, L.key, L.k[2]) };
+      const v = { accent: def.color, 'on-accent': '#fff', paper: mix(def.color, L[vibe()], L.k[0]), wash: mix(def.color, L.wash, L.k[1]), key: mix(def.color, L.key, L.k[2]) };
       for (const k in v) b.setProperty('--' + k, v[k]);
     }
     if (def && current.page) {
@@ -93,7 +88,7 @@
       document.title = def.name + ' · D2027';
     }
     const m = $('meta[name=theme-color]');
-    if (m) m.content = def ? def.color : getComputedStyle(r).getPropertyValue('--paper').trim();
+    if (m) m.content = def ? def.color : getComputedStyle(r).getPropertyValue('--sky').trim();
   }
   const lvName = (def, l) => l.name || l.label || def.unit + ' ' + l.n;
   const STAR = n => '<span class="stars" role="img" aria-label="' + n + (n === 1 ? ' star' : ' stars') + ' of 3">' + [0, 1, 2].map(i => '<svg viewBox="0 0 64 64" aria-hidden="true"' + (i < n ? ' class="on"' : '') + '>' + D20I.raw.star + '</svg>').join('') + '</span>';
@@ -239,7 +234,7 @@
     const token = ++routeToken;
     if (document.body.dataset.view === 'hub') hubY = scrollY;
     unmount();
-    main().innerHTML = ''; document.title = def.name + ' · D2027'; document.body.dataset.view = 'game'; stopSparkles();
+    main().innerHTML = ''; document.title = def.name + ' · D2027'; document.body.dataset.view = 'game';
     try { await Promise.all((def.files || []).map(load)); } catch (e) {
       if (token !== routeToken) return;
       main().append(el('div.oops', {}, el('h1', { text: 'Natural 1 on loading' }), el('p', { text: 'The puzzles for ' + def.name + ' wouldn’t load. Check your connection and try again.' }), el('button.btn', { text: 'Roll again', onclick: () => route() }), el('a.btn.ghost', { href: '#/', text: 'All games' })));
@@ -372,7 +367,6 @@
       choice('Timers', 'For The Mini and The Dome crosswords. Off means no clock and no best times.', 'timers', [[false, 'Off'], [true, 'On']]),
       choice('Studio vibe', 'The Dome’s neon tabletop or Dropout Yellow’s Game Changer stage.', 'vibe', [['dome', 'The Dome'], ['dropout', 'Dropout']]),
       choice('Look', null, 'look', [['auto', 'Auto'], ['light', 'Light'], ['dark', 'Dark']]),
-      choice('Dome sparkles', 'Ambient floating light motes on the front page.', 'sparkles', [[false, 'Off'], [true, 'On']]),
       choice('High contrast', 'Orange and blue instead of green and gold in Roll for Word.', 'contrast', [[false, 'Off'], [true, 'On']]),
       el('p.muted', { text: STORAGE_OK ? 'Progress is saved locally in this browser on this device. Add D2027 to your home screen to play offline.' : 'This browser is refusing to save anything, so progress will be lost when the page closes.' }),
       el('button.btn.ghost.danger', { text: 'Erase all progress', onclick: () => D20.confirm('Erase everything?', 'Every finished season and board in progress will be cleared. This can’t be undone.', 'Erase it', () => { unmount(); D20.games.forEach(g => store.del('g:' + g.id)); store.del('lastGame'); hubY = 0; if (location.hash === '#/' || !location.hash) hub(); else location.hash = '#/'; D20.toast('Fresh character sheet'); }) })
@@ -385,50 +379,27 @@
   const QUIPS = [
     '“I’ve been here the whole time!”',
     '“Hoot! Growl!”',
-    '“The ball is rolling UP!”',
+    '“The ball is rolling up the hill!”',
     '“Speak not of the Night Yorb.”',
-    '“In-credible.” — Brennan Lee Mulligan',
+    '“Not a dog scan!”',
     '“Eat trash, beat trash!”',
     '“Are you my dad?”',
-    '“Time Quangle active.”'
+    '“That’s the nature of Time Quangles, I’m afraid.”'
   ];
-  function datelineQuip() {
+  function quip() {
     const idx = Math.floor(Date.now() / 864e5) % QUIPS.length;
     return QUIPS[idx];
   }
 
-  // 8 glowing runes/facets around the giant D20 — one per game!
-  const RUNES = [[200, 22], [244, 40], [262, 84], [244, 128], [200, 146], [156, 128], [138, 84], [156, 40]];
+  // The die is the "20" in Dimension 2027. Each game owns one of the eight facets around it, lit by its first finished puzzle.
   function scene() {
-    const isDrop = vibe() === 'dropout';
-    const played = D20.games.map(g => doneOf(g) > 0), litCount = played.filter(Boolean).length, all = played.length === 8 && played.every(Boolean);
-    const domeBg = '<defs><radialGradient id="dg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#4c1d95" stop-opacity=".9"/><stop offset="100%" stop-color="#0b0618" stop-opacity="1"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8" stop-opacity=".28"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs>'
-      + '<rect x="-400" y="0" width="1200" height="170" fill="url(#dg)"/>'
-      + '<path d="M200 10 380 165H20z" fill="url(#beam)"/>'
-      + '<g stroke="#6d28d9" stroke-width="1.2" opacity=".4" fill="none"><path d="M-20 165 60 20 200 2 340 20 420 165"/><path d="M40 165 110 42 200 22 290 42 360 165"/><path d="M60 20 200 165 340 20"/><path d="M-20 90h440"/></g>'
-      + '<circle cx="80" cy="48" r="2.2" fill="#facc15" opacity=".8"/><circle cx="322" cy="42" r="2.5" fill="#38bdf8" opacity=".8"/><circle cx="352" cy="110" r="2" fill="#ec4899" opacity=".75"/><circle cx="48" cy="114" r="2" fill="#a78bfa" opacity=".75"/>';
-    const dropBg = '<defs><radialGradient id="yg" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#4a3a08"/><stop offset="100%" stop-color="#141005"/></radialGradient></defs>'
-      + '<rect x="-400" y="0" width="1200" height="170" fill="url(#yg)"/>'
-      + '<g opacity=".18" fill="#fee123"><polygon points="200,82 -260,-30 -180,-30"/><polygon points="200,82 -80,-30 0,-30"/><polygon points="200,82 100,-30 160,-30"/><polygon points="200,82 240,-30 300,-30"/><polygon points="200,82 400,-30 480,-30"/><polygon points="200,82 580,-30 660,-30"/></g>'
-      + '<path d="M-400 144h1200v24H-400z" fill="#fee123" opacity=".14"/>'
-      + '<g transform="translate(68 118)"><rect x="-18" y="0" width="36" height="40" rx="4" fill="#2b2310" stroke="#fee123" stroke-width="2"/><ellipse cx="0" cy="0" rx="12" ry="5" fill="#ef4444"/></g>'
-      + '<g transform="translate(332 118)"><rect x="-18" y="0" width="36" height="40" rx="4" fill="#2b2310" stroke="#fee123" stroke-width="2"/><ellipse cx="0" cy="0" rx="12" ry="5" fill="#38bdf8"/></g>';
-
-    // Giant central D20 die
-    const die = '<g transform="translate(200 84)">'
-      + '<polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="' + (isDrop ? '#2d2308' : '#2e1065') + '" stroke="' + (all ? '#fee123' : isDrop ? '#fee123' : '#c084fc') + '" stroke-width="3"/>'
-      + '<polygon points="0,-38 34,20 -34,20" fill="' + (all ? '#ca8a04' : isDrop ? '#b45309' : '#6d28d9') + '" stroke="#fde047" stroke-width="2"/>'
-      + '<path d="M0-54v16M47-27l-13 47M-47-27l13 47M0 54l34-34M0 54-34 20M47-27 0-38-47-27" fill="none" stroke="#fde047" stroke-width="1.3" opacity=".75"/>'
-      + '<text x="0" y="12" text-anchor="middle" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="26" fill="' + (all ? '#fffbeb' : '#fff') + '">20</text>'
-      + '</g>';
-
-    const runes = RUNES.map((p, i) => {
-      const g = D20.games[i], on = played[i];
-      return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (on ? '7.5' : '5.5') + '" fill="' + (on && g ? g.color : 'var(--die-off)') + '" stroke="' + (on ? '#fef08a' : '#8b5cf6') + '" stroke-opacity="' + (on ? '1' : '.45') + '" stroke-width="' + (on ? '2' : '1.2') + '"/>';
-    }).join('');
-
-    const badge = all ? '<text x="200" y="160" text-anchor="middle" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="12.5" fill="#fee123" letter-spacing="2">★ NATURAL 20! ★</text>' : '';
-    return '<svg viewBox="0 0 400 165" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + (all ? 'A glowing D20 with all 8 game runes lit' : 'A giant D20 inside the Dome with ' + litCount + ' of 8 game runes lit') + '">' + (isDrop ? dropBg : domeBg) + die + runes + badge + '</svg>';
+    const played = D20.games.map(g => doneOf(g) > 0), lit = played.filter(Boolean).length, all = lit === 8;
+    const at = (r, deg) => { const a = (deg - 112.5) * Math.PI / 180; return (r * Math.cos(a)).toFixed(1) + ',' + (r * Math.sin(a)).toFixed(1); };
+    const facets = D20.games.map((g, i) => '<polygon' + (played[i] ? ' class="lit" fill="' + g.color + '"' : '') + ' points="' + [at(64, i * 45 + 2), at(64, i * 45 + 43), at(50, i * 45 + 42), at(50, i * 45 + 3)].join(' ') + '"/>').join('');
+    return '<svg viewBox="-66 -66 132 132" role="img" aria-label="A D20 with ' + (all ? 'all 8' : lit + ' of 8') + ' facets lit"' + (all ? ' class="nat20"' : '') + '>'
+      + '<g class="ring">' + facets + '</g><polygon class="die" points="0,-45 39,-22.5 39,22.5 0,45 -39,22.5 -39,-22.5"/>'
+      + '<path d="M0-45-39-22.5-28 17z" fill="#fff" opacity=".16"/><path d="M0-45 39-22.5 28 17z" fill="#fff" opacity=".08"/><path d="M-28 17H28L0 45z" opacity=".22"/><path d="M-39-22.5v45L-28 17zM39-22.5v45L28 17z" opacity=".12"/>'
+      + '<path class="cut" d="M0-45 39-22.5v45L0 45-39 22.5v-45zL-28 17H28zM-39-22.5-28 17-39 22.5M39-22.5 28 17 39 22.5M-28 17 0 45 28 17"/><text y="11.5">20</text></svg>';
   }
 
   function vibeSwitch() {
@@ -450,28 +421,30 @@
     const total = D20.games.reduce((n, g) => n + totalOf(g), 0);
     const last = store.get('lastGame', null), lastDef = last && D20.byId[last];
     const lit = D20.games.filter(g => doneOf(g) > 0).length;
-    const date = new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
     main().innerHTML = '';
     main().append(el('div.hub', {},
       el('header.mast', {},
-        el('div.ears', {}, el('span', { text: '25 seasons · 8 games · 0 nat 1s promised' }), iconBtn(D20I.gear, 'Settings', showSettings)),
-        el('h1', { text: 'Dimension 2027' }),
-        el('div.dateline', {}, el('span', { text: date }), el('b', { text: datelineQuip() }))),
-      el('div.scene', {}, el('div.view', { html: scene() }), vibeSwitch()),
+        el('div.ears', {}, vibeSwitch(), iconBtn(D20I.gear, 'Settings', showSettings)),
+        el('h1.sr', { text: 'Dimension 2027' }),
+        el('div.lockup', {},
+          el('span.dim', { text: 'Dimension', 'aria-hidden': 'true' }),
+          el('div.scene', { html: scene() }),
+          el('span.yr', { text: '27', 'aria-hidden': 'true' })),
+        el('p.quip', { text: lit === 8 ? 'Natural 20!' : quip() })),
       el('div.lede', {},
         el('div', {},
           el('h2', { text: 'Eight games across the Dome' }),
-          el('p', { text: lit === 8 ? 'Natural 20! Every rune is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all eight D20 runes: ' + lit + ' of 8 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds.' })),
+          el('p', { text: lit === 8 ? 'Natural 20! Every facet is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all eight facets of the D20: ' + lit + ' of 8 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds.' })),
         el('div.row-btns', {},
           lastDef ? el('a.btn', { href: '#/' + lastDef.id, text: 'Back to ' + lastDef.name }) : null,
           el('button.btn.ghost', { onclick: surprise, text: 'Roll a random game' }))),
       el('nav.shelf', { 'aria-label': 'Games' }, D20.games.map(g => {
         const n = doneOf(g), t = totalOf(g);
         return el('a.card', {
-          href: '#/' + g.id, style: '--accent:' + g.color + ';--print:' + print(g),
+          href: '#/' + g.id, style: '--accent:' + g.color,
           'aria-label': g.name + ', ' + g.tag + ', ' + n + ' of ' + t + ' finished'
         },
-        el('div.art', { html: D20I.game(g.id) }, el('span.day', {}, el('b', { text: String(g.day) }))),
+        el('div.art', { html: D20I.game(g.id) }),
         el('div.txt', {},
           el('h3', { text: g.name }),
           el('p', { text: g.tag }),
@@ -480,40 +453,10 @@
       })),
       el('footer.foot', { text: 'Not officially affiliated with Dropout or The New York Times — just made with love, dice, and almonds.' })));
     scrollTo(0, y);
-    startSparkles();
   }
   function surprise() { const g = D20.games[Math.floor(Math.random() * D20.games.length)]; go(g.id); }
 
-  // ---------- Ambient Dome sparkles ----------
-  let sparkRaf = 0, sparkCv = null;
-  function stopSparkles() { cancelAnimationFrame(sparkRaf); sparkRaf = 0; if (sparkCv) { sparkCv.remove(); sparkCv = null; } }
-  function startSparkles() {
-    stopSparkles();
-    if (!settings.sparkles || D20.reduced()) return;
-    const cv = sparkCv = el('canvas.sparkles', { 'aria-hidden': 'true' });
-    document.body.append(cv); const c = cv.getContext('2d'); if (!c) return;
-    let W, H; const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight; }; size(); cv._size = size;
-    const pts = Array.from({ length: Math.min(44, Math.round(innerWidth / 16)) }, () => ({ x: Math.random(), y: Math.random(), r: 1 + Math.random() * 2, v: .00018 + Math.random() * .00032, p: Math.random() * 6, c: Math.random() }));
-    let t0 = 0;
-    const frame = t => {
-      const dt = Math.min(50, t - t0); t0 = t;
-      c.clearRect(0, 0, W, H);
-      const dark = document.documentElement.dataset.theme === 'dark', isDrop = vibe() === 'dropout';
-      pts.forEach(f => {
-        f.y -= f.v * dt / 10;
-        if (f.y < -.02) { f.y = 1.02; f.x = Math.random(); }
-        c.fillStyle = isDrop
-          ? (dark ? 'rgba(254,225,35,.38)' : 'rgba(202,138,4,.22)')
-          : (f.c > .5 ? (dark ? 'rgba(167,139,250,.45)' : 'rgba(109,40,217,.18)') : (dark ? 'rgba(56,189,248,.4)' : 'rgba(234,179,8,.22)'));
-        c.beginPath();
-        c.arc(f.x * W + Math.sin(t / 1600 + f.p) * 14, f.y * H, f.r, 0, 7);
-        c.fill();
-      });
-      sparkRaf = requestAnimationFrame(frame);
-    };
-    sparkRaf = requestAnimationFrame(frame);
-  }
-  addEventListener('resize', () => { if (sparkCv) sparkCv._size(); if (current && current.game && current.game.onResize) current.game.onResize(); });
+  addEventListener('resize', () => { if (current && current.game && current.game.onResize) current.game.onResize(); });
 
   // ---------- Routing ----------
   let shown = '';

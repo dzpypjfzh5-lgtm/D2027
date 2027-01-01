@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = os.path.abspath(os.environ.get("D2027_ROOT") or os.path.join(os.path.dirname(__file__), ".."))
 GAMES = ["wordle", "bonds", "mini", "strands", "boxofdoom", "dome", "umactually", "quotes"]
-SEEN = {"d20:settings": {"seen": {g: 1 for g in GAMES}, "timers": True, "sparkles": False}}
+SEEN = {"d20:settings": {"seen": {g: 1 for g in GAMES}, "timers": True}}
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
     down = False  # when set, drop every connection: set_offline() does not reach a service worker's own requests
