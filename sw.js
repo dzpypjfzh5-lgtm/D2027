@@ -1,6 +1,6 @@
 /* D2027 Service Worker: caches the entire PWA for full offline play.
    Uses a dedicated d2027- cache prefix so it never collides with other apps on github.io. */
-const CACHE = 'd2027-v1';
+const CACHE = 'd2027-v2';
 const FILES = [
   './',
   'index.html',

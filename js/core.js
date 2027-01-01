@@ -458,7 +458,7 @@
       el('div.lede', {},
         el('div', {},
           el('h2', { text: 'Seven games across the Dome' }),
-          el('p', { text: lit === 7 ? 'Natural 20! Every rune is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all seven D20 runes: ' + lit + ' of 7 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds. No adverts, offline-ready, no clock unless you want one.' })),
+          el('p', { text: lit === 7 ? 'Natural 20! Every rune is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all seven D20 runes: ' + lit + ' of 7 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds.' })),
         el('div.row-btns', {},
           lastDef ? el('a.btn', { href: '#/' + lastDef.id, text: 'Back to ' + lastDef.name }) : null,
           el('button.btn.ghost', { onclick: surprise, text: 'Roll a random game' }))),
@@ -475,7 +475,7 @@
           el('div.prog', {}, el('i', { style: 'width:' + (t ? Math.min(100, Math.round(n / t * 100)) : 0) + '%' })),
           el('small', { text: n ? n + ' of ' + t + ' solved' : t + ' to play' })));
       })),
-      el('footer.foot', { text: 'A fan-made Dimension 20 & Dropout puzzle collection. Not officially affiliated with Dropout or The New York Times — just made with love, dice, and almonds.' })));
+      el('footer.foot', { text: 'Not officially affiliated with Dropout or The New York Times — just made with love, dice, and almonds.' })));
     scrollTo(0, y);
     startSparkles();
   }
