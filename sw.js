@@ -1,7 +1,7 @@
 /* D2027 Service Worker: caches the entire PWA for full offline play.
    Uses a dedicated d2027- cache prefix so it never collides with other apps on github.io.
    Assets are served cache-first, so bump CACHE whenever any file below changes or players keep the old version. */
-const CACHE = 'd2027-v4';
+const CACHE = 'd2027-v5';
 const FILES = [
   './',
   'index.html',
@@ -12,7 +12,7 @@ const FILES = [
   'apple-touch-icon.png',
   'social.png',
   'css/style.css',
-  'fonts/pirata-one.woff2',
+  'fonts/oxanium-700.woff2',
   'fonts/zilla-slab-700.woff2',
   'fonts/libre-franklin.woff2',
   'js/icons.js',

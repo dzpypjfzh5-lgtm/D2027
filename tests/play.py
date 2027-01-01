@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """End-to-end Playwright browser tests for D2027 across desktop & mobile viewports.
 Opens the hub, toggles Dome/Dropout themes & dark mode, plays & solves a puzzle in
-ALL EIGHT games, verifies localStorage persistence across reload, and checks all 8 D20 runes light up!"""
+ALL EIGHT games, verifies localStorage persistence across reload, and checks all 8 D20 facets light up!"""
 
 import os, sys, time, threading, http.server, socketserver
 from playwright.sync_api import sync_playwright
@@ -45,7 +45,7 @@ def run_tests():
         assert "Dimension 2027" in page.locator(".mast h1").text_content()
         cards = page.locator(".shelf .card")
         assert cards.count() == 8, f"Expected 8 game cards, got {cards.count()}"
-        print("PASS: Hub renders 8 game cards (even 2-col mobile & 4-col desktop grid)")
+        print("PASS: Hub renders 8 game cards (1-col mobile, 2-col tablet & 4-col desktop grid)")
 
         # Toggle Dropout vibe & Dark mode via Settings
         page.locator(".vibe button", has_text="Dropout").click()
@@ -185,17 +185,17 @@ def run_tests():
         page.wait_for_timeout(250)
         print("PASS: Quote the Dome solved 5/5 (Fantasy High)")
 
-        # Return to hub & reload to verify persistence + all 8 runes lit (NATURAL 20!)
+        # Return to hub & reload to verify persistence + all 8 facets lit (Natural 20!)
         page.goto(base + "#/")
         page.locator(".shelf .card").first.wait_for(state="visible", timeout=5000)
         page.reload(wait_until="networkidle")
         lede_text = page.locator(".lede p").text_content()
-        assert "Natural 20!" in lede_text, f"Expected all 8 runes lit, got: {lede_text}"
-        hero_svg = page.locator(".scene svg").inner_html()
-        assert "NATURAL 20!" in hero_svg
+        assert "Natural 20!" in lede_text, f"Expected all 8 facets lit, got: {lede_text}"
+        assert page.locator(".scene .ring .lit").count() == 8 and page.locator(".scene .nat20").count() == 1
+        assert page.locator(".quip").text_content() == "Natural 20!"
         ls_keys = page.evaluate("Object.keys(localStorage)")
         assert all(k.startswith("d20:") for k in ls_keys), f"Unexpected storage keys: {ls_keys}"
-        print(f"PASS: Persistence across reload verified, all 8 D20 runes lit! Keys: {ls_keys}")
+        print(f"PASS: Persistence across reload verified, all 8 D20 facets lit! Keys: {ls_keys}")
         ctx.close()
 
         # --- Mobile viewport layout & overflow audit across hub + all 8 games ---

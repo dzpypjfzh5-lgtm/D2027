@@ -20,7 +20,7 @@ Every game features all **25 categories** — covering every aired Dimension 20 
 ## Features
 
 - **Two Studio Themes**: Toggle right on the front page between **The Dome** (neon-purple & cyan tabletop studio) and **Dropout** (Sam Reich’s electric `#fee123` *Game Changer* stage), each with full **Light**, **Dark**, **Auto**, and **High Contrast** modes.
-- **Interactive D20 Progress Hero**: Finishing at least one puzzle in each of the 8 games lights up its rune around the central D20 — light all 8 for a **NATURAL 20!**
+- **Interactive D20 Progress Hero**: Finishing at least one puzzle in each of the 8 games lights up its facet around the D20 in the title — light all 8 for a **NATURAL 20!**
 - **Offline PWA**: Add to your phone or tablet home screen to play anywhere without internet. Progress saves locally under isolated `d20:` storage keys.
 - **British & Australian Spelling**: General clues and answers use British/Australian spelling (`colour`, `yoghurt`, `centred`, `catalogue`), while official Dimension 20 and Dropout proper nouns stay true to canon.
 
@@ -42,6 +42,6 @@ python3 tests/regressions.py
 
 ## Licence & Attribution
 
-- Fonts: *Pirata One*, *Zilla Slab*, and *Libre Franklin* (SIL Open Font License, see `fonts/`).
+- Fonts: *Oxanium*, *Zilla Slab*, and *Libre Franklin* (SIL Open Font License, see `fonts/`).
 - Word list derived from SCOWL (`data/WORDLIST-COPYRIGHT.txt`).
 - Fan-made tribute; not officially affiliated with Dropout or The New York Times.
