@@ -11,10 +11,12 @@ require('../data/boxofdoom');
 require('../data/connections');
 require('../data/strands');
 require('../data/umactually');
+require('../data/quotes');
 
 const D = global.D20_DATA;
 const wordleCount = D.wordle.reduce((s, c) => s + c.words.trim().split(/\s+/).length, 0);
 const umQCount = D.umactually.reduce((s, p) => s + p.q.length, 0);
+const quoteCount = D.quotes.reduce((s, p) => s + p.q.length, 0);
 const counts = {
   seasons: SEASONS.length,
   wordle: wordleCount,
@@ -24,7 +26,9 @@ const counts = {
   bonds: D.connections.length,
   strands: D.strands.length,
   umactually: D.umactually.length,
-  umquestions: umQCount
+  umquestions: umQCount,
+  quotes: D.quotes.length,
+  quotecount: quoteCount
 };
 
 fs.writeFileSync(

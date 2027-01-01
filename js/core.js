@@ -287,7 +287,7 @@
               r.retry ? el('button.btn.ghost', { text: r.retry, onclick: () => { sheet.close(); ctx.restart(); } }) : null,
               r.share ? el('button.btn.ghost', { onclick: () => D20.share(typeof r.share === 'function' ? r.share(secs) : r.share), text: 'Share' }) : null,
               el('button.btn', { text: nextText(r), onclick: () => { sheet.close(); (r.onnext || ctx.next)(); } })),
-            el('a.quiet', { href: '#/', text: 'All seven games', onclick: () => sheet.close() })
+            el('a.quiet', { href: '#/', text: 'All eight games', onclick: () => sheet.close() })
           ], { cls: 'result' });
           sheet.el.prepend(el('div.wrap', { cls: r.won === false ? 'lost' : '', 'aria-hidden': 'true', html: '<i>' + D20I.motif(def.print[vibe() === 'dropout' ? 1 : 0]) + '</i>' }));
         };
@@ -394,11 +394,11 @@
     return QUIPS[idx];
   }
 
-  // 7 glowing runes/facets around the giant D20 — one per game!
-  const RUNES = [[200, 32], [250, 56], [258, 108], [226, 144], [174, 144], [142, 108], [150, 56]];
+  // 8 glowing runes/facets around the giant D20 — one per game!
+  const RUNES = [[200, 22], [244, 40], [262, 84], [244, 128], [200, 146], [156, 128], [138, 84], [156, 40]];
   function scene() {
     const isDrop = vibe() === 'dropout';
-    const played = D20.games.map(g => doneOf(g) > 0), litCount = played.filter(Boolean).length, all = played.length === 7 && played.every(Boolean);
+    const played = D20.games.map(g => doneOf(g) > 0), litCount = played.filter(Boolean).length, all = played.length === 8 && played.every(Boolean);
     const domeBg = '<defs><radialGradient id="dg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#4c1d95" stop-opacity=".9"/><stop offset="100%" stop-color="#0b0618" stop-opacity="1"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8" stop-opacity=".28"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></linearGradient></defs>'
       + '<rect x="-400" y="0" width="1200" height="170" fill="url(#dg)"/>'
       + '<path d="M200 10 380 165H20z" fill="url(#beam)"/>'
@@ -424,8 +424,8 @@
       return '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + (on ? '7.5' : '5.5') + '" fill="' + (on && g ? g.color : 'var(--die-off)') + '" stroke="' + (on ? '#fef08a' : '#8b5cf6') + '" stroke-opacity="' + (on ? '1' : '.45') + '" stroke-width="' + (on ? '2' : '1.2') + '"/>';
     }).join('');
 
-    const badge = all ? '<text x="200" y="156" text-anchor="middle" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="13" fill="#fee123" letter-spacing="2">★ NATURAL 20! ★</text>' : '';
-    return '<svg viewBox="0 0 400 165" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + (all ? 'A glowing D20 with all 7 game runes lit' : 'A giant D20 inside the Dome with ' + litCount + ' of 7 game runes lit') + '">' + (isDrop ? dropBg : domeBg) + die + runes + badge + '</svg>';
+    const badge = all ? '<text x="200" y="160" text-anchor="middle" font-family="Zilla Slab,Georgia,serif" font-weight="700" font-size="12.5" fill="#fee123" letter-spacing="2">★ NATURAL 20! ★</text>' : '';
+    return '<svg viewBox="0 0 400 165" preserveAspectRatio="xMidYMid meet" role="img" aria-label="' + (all ? 'A glowing D20 with all 8 game runes lit' : 'A giant D20 inside the Dome with ' + litCount + ' of 8 game runes lit') + '">' + (isDrop ? dropBg : domeBg) + die + runes + badge + '</svg>';
   }
 
   function vibeSwitch() {
@@ -451,14 +451,14 @@
     main().innerHTML = '';
     main().append(el('div.hub', {},
       el('header.mast', {},
-        el('div.ears', {}, el('span', { text: '25 seasons · 7 games · 0 nat 1s promised' }), iconBtn(D20I.gear, 'Settings', showSettings)),
+        el('div.ears', {}, el('span', { text: '25 seasons · 8 games · 0 nat 1s promised' }), iconBtn(D20I.gear, 'Settings', showSettings)),
         el('h1', { text: 'Dimension 2027' }),
         el('div.dateline', {}, el('span', { text: date }), el('b', { text: datelineQuip() }))),
       el('div.scene', {}, el('div.view', { html: scene() }), vibeSwitch()),
       el('div.lede', {},
         el('div', {},
-          el('h2', { text: 'Seven games across the Dome' }),
-          el('p', { text: lit === 7 ? 'Natural 20! Every rune is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all seven D20 runes: ' + lit + ' of 7 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds.' })),
+          el('h2', { text: 'Eight games across the Dome' }),
+          el('p', { text: lit === 8 ? 'Natural 20! Every rune is lit — ' + done + ' of ' + total + ' puzzles solved.' : lit ? 'Finish one puzzle in each game to light all eight D20 runes: ' + lit + ' of 8 lit, ' + done + ' of ' + total + ' solved.' : total + ' Dimension 20 & Dropout puzzles across all 25 season worlds.' })),
         el('div.row-btns', {},
           lastDef ? el('a.btn', { href: '#/' + lastDef.id, text: 'Back to ' + lastDef.name }) : null,
           el('button.btn.ghost', { onclick: surprise, text: 'Roll a random game' }))),

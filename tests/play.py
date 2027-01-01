@@ -44,8 +44,8 @@ def run_tests():
         page.goto(base, wait_until="networkidle")
         assert "Dimension 2027" in page.locator(".mast h1").text_content()
         cards = page.locator(".shelf .card")
-        assert cards.count() == 7, f"Expected 7 game cards, got {cards.count()}"
-        print("PASS: Hub renders 7 game cards")
+        assert cards.count() == 8, f"Expected 8 game cards, got {cards.count()}"
+        print("PASS: Hub renders 8 game cards (even 2-col mobile & 4-col desktop grid)")
 
         # Toggle Dropout vibe & Dark mode via Settings
         page.locator(".vibe button", has_text="Dropout").click()
@@ -169,20 +169,36 @@ def run_tests():
         page.wait_for_timeout(250)
         print("PASS: Um, Actually... solved 5/5 (Fantasy High)")
 
-        # Return to hub & reload to verify persistence + all 7 runes lit (NATURAL 20!)
+        # 8. Quote the Dome — answer all 5 Fantasy High quotes perfectly
+        page.goto(base + "#/quotes/fh")
+        page.locator(".qt-card").wait_for(state="visible", timeout=5000)
+        close_help_if_open(page)
+        qt_qs = page.evaluate("D20_DATA.quotes[0].q")
+        for qi, q in enumerate(qt_qs):
+            page.locator(".um-opt").nth(q["a"]).click()
+            assert page.locator(".um-why").is_visible()
+            page.locator(".um-nav .btn").click()
+            page.wait_for_timeout(80)
+        page.locator(".sheet.on .sheet-card.result").wait_for(state="visible", timeout=5000)
+        assert "5 / 5" in page.locator(".sheet.on").text_content()
+        page.locator(".sheet.on .sheet-head .icon-btn").click()
+        page.wait_for_timeout(250)
+        print("PASS: Quote the Dome solved 5/5 (Fantasy High)")
+
+        # Return to hub & reload to verify persistence + all 8 runes lit (NATURAL 20!)
         page.goto(base + "#/")
         page.locator(".shelf .card").first.wait_for(state="visible", timeout=5000)
         page.reload(wait_until="networkidle")
         lede_text = page.locator(".lede p").text_content()
-        assert "Natural 20!" in lede_text, f"Expected all 7 runes lit, got: {lede_text}"
+        assert "Natural 20!" in lede_text, f"Expected all 8 runes lit, got: {lede_text}"
         hero_svg = page.locator(".scene svg").inner_html()
         assert "NATURAL 20!" in hero_svg
         ls_keys = page.evaluate("Object.keys(localStorage)")
         assert all(k.startswith("d20:") for k in ls_keys), f"Unexpected storage keys: {ls_keys}"
-        print(f"PASS: Persistence across reload verified, all 7 D20 runes lit! Keys: {ls_keys}")
+        print(f"PASS: Persistence across reload verified, all 8 D20 runes lit! Keys: {ls_keys}")
         ctx.close()
 
-        # --- Mobile viewport layout & overflow audit across hub + all 7 games ---
+        # --- Mobile viewport layout & overflow audit across hub + all 8 games ---
         mctx = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
         mp = mctx.new_page()
         mp.on("console", lambda m: console_errors.append(m.text) if m.type == "error" else None)
@@ -196,6 +212,7 @@ def run_tests():
             ("#/boxofdoom/cloudward", ".bx-box"),
             ("#/dome/ccod", ".cw-grid"),
             ("#/umactually/dropout", ".um-card"),
+            ("#/quotes/cloudward", ".qt-card"),
         ]:
             mp.goto(base + route)
             mp.locator(sel).first.wait_for(state="visible", timeout=5000)
@@ -203,7 +220,7 @@ def run_tests():
                 close_help_if_open(mp)
             overflow = mp.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
             assert overflow <= 1, f"Mobile horizontal overflow ({overflow}px) on route {route}"
-        print("PASS: Mobile 390x844 viewport has zero horizontal overflow across hub + all 7 games")
+        print("PASS: Mobile 390x844 viewport has zero horizontal overflow across hub + all 8 games")
         mctx.close()
         browser.close()
 

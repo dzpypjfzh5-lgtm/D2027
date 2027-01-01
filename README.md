@@ -1,10 +1,10 @@
 # Dimension 2027 (D2027)
 
-A fan-made, offline-ready Progressive Web App featuring **seven Dimension 20 & Dropout puzzle games** across **all 25 season worlds** — built with zero build tools, zero adverts, and optional timers, hosted on GitHub Pages.
+An offline-ready Progressive Web App featuring **eight Dimension 20 & Dropout puzzle games** across **all 25 season worlds** — built with zero build tools and hosted on GitHub Pages.
 
 Play online: **https://dzpypjfzh5-lgtm.github.io/D2027/**
 
-## The Seven Games
+## The Eight Games
 
 Every game features all **25 categories** — covering every aired Dimension 20 campaign through late 2026 (grouped cleanly into **Intrepid Heroes**, **Side Quests**, and **Dropout & Bonus**, including *Game Changer*, *Make Some Noise*, *Time Quangle*, and *Dimension 20: On a Bus!*):
 
@@ -15,11 +15,12 @@ Every game features all **25 categories** — covering every aired Dimension 20 
 5. **Box of Doom** (*Letter Boxed*) — **25 12-letter season boxes**, each with a guaranteed two-word solution starring an iconic season word, full D20 bonus vocabulary, and 3-stage hints.
 6. **The Dome** (*The Crossword*) — **25 11×11 full crosswords** packed with season deep cuts, cast gags, and British/Australian general fill.
 7. **Um, Actually...** (*Dropout’s Um, Actually*) — **25 season decks × 5 handcrafted statements (125 lore challenges)** where you spot the sneaky factual error, buzz in, read the Host’s Note, and earn 1–3 stars.
+8. **Quote the Dome** (*Who Said It?*) — **25 season decks × 5 iconic Dimension 20 & Dropout quotes (125 quotes)** where you guess who delivered the line, unlock scene context, and earn 1–3 stars.
 
 ## Features
 
 - **Two Studio Themes**: Toggle right on the front page between **The Dome** (neon-purple & cyan tabletop studio) and **Dropout** (Sam Reich’s electric `#fee123` *Game Changer* stage), each with full **Light**, **Dark**, **Auto**, and **High Contrast** modes.
-- **Interactive D20 Progress Hero**: Finishing at least one puzzle in each of the 7 games lights up its rune around the central D20 — light all 7 for a **NATURAL 20!**
+- **Interactive D20 Progress Hero**: Finishing at least one puzzle in each of the 8 games lights up its rune around the central D20 — light all 8 for a **NATURAL 20!**
 - **Offline PWA**: Add to your phone or tablet home screen to play anywhere without internet. Progress saves locally under isolated `d20:` storage keys.
 - **British & Australian Spelling**: General clues and answers use British/Australian spelling (`colour`, `yoghurt`, `centred`, `catalogue`), while official Dimension 20 and Dropout proper nouns stay true to canon.
 

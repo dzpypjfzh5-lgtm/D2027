@@ -1,6 +1,6 @@
 /* D2027 Service Worker: caches the entire PWA for full offline play.
    Uses a dedicated d2027- cache prefix so it never collides with other apps on github.io. */
-const CACHE = 'd2027-v2';
+const CACHE = 'd2027-v3';
 const FILES = [
   './',
   'index.html',
@@ -22,6 +22,7 @@ const FILES = [
   'js/games/strands.js',
   'js/games/boxofdoom.js',
   'js/games/umactually.js',
+  'js/games/quotes.js',
   'data/seasons.js',
   'data/index.js',
   'data/wordle.js',
@@ -30,7 +31,8 @@ const FILES = [
   'data/dome.js',
   'data/strands.js',
   'data/boxofdoom.js',
-  'data/umactually.js'
+  'data/umactually.js',
+  'data/quotes.js'
 ];
 
 self.addEventListener('install', e => {

@@ -17,6 +17,7 @@ require(path.join(ROOT, 'data/dome'));
 require(path.join(ROOT, 'data/strands'));
 require(path.join(ROOT, 'data/boxofdoom'));
 require(path.join(ROOT, 'data/umactually'));
+require(path.join(ROOT, 'data/quotes'));
 
 const D = global.D20_DATA;
 const seasonIds = SEASONS.map(s => s.id);
@@ -192,9 +193,24 @@ D.umactually.forEach(d => {
 });
 ok(`Um, Actually...: ${D.umactually.length} decks, ${totalUm} lore statements`);
 
-// 8. Index counts match
+// 8. Quote the Dome
+checkSeasonAlign('quotes', D.quotes);
+let totalQuotes = 0;
+D.quotes.forEach(d => {
+  if (!Array.isArray(d.q) || d.q.length !== 5) fail(`quotes ${d.id}: expected 5 quotes`);
+  d.q.forEach((q, qi) => {
+    if (!q.q || q.q.length < 6) fail(`quotes ${d.id} q${qi}: quote too short`);
+    if (!Array.isArray(q.opts) || q.opts.length !== 4) fail(`quotes ${d.id} q${qi}: expected 4 options`);
+    if (typeof q.a !== 'number' || q.a < 0 || q.a > 3) fail(`quotes ${d.id} q${qi}: invalid answer index ${q.a}`);
+    if (!q.ctx || q.ctx.length < 10) fail(`quotes ${d.id} q${qi}: missing context`);
+    totalQuotes++;
+  });
+});
+ok(`Quote the Dome: ${D.quotes.length} decks, ${totalQuotes} iconic quotes`);
+
+// 9. Index counts match
 const C = D.counts;
-if (C.wordle !== totalW || C.mini !== 25 || C.dome !== 25 || C.boxofdoom !== 25 || C.bonds !== 25 || C.strands !== 25 || C.umactually !== 25 || C.umquestions !== totalUm) {
+if (C.wordle !== totalW || C.mini !== 25 || C.dome !== 25 || C.boxofdoom !== 25 || C.bonds !== 25 || C.strands !== 25 || C.umactually !== 25 || C.umquestions !== totalUm || C.quotes !== 25 || C.quotecount !== totalQuotes) {
   fail(`data/index.js counts mismatch: ${JSON.stringify(C)}`);
 } else ok(`data/index.js counts match (${JSON.stringify(C)})`);
 
