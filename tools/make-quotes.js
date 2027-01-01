@@ -29,19 +29,19 @@ const RAW = {
       ctx: 'Reformed werewolf and Aguefort guidance counsellor Jawbone comforting Adaine through a panic attack — one of Dimension 20’s warmest moments.'
     },
     {
-      q: 'Being mistaken about the nature of something and discovering its true nature is one of my favourite things in the world to do.',
+      q: 'Being mistaken about the nature of something and discovering its true nature is my favorite thing in the world to do.',
       opts: ['Ayda Aguefort (Brennan Lee Mulligan)', 'Adaine Abernant (Siobhan Thompson)', 'Riz Gukgak (Brian Murphy)', 'Kristen Applebees (Ally Beardsley)'],
       ctx: 'Half-phoenix wizard Ayda Aguefort’s disarmingly pure outlook on learning — and why the entire fandom immediately adored her.'
     }
   ],
   tuc: [
     {
-      q: 'Oh, I don’t know. I’ve already been rejected by pigeons. If somebody showed me a little bit of love, I might go for it.',
+      q: 'Oh, I don’t know, I’ve been rejected by pigeons. If someone showed me a little bit of love, I might go for it.',
       opts: ['Sofia Lee (Emily Axford)', 'Misty Moore (Siobhan Thompson)', 'Esther Sinclair (Brennan Lee Mulligan)', 'Iga Lisowski (Siobhan Thompson)'],
       ctx: 'Sofia Lee’s razor-sharp response when Ally warns her not to become the Rat King’s new bride during the sewer battle.'
     },
     {
-      q: '“It is what it is” is a terrible motto — it is what it could be!',
+      q: 'Do you know how it feels to sit there in your room and say “it is what it is”? That never took someone from fucking nowhere to somewhere better.',
       opts: ['Sofia Lee (Emily Axford)', 'Kingston Brown (Lou Wilson)', 'Pete Conlan (Ally Beardsley)', 'Ricky Matsui (Zac Oyama)'],
       ctx: 'Sofia’s heartfelt Chapter II rallying cry, turning Staten Island grit into genuine New York optimism.'
     },
@@ -51,19 +51,19 @@ const RAW = {
       ctx: 'Sweet, impossibly wholesome Ricky Matsui dropping what he treats as a shocking confession — he used to be a regular guy before becoming a firefighter.'
     },
     {
-      q: 'I don’t think I’m getting back up from this one, Soph…',
+      q: 'I think I got into some bad trash. I don’t think I can come back from this one.',
       opts: ['Kugrash (Brian Murphy)', 'Kingston Brown (Lou Wilson)', 'Pete Conlan (Ally Beardsley)', 'Wally Claus (Brennan Lee Mulligan)'],
       ctx: 'The heartbreakingly heroic moment before Kugrash consumes the Everything Bagel to save New York City at the climax of Chapter I.'
     },
     {
-      q: 'Why is it so crazy to want to know where my bones are?',
+      q: 'I found out, if you microwave cheese on a plate you can peel it off and then it’s like a crispy cracker.',
       opts: ['Pete Conlan (Ally Beardsley)', 'Cody Walsh (Brian Murphy)', 'Kugrash (Brian Murphy)', 'Rowan Berry (Siobhan Thompson)'],
-      ctx: 'Pete’s gloriously unhinged Chapter II spiral in the Dreaming Realm, leaving the entire table howling.'
+      ctx: 'Pete tells a doctor what he has been living on. His vitamin levels are not great.'
     }
   ],
   acoc: [
     {
-      q: 'Where is your Bulb now?!',
+      q: 'Where is your Bulb now?',
       opts: ['Lapin Cadbury (Zac Oyama)', 'Amethar Rocks (Lou Wilson)', 'Liam Wilhelmina (Ally Beardsley)', 'Theobald Gumbar (Brian Murphy)'],
       ctx: 'Chocolate-bunny warlock Lapin Cadbury’s spine-chilling retort to the Bulbian clergy — instantly etched into Dimension 20 legend.'
     },
@@ -78,26 +78,26 @@ const RAW = {
       ctx: 'The proud ancestral motto of House Rocks and the Kingdom of Candia — tested to the breaking point throughout Calorum’s Game-of-Thrones bloodbath.'
     },
     {
-      q: 'You lied!!',
+      q: 'I would hit you so hard, if I didn’t think it would kill you.',
       opts: ['Amethar Rocks (Lou Wilson)', 'Jet Rocks (Emily Axford)', 'Ruby Rocks (Siobhan Thompson)', 'Saccharina Frostwhip (Emily Axford)'],
-      ctx: 'Lou Wilson’s thunderous, iconic reaction as King Amethar after Calroy Cruller’s jaw-dropping betrayal.'
+      ctx: 'Amethar’s affectionate reply when his old friend Gustavo Uvano threatens revenge for a prank.'
     },
     {
-      q: 'Slam me down, big style!',
+      q: 'You’re ready to get slammed down, big style!',
       opts: ['Liam Wilhelmina (Ally Beardsley)', 'Theobald Gumbar (Brian Murphy)', 'Amethar Rocks (Lou Wilson)', 'Swifty (Brennan Lee Mulligan)'],
       ctx: 'One of Liam’s peak chaotic-goblin exclamations during Calorum’s otherwise deadly political intrigue.'
     }
   ],
   aso: [
     {
-      q: 'THE BALL IS ROLLING UP!',
-      opts: ['Big Barry Syx (Brian Murphy)', 'Gunthrie Miggles-Rashbax (Lou Wilson)', 'Margaret Encino (Ally Beardsley)', 'Sundry Sidney (Emily Axford)'],
-      ctx: 'Big Barry Syx’s immortal casino rallying cry in Mas Vegas as the Wurst crew’s impossible luck streak defies gravity itself.'
+      q: 'We’re gonna get the 500 back. The ball is rolling up. Never forget that.',
+      opts: ['Gunthrie “Gunnie” Miggles-Rashbax (Lou Wilson)', 'Skip / Norman Takamori (Zac Oyama)', 'Sundry Sidney (Emily Axford)', 'Margaret Encino (Ally Beardsley)'],
+      ctx: 'Gunnie’s unshakeable casino optimism, seconds before security taps the crew on the shoulder.'
     },
     {
-      q: 'Who do you know in this room right now?!',
+      q: 'I’m absolutely loaded with a maxed out 401k. I think I’ll stick with what I’m doing, but it’s so great to talk to you.',
       opts: ['Margaret Encino (Ally Beardsley)', 'Riva (Siobhan Thompson)', 'Sundry Sidney (Emily Axford)', 'Norman “Skip” Takamori (Zac Oyama)'],
-      ctx: 'Corporate powerhouse Margaret Encino ruthlessly grilling a rival mid-combat while banking on her phone — peak Starstruck energy.'
+      ctx: 'Margaret politely turns down Norman’s job offer in the premiere.'
     },
     {
       q: 'If you give me a bag of drugs, you’ll never see me again.',
@@ -122,14 +122,14 @@ const RAW = {
       ctx: 'Little Red Riding Hood (Ylfa) reflecting with devastating honesty while chatting with the Baba Yaga.'
     },
     {
-      q: 'Wait — the caterpillar is chasing the butterfly?!',
-      opts: ['Brennan Lee Mulligan (DM)', 'Brian Murphy (Gerard)', 'Zac Oyama (Puss in Boots)', 'Ally Beardsley (Timothy Goose)'],
-      ctx: 'Brennan completely short-circuiting after Emily casually announces Ylfa wandered off the path to watch a caterpillar chase a butterfly.'
+      q: 'I want to watch the caterpillar chase the butterfly.',
+      opts: ['Lou Wilson (Pinocchio)', 'Ally Beardsley (Timothy Goose)', 'Brennan Lee Mulligan (DM)', 'Zac Oyama (Puss in Boots)'],
+      ctx: 'Ylfa says she left the path to follow a caterpillar that was chasing a butterfly, and the table can’t let it go.'
     },
     {
-      q: 'The real friends — the ones that make miracles happen — they see the wolf in you and love it too.',
-      opts: ['Mother Timothy Goose (Ally Beardsley)', 'Pinocchio (Lou Wilson)', 'Puss in Boots (Zac Oyama)', 'Rosamund du Prix (Siobhan Thompson)'],
-      ctx: 'One of Neverafter’s most beloved, tear-jerking lines from Episode 4 as the fairy-tale party binds together against the dark.'
+      q: 'The real friends, the ones that make miracles happen, the ones greater than any treasure you could find on any adventure, they see the wolf in you and love it too.',
+      opts: ['Ylfa’s grandmother (Brennan Lee Mulligan)', 'Mother Timothy Goose (Ally Beardsley)', 'Rosamund du Prix (Siobhan Thompson)', 'Puss in Boots (Zac Oyama)'],
+      ctx: 'Ylfa’s grandmother comforts her after the wolf: “You’re not a monster.”'
     },
     {
       q: 'I’m the Prince of Shoeberg, motherfucker!',
@@ -137,9 +137,9 @@ const RAW = {
       ctx: 'Pinocchio’s fake royal title snowballs once real royals Gerard and Rosamund believe him.'
     },
     {
-      q: 'It is never wrong to tell the truth about who you are.',
-      opts: ['Rosamund du Prix (Siobhan Thompson)', 'Ylfa Snorgelsson (Emily Axford)', 'Gerard of Greenleigh (Brian Murphy)', 'The Fairy Godmother (Brennan Lee Mulligan)'],
-      ctx: 'A resonant truth-reclaiming moment from Neverafter’s fairy-tale heroes as they fight to rewrite their own stories.'
+      q: 'Live your life without apology, little girl. It is never wrong to tell the truth about what you are.',
+      opts: ['La Bête (Brennan Lee Mulligan)', 'Rosamund du Prix (Siobhan Thompson)', 'Mother Timothy Goose (Ally Beardsley)', 'Gerard of Greenleigh (Brian Murphy)'],
+      ctx: 'La Bête’s advice to Ylfa.'
     }
   ],
   cloudward: [
@@ -160,12 +160,12 @@ const RAW = {
       ctx: 'Maxwell starts calling his brother “so solid”, and the rest of the crew (and the cast) run with it.'
     },
     {
-      q: '“Where did you get katanas?” — “I found them on the ground!”',
-      opts: ['Olethra MacLeod (Ally Beardsley)', 'Marya Junková (Emily Axford)', 'Montgomery LaMontgommery (Lou Wilson)', 'Daisuke Bucklesby (Zac Oyama)'],
-      ctx: 'Classic chaotic Wind Rider energy aboard the Zephyr — never question how Olethra acquired an arsenal.'
+      q: '“How did you get those?” — “I found ’em on the ground.”',
+      opts: ['Wealwell Gotch (Brennan Lee Mulligan)', 'Montgomery LaMontgommery (Lou Wilson)', 'Daisuke Bucklesby (Zac Oyama)', 'Olethra MacLeod (Ally Beardsley)'],
+      ctx: 'Van asks Wealwell where his pair of katanas came from. Marya’s follow-up: “Ground katanas?”'
     },
     {
-      q: 'Hey, I don’t kiss and tell…',
+      q: 'Hey, I don’t kiss and tell, baby.',
       opts: ['Daisuke Bucklesby (Zac Oyama)', 'Maxwell Gotch (Brian Murphy)', 'Montgomery LaMontgommery (Lou Wilson)', 'Wealwell Gotch (Brennan Lee Mulligan)'],
       ctx: 'Zac Oyama’s effortlessly smooth, deadpan gunslinger Daisuke Bucklesby in the Cloudward, Ho! premiere, “On High We Go”.'
     }
@@ -187,9 +187,9 @@ const RAW = {
       ctx: 'One of City Council of Darkness’s most quotable deadpan-ominous lines that fans couldn’t stop repeating all summer 2026.'
     },
     {
-      q: 'DON’T BE MEAN TO BETH!!',
+      q: 'He’s being so rude to Beth. He’s being mean to Beth! He’s a bad husband!',
       opts: ['Mitch (Brian Murphy)', 'Zaeth (Zac Oyama)', 'Lavonte (Lou Wilson)', 'Vesper (Emily Axford)'],
-      ctx: 'The Red Iron Coterie’s fiercely protective rallying yell that instantly became a fan-favourite CCoD soundbite.'
+      ctx: 'Mitch decides that Beth’s husband is the next injustice to feed on.'
     },
     {
       q: 'You’re fired.',
@@ -231,9 +231,9 @@ const RAW = {
       ctx: 'Sokhbarr deadpanning out an 800-foot tower window after the villains trick Olag into leaping straight down to duel the heroes of Light.'
     },
     {
-      q: 'Tiny one — your friend is safe for now, and you will fall here today… wait, what?! Where did everyone go?!',
+      q: 'Tiny one, your friend is safe for now. But we’ll hunt him down to the ends of this planet, and you will fall here today…',
       opts: ['Leiland (Matthew Mercer)', 'Sokhbarr (Mike Trapp)', 'Efink Murderdeath (Amy Vorpahl)', 'Lilith (Erika Ishii)'],
-      ctx: 'Poor Leiland spent the whole volcano battle blinded by his spun helmet fighting one halfling, only to turn around and find everyone else already gone.'
+      ctx: 'Leiland turns mid-threat and finds that the rest of the party has already gone.'
     },
     {
       q: 'You sided with a guy called the Lord of Shadows! — “Yes!” — “Yaaaay!” — “STOP APPLAUDING!”',
@@ -241,13 +241,13 @@ const RAW = {
       ctx: 'Every villain at the table immediately cheering Markus for joining the obviously evil Lord of Shadows, with Lilith defiantly clapping afterward.'
     },
     {
-      q: 'Wait… do I happen to see a parachuting halfling? — “One last chance at vengeance!”',
+      q: '“Do I happen to see a parachuting halfling?” — “One last chance at vengeance!”',
       opts: ['Leiland & Maggie (Matt Mercer & Rekha Shankar)', 'Sokhbarr & Efink (Mike Trapp & Amy Vorpahl)', 'Markus & Lilith (Ify Nwadiwe & Erika Ishii)', 'Brennan & Hamhead (Brennan Lee Mulligan)'],
       ctx: 'Matt Mercer’s dramatic spark of renewed villainous purpose mid-plummet when he spots a tiny halfling floating by.'
     },
     {
-      q: '…Okay, well. Looks like I made the right move.',
-      opts: ['John Feathers the bribed Eagle (Brennan Lee Mulligan)', 'Olag the Orc (Brennan Lee Mulligan)', 'Zaul’nazh (Brennan Lee Mulligan)', 'Hamhead (Brennan Lee Mulligan)'],
+      q: 'Shit, okay, well. Looks like I made the right move.',
+      opts: ['The bribed eagle (Brennan Lee Mulligan)', 'Zaul’nazh (Brennan Lee Mulligan)', 'Olag the Orc (Brennan Lee Mulligan)', 'Hamhead (Brennan Lee Mulligan)'],
       ctx: 'After Markus bribes a noble Tolkien-style eagle into switching to the evil side and it witnesses the villains’ volcanic carnage.'
     }
   ],
@@ -263,19 +263,19 @@ const RAW = {
       ctx: 'Jaded action-figure master of disguise Rick Diggins Prime taking a massive cigar puff after being lost between car seats by his previous family.'
     },
     {
-      q: 'What do I see? A peanut on a tray… A PEANUT! Dylan is allergic to peanuts!',
-      opts: ['Car-Go Jones (Travis McElroy)', 'Bean (Griffin McElroy)', 'Rick Diggins (Justin McElroy)', 'ti-83 (Lily Du)'],
-      ctx: 'The jaw-dropping wham moment when Travis realizes Felix Flick is blackmailing the animated toys with a single peanut.'
+      q: 'A peanut on a tray. A peanut! Son of a bitch!',
+      opts: ['Travis McElroy (Car-Go Jones)', 'Griffin McElroy (Bean)', 'Justin McElroy (Rick Diggins)', 'Lily Du (ti-83)'],
+      ctx: 'Travis looks over Felix’s desk and remembers that Dylan is allergic to peanuts.'
     },
     {
-      q: 'I love that this guy’s main persona is a bald, French lunatic!',
+      q: 'I love that Rick Diggins Prime is a bald, French lunatic! Incredible.',
       opts: ['Brennan Lee Mulligan (DM)', 'Griffin McElroy (Bean)', 'Clint McElroy (Boomer)', 'Lily Du (ti-83)'],
       ctx: 'Brennan losing it behind the screen as Justin McElroy unveils yet another absurd persona under Rick Diggins’s interchangeable outfits.'
     },
     {
-      q: 'Wait — I’m a dinosaur right now, so technically I don’t owe Garbanzo Buglass a single cent!',
+      q: 'That seems a little bit extreme. Friend, have you considered some other alternatives to murder?',
       opts: ['Rick Diggins (Justin McElroy)', 'Boomer Coleoptera (Clint McElroy)', 'Bean (Griffin McElroy)', 'Agnes (Jessica Ross)'],
-      ctx: 'The running gag that every single Rick Diggins identity owes mob debt EXCEPT Digginsaurus Rick, and somehow nobody connects the dots.'
+      ctx: 'Rick’s response when Car-Go asks to be cut free so he can go and kill someone.'
     }
   ],
   leviathan: [
@@ -290,19 +290,19 @@ const RAW = {
       ctx: 'Cheese’s hilarious Episode 4 reaction upon seeing “Unlucky” Jack Brakkow cleaned up for the first time.'
     },
     {
-      q: 'I’m casting Sparkle Darts!',
+      q: 'I’ve been working on Sparkle Darts, check it out!',
       opts: ['Cheese Stormcrank (Carlos Luna)', 'Myrtle (Aabria Iyengar)', 'Bob Gainglynn (Krystina Arielle)', 'Sunny Biscotto (Marisha Ray)'],
       ctx: 'Self-taught scrap-wizard Cheese never learned the official names of his spells — so Magic Missile became “Sparkle Darts”!'
     },
     {
-      q: 'There’s no pirate who can see the horizon in a squall.',
-      opts: ['Brennan Lee Mulligan (DM / Leviathan lore)', 'Marcid the Typhoon (B. Dave Walters)', 'Jack Brakkow (Matthew Mercer)', 'Myrtle (Aabria Iyengar)'],
-      ctx: 'One of Pirates of Leviathan’s most poetic nautical lines, inspiring the finale title “The Horizon Beyond the Squall”.'
+      q: 'Better safe than sol-rry. Am I right?',
+      opts: ['Sunny Biscotto (Marisha Ray)', 'Marcid the Typhoon (B. Dave Walters)', 'Myrtle (Aabria Iyengar)', 'Jack Brakkow (Matthew Mercer)'],
+      ctx: 'Sunny picks up a home-made staff and a barrel-lid shield, and makes a pun on her god, Sol.'
     },
     {
-      q: 'Pirate insurance is no joke on Leviathan.',
-      opts: ['Brennan Lee Mulligan (DM)', 'Sunny Biscotto (Marisha Ray)', 'Cheese Stormcrank (Carlos Luna)', 'Bob Gainglynn (Krystina Arielle)'],
-      ctx: 'The gloriously mundane bureaucracy of Spyre’s floating city of pirate ships — where liability policies are deadlier than sea monsters.'
+      q: 'You do know that the saying, “drink like a fish” was not instructional, right?',
+      opts: ['Marcid the Typhoon (B. Dave Walters)', 'Sunny Biscotto (Marisha Ray)', 'Cheese Stormcrank (Carlos Luna)', 'Bob Gainglynn (Krystina Arielle)'],
+      ctx: 'Marcid leans in very close to Myrtle to offer some advice.'
     }
   ],
   mice: [
@@ -317,26 +317,26 @@ const RAW = {
       ctx: 'Brennan’s razor-sharp deadpan praise immediately after reading Sam and Rekha’s absurd secret text exchange.'
     },
     {
-      q: 'We are free from the police, free from the bad guys, and this little piggy’s going wee-wee-wee all the way home… Two thoughts occurred to me and I’m sticking this out because justice is at hand!',
+      q: 'We are free from the police, free from the bad guys, and this little piggy’s going wee, wee, wee, wee, wee, wee all the way home.',
       opts: ['Buckster $ Boyd (Sam Reich)', 'Sylvester Cross (Grant O’Brien)', 'Lars Vandenchomp (Ally Beardsley)', 'Gangie Green (Katie Marovitch)'],
       ctx: 'Sam Reich’s oil-baron peccary instantly reversing course the second Brennan reminds him of the murder contract still hanging over his head.'
     },
     {
-      q: 'I’m a very modern, spirited woman, and I’m also 6 foot 8, so let’s just break their fucking skulls.',
+      q: 'I’m a very modern-spirited, progressive woman and I’m also six foot eight, so let’s just break their fucking skulls.',
       opts: ['Constance Brockhollow (Brennan Lee Mulligan)', 'Gangie Green (Katie Marovitch)', 'Daisy D’umpstaire (Rekha Shankar)', 'Lucretia Brockhollow (Brennan Lee Mulligan)'],
       ctx: 'The late Squire’s towering badger daughter on how to deal with the police.'
     },
     {
-      q: 'I’m going to roll to… poop out the window onto him.',
+      q: 'I think I can cushion his fall in a defenestration of Prague. I’m going to take a shit out of the window for him to land in softly.',
       opts: ['Daisy D’umpstaire (Rekha Shankar)', 'Buckster $ Boyd (Sam Reich)', 'Lars Vandenchomp (Ally Beardsley)', 'Sylvester Cross (Grant O’Brien)'],
       ctx: 'The infamous Mice & Murder Natural 20 moment that permanently altered Brennan Lee Mulligan’s brain chemistry.'
     }
   ],
   mismag: [
     {
-      q: 'Eat trash, beat trash! Goat House!',
-      opts: ['Whitney Jammer (Lou Wilson)', 'Evan Kelmp (Brennan Lee Mulligan)', 'Dream / K (Erika Ishii)', 'Sam Black (Danielle Radford)'],
-      ctx: 'Jammer’s iconic pep-talk anthem for Gowpenny Academy’s most gloriously chaotic dorm house.'
+      q: 'Not in this house! Eat trash, beat trash, go, goats!',
+      opts: ['Dream / K (Erika Ishii)', 'Sam Black (Danielle Radford)', 'Whitney Jammer (Lou Wilson)', 'Evan Kelmp (Brennan Lee Mulligan)'],
+      ctx: 'Trash talk mid-match, with the Goat House hand signal. “We didn’t practice,” admits Lou.'
     },
     {
       q: 'If you’re not gonna concede, what do you want me to tell your family?',
@@ -349,12 +349,12 @@ const RAW = {
       ctx: 'Lou Wilson bringing elite high-school-basketball captain energy straight into a magical British boarding school.'
     },
     {
-      q: 'Any deal he made is legally invalid because he’s a minor — and we don’t know you!',
+      q: 'Okay, but he’s a minor, so that contract is invalid.',
       opts: ['Sam Black (Danielle Radford)', 'Dream / K (Erika Ishii)', 'Whitney Jammer (Lou Wilson)', 'Evan Kelmp (Brennan Lee Mulligan)'],
       ctx: 'Sam Black literally talking an eldritch demonic entity to death in Episode 3 using contract law and sheer exasperation.'
     },
     {
-      q: 'No, you don’t get to talk out of character! If you’re talking out of character, you have to admit you’re Carlos Luna — I will jump outta this Dome, Carlos!',
+      q: 'No, you don’t get to talk out of character! If you’re talking out of character, you have to admit that you’re Carlos Luna, okay?',
       opts: ['Brennan Lee Mulligan (Evan Kelmp)', 'Lou Wilson (Whitney Jammer)', 'Erika Ishii (K)', 'Aabria Iyengar (GM)'],
       ctx: 'Season 2’s legendary fourth-wall meltdown when K’s talking tablet Tabby (voiced by Carlos Luna) starts roasting Evan out of character.'
     }
@@ -366,9 +366,9 @@ const RAW = {
       ctx: 'Ostentatia Wallace defending her aggressively supportive mobster-vibe dad with unshakable confidence — a fan-favourite line from The Seven.'
     },
     {
-      q: 'Hi, I’m ___! Wanna play?!',
+      q: 'Hey, you guys, I made you friendship bracelets.',
       opts: ['Penny Luckstone (Becca Scott)', 'Sam Nightingale (Persephone Valentine)', 'Zelda Donovan (Brennan Lee Mulligan)', 'Danielle Barkstock (Erika Ishii)'],
-      ctx: 'Becca Scott’s unhinged, terrifyingly cheerful delivery as Agent-88-in-training Penny Luckstone.'
+      ctx: 'Penny’s gift to the Maidens in the first episode. Each bracelet has a little mirror in it.'
     },
     {
       q: 'Maybe for you, it’s not about stepping out of line or stepping into line. Maybe you’re supposed to be the one calling the line to attention.',
@@ -376,9 +376,9 @@ const RAW = {
       ctx: 'Antiope’s sister Corsica delivering one of Dimension 20’s most heartwarming speeches about leadership and disappointing your parents.'
     },
     {
-      q: 'Wait — you’re telling me we get to ride magical horses for our entire senior-year adventuring test?!',
+      q: 'And another thing, I fucking love my horse.',
       opts: ['Katja Cleaver (Rekha Shankar)', 'Penny Luckstone (Becca Scott)', 'Sam Nightingale (Persephone Valentine)', 'Danielle Barkstock (Erika Ishii)'],
-      ctx: 'Horse-girl energy cranked to eleven as Katja and the Seven Maidens storm across Spyre.'
+      ctx: 'Katja, mid-battle with her own mother, works through a list of grievances.'
     },
     {
       q: 'Fuck dragons, let’s go!',
@@ -388,9 +388,9 @@ const RAW = {
   ],
   shriek: [
     {
-      q: 'The rocks can’t hurt my body — I’m a werewolf!',
+      q: 'I just imagine myself one day being the first werewolf on Broadway.',
       opts: ['Terry Talbo (Ify Nwadiwe)', 'Megan Mirror (Ally Beardsley)', 'Tuti IV (Lily Du)', 'Seven (Dani Fernandez)'],
-      ctx: 'Classic monster-college bravado at Bram University where dating-sim charisma matters as much as monster parentage.'
+      ctx: 'Terry on his dream. He is already getting ready for “As I Like It”, a remix of “As You Like It”.'
     },
     {
       clue: true,
@@ -399,9 +399,9 @@ const RAW = {
       ctx: 'Megan Mirror, Ally Beardsley’s ghost student at Bram University.'
     },
     {
-      q: 'I’m an ancient mummy princess trying to survive senior year and a campus mystery.',
+      q: 'Guys want me and girls want to be me.',
       opts: ['Tuti IV (Lily Du)', 'Megan Mirror (Ally Beardsley)', 'Seven (Dani Fernandez)', 'Terry Talbo (Ify Nwadiwe)'],
-      ctx: 'Lily Du bringing royal undead glamour to Gabe Hicks’s Mythic-system monster dating sim.'
+      ctx: 'Megan asks Tuti what her dream is for the year.'
     },
     {
       clue: true,
@@ -410,9 +410,9 @@ const RAW = {
       ctx: 'Seven, Dani Fernandez’s vampire. The Count loves to count, so of course his daughter studies accounting.'
     },
     {
-      q: 'Roll for… flirting? Yes, in this system, flirting is a core combat stat.',
+      q: 'If you’re convincing Mothman, that’s going to be a social roll.',
       opts: ['Gabe Hicks (GM)', 'Ify Nwadiwe (Terry)', 'Dani Fernandez (Seven)', 'Ally Beardsley (Megan)'],
-      ctx: 'Shriek Week’s signature twist on Dimension 20: using the Mythic system to turn senior-year monster romance into high-stakes mechanics.'
+      ctx: 'Gabe Hicks sets up the first roll of the season.'
     }
   ],
   coffin: [
@@ -437,9 +437,9 @@ const RAW = {
       ctx: 'Jasmine and Carlos stumble into the perfect title drop at the emotional climax of the finale.'
     },
     {
-      q: 'Look, I can’t read — so obviously I’m just going to eat this letter.',
+      q: 'I gotta be honest. I’m gonna eat that kid if we leave. Is that bad?',
       opts: ['Squing (Zac Oyama)', 'Wetzel (Carlos Luna)', 'May Wong (Erika Ishii)', 'Dimitri the Bat (Jasmine Bhullar)'],
-      ctx: 'Squing’s all-time greatest running gag across Coffin Run: whenever handed crucial written clues, he simply devours the parchment.'
+      ctx: 'A little girl has just paid May a compliment. Squing is thinking about dinner.'
     }
   ],
   acofaf: [
@@ -464,53 +464,53 @@ const RAW = {
       ctx: 'Prince Andhera desperately trying (and failing hilariously) to project dangerous, mysterious bad-boy vibes at the Bloom.'
     },
     {
-      q: 'Have you read the scandalous new novel “The Green Hunter”?',
+      q: 'Have you read “The Green Hunter”? Everyone is talking about it.',
       opts: ['Lords of the Wing (Lou Wilson & Emily Axford)', 'Wuvvy (Aabria Iyengar)', 'Grandfather (Aabria Iyengar)', 'BINX Choppley (Surena Marie)'],
       ctx: 'Squak and Chirp’s unhinged, totally-real Regency gossip obsession that somehow derailed the entire Fey Court.'
     }
   ],
   ravening: [
     {
-      q: 'Come on, Provolone!',
+      q: 'You’re telling me that guy thinks sex isn’t that great?',
       opts: ['Delissandro Katzon (Lou Wilson)', 'Bishop Raphaniel Charlock (Brennan Lee Mulligan)', 'Colin Provolone (Zac Oyama)', 'Karna Solara (Aabria Iyengar)'],
-      ctx: 'A fan-favourite motivational refrain from The Ravening War — people still shout it to themselves when they need to buckle down!'
+      ctx: 'Delissandro cannot believe what he is hearing.'
     },
     {
-      q: 'That’s war, baby!',
-      opts: ['The Ravening War Table (Episode 1)', 'Matt Mercer (DM)', 'Anjali Bhimani (Lady Amangeaux)', 'Brennan Lee Mulligan (Raphaniel)'],
-      ctx: 'The darkly hilarious Episode 1 title-drop as Matt Mercer drops the cast straight into Calorum’s brutal prequel conflict.'
+      q: 'Hey, it’s slippery on that pretzel. Just a thought. I did this on purpose, but I just want you to be careful.',
+      opts: ['Karna Solara (Aabria Iyengar)', 'Bishop Raphaniel Charlock (Brennan Lee Mulligan)', 'Delissandro Katzon (Lou Wilson)', 'Lady Amangeaux (Anjali Bhimani)'],
+      ctx: 'Karna warns her friends about a trap she laid herself.'
     },
     {
-      q: 'I am merely a humble radish bishop with absolutely nothing suspicious in my vestments.',
+      q: 'I love little cream puff blueberries. Look, so the four of you are important and I’m some guy.',
       opts: ['Bishop Raphaniel Charlock (Brennan Lee Mulligan)', 'Delissandro Katzon (Lou Wilson)', 'Colin Provolone (Zac Oyama)', 'Lady Amangeaux (Anjali Bhimani)'],
-      ctx: 'Brennan playing a wildly unhinged, scheming Bulbian cleric — proving he is somehow even more terrifying as a player than as a DM.'
+      ctx: 'Raphaniel, caught with a weakness for Comida’s street food, explains himself badly.'
     },
     {
-      q: 'Twenty years before Candia’s fall, every slice of cheese and drop of gravy had a secret.',
+      q: 'Mouthfeel’s important. I mean, we’re in Calorum, it makes sense.',
       opts: ['Matthew Mercer (Guest DM)', 'Brennan Lee Mulligan (Raphaniel)', 'Aabria Iyengar (Karna)', 'Lou Wilson (Delissandro)'],
-      ctx: 'Matt Mercer stepping into the Dome to helm a richly gothic, cutthroat prequel to Brennan’s beloved Calorum.'
+      ctx: 'Matt Mercer welcomes the table back to the world of food.'
     },
     {
-      q: 'Never trust a salad politician smiling at a royal banquet.',
+      q: 'It’s time you were eaten. It’s time something was done by the Bulb. I can’t think of anything cool to say.',
       opts: ['Lady Amangeaux Epicée du Peche (Anjali Bhimani)', 'Colin Provolone (Zac Oyama)', 'Delissandro Katzon (Lou Wilson)', 'Karna Solara (Aabria Iyengar)'],
-      ctx: 'Anjali Bhimani commanding every political room in Comida with effortless Regency-meets-Calorum poise.'
+      ctx: 'Amangeaux speaks straight into an enemy’s mind, and the one-liner never arrives.'
     }
   ],
   dadq: [
     {
-      q: 'Wait — I can just charm the guard AND steal his boots? Oh, I love this game!',
-      opts: ['Twyla (Jujubee)', 'Gertrude (Bob the Drag Queen)', 'Princess (Alaska Thunderfuck)', 'Troyánn (Monét X Change)'],
-      ctx: 'Jujubee’s absurdly high-Wisdom fairy ranger Twyla discovering the joy of tabletop chaos in real time.'
+      q: 'I wanna disguise myself as the water.',
+      opts: ['Jujubee (Twyla)', 'Monét X Change (Troyánn)', 'Alaska Thunderfuck (Princess)', 'Bob the Drag Queen (Gertrude)'],
+      ctx: 'Jujubee’s answer to most problems is a disguise. She also offers to be a bed.'
     },
     {
-      q: 'Let me be clear: I am an orc barbarian in a pink skirt, and I am NOT running away.',
-      opts: ['Princess (Alaska Thunderfuck)', 'Gertrude (Bob the Drag Queen)', 'Troyánn (Monét X Change)', 'Twyla (Jujubee)'],
-      ctx: 'Alaska’s Princess Foehammer, the axe-wielding orc barbarian in the pink skirt.'
+      q: 'My character’s not elvish, but she is an Elvish impersonator sometimes.',
+      opts: ['Alaska Thunderfuck (Princess)', 'Bob the Drag Queen (Gertrude)', 'Monét X Change (Troyánn)', 'Jujubee (Twyla)'],
+      ctx: 'Alaska introduces her character in the first episode.'
     },
     {
-      q: 'Have you tried jumping in a pencil skirt?!',
-      opts: ['The Questing Queens (Dungeons & Drag Queens)', 'Brennan Lee Mulligan (DM)', 'Kerwyn Foehammer (Brennan Lee Mulligan)', 'Queen Inira (Brennan Lee Mulligan)'],
-      ctx: 'Peak Dungeons and Drag Queens combat logic — because tactical grid movement must always account for couture.'
+      q: 'If we lose, it’s because y’all cursed these motherfuckin’ die.',
+      opts: ['Monét X Change (Troyánn)', 'Bob the Drag Queen (Gertrude)', 'Alaska Thunderfuck (Princess)', 'Jujubee (Twyla)'],
+      ctx: 'Monét gets the excuses in early, in the last episode of season one.'
     },
     {
       clue: true,
@@ -519,9 +519,9 @@ const RAW = {
       ctx: 'Monét X Change’s Troyánn, the Questing Queens’ archer from under the sea.'
     },
     {
-      q: 'My immortal witch did not leave her tower for mediocre drama — roll the dice, darling.',
-      opts: ['Gertrude (Bob the Drag Queen)', 'Princess (Alaska Thunderfuck)', 'Twyla (Jujubee)', 'Troyánn (Monét X Change)'],
-      ctx: 'Bob the Drag Queen’s Gertrude, the tiefling sorcerer known as the Witch of the Frostmoon.'
+      q: 'You were Mr. Bean three seconds ago. Now you’re Simone Biles, oh okay.',
+      opts: ['Bob the Drag Queen (Gertrude)', 'Alaska Thunderfuck (Princess)', 'Jujubee (Twyla)', 'Monét X Change (Troyánn)'],
+      ctx: 'Bob reacts to Troyánn suddenly landing flips.'
     }
   ],
   mentopolis: [
@@ -531,14 +531,14 @@ const RAW = {
       ctx: 'Hank Green’s signature Mentopolis bit: a true anatomy fact that turns into a threat.'
     },
     {
-      q: 'What are you, four separate dogs?!',
+      q: 'I think we all remember that case. The case of what did I come into this room for?',
       opts: ['Hunch Curio (Mike Trapp)', 'The Fix (Hank Green)', 'Dan Fucks (Freddie Wong)', 'Anastasia Tension (Danielle Radford)'],
-      ctx: 'Mike Trapp’s hardboiled detective Curiosity losing all noir composure in one of Mentopolis’s funniest outbursts.'
+      ctx: 'A cop asks Hunch when he last walked a perp into the station.'
     },
     {
-      q: 'Here’s a fun fact about octopuses — and why you’re about to have a very bad night.',
+      q: 'You know, the tails on a swallowtail butterfly don’t serve any aerodynamic purpose.',
       opts: ['The Fix (Hank Green)', 'Conrad Schintz (Alex Song-Xia)', 'Hunch Curio (Mike Trapp)', 'Imelda Pulse (Siobhan Thompson)'],
-      ctx: 'Hank Green’s signature Mentopolis bit: weaponizing genuine, weirdly specific science trivia as noir mobster intimidation.'
+      ctx: 'Conrad asks The Fix whether he is going to hurt him. This is how the answer starts.'
     },
     {
       q: 'When I’m fighting, the name’s Stacy Fakename.',
@@ -546,16 +546,16 @@ const RAW = {
       ctx: 'Hunch reaches for Mentopolis’s least convincing alias, which the whole party ends up borrowing.'
     },
     {
-      q: 'I’m literally Elias’s Conscience — somebody has to keep this skull from catching fire!',
+      q: 'Sorry, that’s the loudest I’ve ever talked.',
       opts: ['Conrad Schintz (Alex Song-Xia)', 'Anastasia Tension (Danielle Radford)', 'Imelda Pulse (Siobhan Thompson)', 'Hunch Curio (Mike Trapp)'],
-      ctx: 'Alex Song-Xia’s plucky newsboy-cap Conscience trying heroically to steer the Prefrontal PIs toward doing the right thing.'
+      ctx: 'Conrad surprises himself.'
     }
   ],
   burrow: [
     {
-      q: 'Stay together. Stay alert. And everything will surely work out… in the end.',
+      q: 'With me to tell this tale of the ties that bind and the light that blinds are my stupendous stoats. Say hi, stupendous stoats!',
       opts: ['Aabria Iyengar (DM)', 'Tula (Brennan Lee Mulligan)', 'Ava (Erika Ishii)', 'Thorn Vale (Jasper William Cartwright)'],
-      ctx: 'Aabria Iyengar’s deceptively cosy opening narration before Burrow’s End plunges the stoat family straight into Watership-Down-meets-nuclear-horror.'
+      ctx: 'The opening of the first episode of Burrow’s End.'
     },
     {
       q: 'Hey girl, hey!',
@@ -563,100 +563,100 @@ const RAW = {
       ctx: 'Rashawn Scott’s effortlessly warm, endlessly quoted catchphrase as Viola, lighting up the Blue Forest even in its darkest moments.'
     },
     {
-      q: 'I am a mother of two tiny stoats, and if anything touches my kids I will become everybody’s problem!',
+      q: 'Pick your one favorite organ and keep that ’cause we don’t have space for them all.',
       opts: ['Tula (Brennan Lee Mulligan)', 'Viola (Rashawn Nadine Scott)', 'Ava (Erika Ishii)', 'Thorn Vale (Jasper William Cartwright)'],
-      ctx: 'Brennan’s legendary exasperated mom-rage energy as protective paladin-mum Tula.'
+      ctx: 'Tula sets some limits on what Lila can bring along.'
     },
     {
-      q: 'Listen, Grandma’s knees might creak, but my battleaxe still works just fine.',
+      q: 'Yes, when she was younger, your mother went around to quite a lot of burrows, if you know what I mean.',
       opts: ['Ava (Erika Ishii)', 'Tula (Brennan Lee Mulligan)', 'Thorn Vale (Jasper William Cartwright)', 'Phoebe (Aabria Iyengar)'],
-      ctx: 'Erika Ishii’s fiercely unhinged barbarian grandmother stoat, ready to bite a bear’s ankles at a moment’s notice.'
+      ctx: 'Ava tells her grandchildren more about Tula than Tula would like.'
     },
     {
-      q: 'Wait — that glowing “Blue” isn’t magic at all… it’s a nuclear reactor?!',
-      opts: ['The Stoat Family discovering Last Bast', 'Dr. Wenabocker (Carlos Luna)', 'Lukas (Aabria Iyengar)', 'The First Stoats (Aabria Iyengar)'],
-      ctx: 'Burrow’s End’s jaw-dropping genre twist revealing the chilling scientific origin of the Blue Forest.'
+      q: 'I don’t know, it seems like there’s a new cult leader in town, and it’s probably me.',
+      opts: ['Lila (Izzy Roland)', 'Jaysohn (Siobhan Thompson)', 'Ava (Erika Ishii)', 'Viola (Rashawn Nadine Scott)'],
+      ctx: 'Lila, on the appeal of Light, the Blue and being in charge.'
     }
   ],
   nsbu: [
     {
-      q: 'Hiding your feelings is a form of dishonesty, and I do NOT tolerate my henchmen being dishonest with me.',
+      q: 'You guys tell me if this is a terrible idea. What if I try to crush G13’s skull the perfect amount?',
       opts: ['Liv Skyler / Kingskin (Alex Song-Xia)', 'Paula Donvalson / Jack Manhattan (Izzy Roland)', 'Andy “Dang” Litefoot / Greg Stocks (Jacob Wysocki)', 'Wendell Morris / Vic Ethanol (Ify Nwadiwe)'],
-      ctx: 'Alex Song-Xia playing an imposing mob kingpin who enforces aggressive emotional vulnerability among his goons.'
+      ctx: 'Liv, piloting the huge Kingskin, offers to help.'
     },
     {
-      q: '“Wait a minute… are you the rogue cop from the tape?” — “No.” — “…Then I don’t know!”',
+      q: '“Wait a minute. Are you Jack Manhattan?” — “No.” — “Then I don’t know.”',
       opts: ['Brennan Lee Mulligan & Izzy Roland', 'Jacob Wysocki & Ify Nwadiwe', 'Rekha Shankar & Alex Song-Xia', 'Ally Beardsley & Brennan Lee Mulligan'],
       ctx: 'One of Brennan’s funniest instant brain-breaks when Izzy’s Jack Manhattan casually flat-out denies his own action-hero identity.'
     },
     {
-      q: 'I’d like to use my wish to reset our kill counts back to zero.',
-      opts: ['Greg Stocks / Dang (Jacob Wysocki)', 'Vic Ethanol / Wendell (Ify Nwadiwe)', 'Jennifer Drips / Russell (Ally Beardsley)', 'G13 / Usha Rao (Rekha Shankar)'],
-      ctx: 'Jacob Wysocki hilariously wiping away Vic Ethanol’s staggering ~250-million-person action-movie collateral-damage record.'
+      q: 'How do we get back, you little fuck? I have a Hinge date on Thursday!',
+      opts: ['Jennifer Drips / Russell Feeld (Ally Beardsley)', 'G13 / Usha Rao (Rekha Shankar)', 'Greg Stocks / Dang (Jacob Wysocki)', 'Vic Ethanol / Wendell Morris (Ify Nwadiwe)'],
+      ctx: 'Russell’s plans do not include being stuck in an action movie.'
     },
     {
-      q: 'It’s time for a full-blown arcade-dance revolution!',
+      q: 'Do people ever not believe that you’re a vampire?',
       opts: ['Andy “Dang” Litefoot (Jacob Wysocki)', 'Paula Donvalson (Izzy Roland)', 'Usha Rao (Rekha Shankar)', 'Liv Skyler (Alex Song-Xia)'],
-      ctx: 'Jacob Wysocki turning Dave’s Video’s sweet strip-mall regular into an exploding-dice ’80s action legend (“Dang Dang Revolution”).'
+      ctx: 'Dang makes conversation in a corner. The reply: “I’m from ‘Dracula’.”'
     },
     {
-      q: 'I’m a 100-year-old grandmother trapped inside a sleek hacker spy’s body — let’s blow up a helicopter!',
+      q: 'During the prohibition, I made my own alcohol.',
       opts: ['Usha Rao / G13 (Rekha Shankar)', 'Paula Donvalson / Jack Manhattan (Izzy Roland)', 'Russell Feeld / Jennifer Drips (Ally Beardsley)', 'Liv Skyler / Kingskin (Alex Song-Xia)'],
-      ctx: 'Rekha Shankar stealing every single scene as fearless centenarian Usha Rao piloting top secret agent G13.'
+      ctx: 'Usha reminds everyone how old she is.'
     }
   ],
   titan: [
     {
-      q: 'You can do anything, not everything.',
+      q: 'Basically, you can do anything you want, but you can’t do everything you want.',
       opts: ['Brennan Lee Mulligan (DM)', 'Xavier Woods (Julius Mortem)', 'Kofi Kingston (Adonis)', 'Bayley (Thea Kitterloo)'],
-      ctx: 'Brennan’s genuinely inspiring piece of tabletop advice to the WWE Superstars playing D&D for the first time — fans loved it so much they framed it.'
+      ctx: 'Brennan explains a turn to wrestlers who are new to D&D.'
     },
     {
-      q: 'I try to clock a hot guy to steal from.',
+      q: 'Classic male, talking himself in circles.',
       opts: ['Tabatha (Chelsea Green)', 'Thea Kitterloo (Bayley)', 'Julius Mortem (Xavier Woods)', 'Adonis (Kofi Kingston)'],
-      ctx: 'WWE heel icon Chelsea Green immediately embracing chaotic Tabaxi rogue energy on Episode 1 — and instantly winning over the entire D20 fandom.'
+      ctx: 'Tabatha cuts into Julius’s very long point about everybody’s goals.'
     },
     {
-      q: 'Hold on, I know a guy in my kingdom — let me call my chiropractor for the Fate!',
+      q: 'Those two handsome kids painted my ugly face on their faces.',
       opts: ['Adonis (Kofi Kingston)', 'Julius Mortem (Xavier Woods)', 'Thea Kitterloo (Bayley)', 'Tabatha (Chelsea Green)'],
-      ctx: 'Kofi’s legendary running bit in Titan Takedown where King Adonis personally knows every blue-collar tradesperson in Ancient Greece, from plumbers to chiropractors.'
+      ctx: 'Adonis spots his first real fans in the crowd.'
     },
     {
-      q: 'CAT 20!!',
+      q: 'Someone behind this wall better be keeping track of this. Cat 20, baby!',
       opts: ['Tabatha (Chelsea Green)', 'Thea Kitterloo (Bayley)', 'Julius Mortem (Xavier Woods)', 'Adonis (Kofi Kingston)'],
-      ctx: 'Fans still demand “Cat 20” merch after Chelsea Green’s Tabaxi rogue brought purr-fect pro-wrestling trash talk to the Box of Doom.'
+      ctx: 'Brennan’s reply: “If we don’t sell cat 20 merch, I don’t know what we’re doing as a company.”'
     },
     {
-      q: 'Welcome back to the arena — and that Minotaur just took a top-rope suplex straight through an Ancient Greek column!',
-      opts: ['Murph & Ify (Commentary Booth)', 'Brennan Lee Mulligan (DM)', 'Xavier Woods (Julius Mortem)', 'Kofi Kingston (Adonis)'],
-      ctx: 'Titan Takedown’s brilliant twist: Brian Murphy and Ify Nwadiwe calling D&D combat like a live WWE pay-per-view broadcast.'
+      q: 'I want to just dap Zeus up one time. That’s all I want to do.',
+      opts: ['Julius Mortem (Xavier Woods)', 'Adonis (Kofi Kingston)', 'Thea Kitterloo (Bayley)', 'Tabatha (Chelsea Green)'],
+      ctx: 'Julius’s whole plan for meeting the king of the gods.'
     }
   ],
   gladlands: [
     {
-      q: 'I don’t know how to learn my way out of this, and I don’t have anything else that I know how to do.',
-      opts: ['Hugi (Vic Michaelis)', 'Poppy Persona (Oscar Montoya)', 'Kokomo (Jacob Wysocki)', 'Quinn Wedbush (Ally Beardsley)'],
-      ctx: 'Vic Michaelis delivering an absolute acting masterclass in Episode 5 (“A Hugi Minute”) that left Brennan weeping at the table.'
+      q: 'I don’t know how to learn my way out of this and I don’t have anything else that I know how to do.',
+      opts: ['Aunt Freaky (Brennan Lee Mulligan)', 'Hugi (Vic Michaelis)', 'Quinn Wedbush (Ally Beardsley)', 'Poppy Persona (Oscar Montoya)'],
+      ctx: 'Aunt Freaky’s apology to Hugi in episode 5.'
     },
     {
-      q: 'You just gotta let me do me.',
-      opts: ['Connor’s Dad (Gladlands Ep. 5)', 'Kokomo (Jacob Wysocki)', 'Quinn Wedbush (Ally Beardsley)', 'Poppy Persona (Oscar Montoya)'],
-      ctx: 'The simultaneously hilarious and devastating Gladlands Episode 5 moment right before Connor’s dad rolls down a hill knowing he can’t get back up.'
+      q: '’Cause I had to let him do him and me do me.',
+      opts: ['Connor Kawasaki (Zac Oyama)', 'Kokomo (Jacob Wysocki)', 'Poppy Persona (Oscar Montoya)', 'Quinn Wedbush (Ally Beardsley)'],
+      ctx: 'Connor explains why he left his dad at the bottom of a hill.'
     },
     {
-      q: 'But you never really stop being the Spinch, now do you?',
-      opts: ['Ally Beardsley (Gladlands)', 'Jacob Wysocki (Kokomo)', 'Vic Michaelis (Hugi)', 'Oscar Montoya (Poppy Persona)'],
-      ctx: 'Ally Beardsley completely destroying the entire table (and Zac) with unhinged Spinch lore during Gladlands.'
+      q: 'I wasn’t always the Spinch.',
+      opts: ['Quinn Wedbush (Ally Beardsley)', 'Kokomo (Jacob Wysocki)', 'Hugi (Vic Michaelis)', 'Poppy Persona (Oscar Montoya)'],
+      ctx: 'Quinn hints at some history in the preview for the last episode.'
     },
     {
-      q: 'Hold everything — I’m busting out my flute-dagger to lift the Wasteland’s spirits!',
+      q: 'Isn’t it funny we don’t keep gloves there?',
       opts: ['Kokomo (Jacob Wysocki)', 'Poppy Persona (Oscar Montoya)', 'Hugi (Vic Michaelis)', 'Quinn Wedbush (Ally Beardsley)'],
-      ctx: 'Jacob Wysocki’s joyful drifter Kokomo bringing beach-loving Good Vibes to the parched post-apocalyptic Gladlands.'
+      ctx: 'Kokomo, on glove compartments.'
     },
     {
-      q: 'Check the Bummerometer — we need a full Carer Van deployment of Good Goo, stat!',
-      opts: ['The Dusty Do-Gooders', 'Brennan Lee Mulligan (DM)', 'Aunt Freaky (Brennan Lee Mulligan)', 'History Heap (Gladlands)'],
-      ctx: 'Gladlands’s signature “Mad Max meets Mr. Rogers” premise: battling despair across the Wasteland with aggressive radical kindness.'
+      q: 'I’m sorry to ask, and it really feels like I’m piling on and I’m not trying to at all, but start to finish, eating your husband, how much time passed?',
+      opts: ['Connor Kawasaki (Zac Oyama)', 'Tess Tube5 (Kimia Behpoornia)', 'Hugi (Vic Michaelis)', 'Poppy Persona (Oscar Montoya)'],
+      ctx: 'Connor’s very polite question for Quinn. Her answer: “One whole month!”'
     }
   ],
   dropout: [
