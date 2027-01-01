@@ -24,8 +24,8 @@
       const bClear = el('button.btn.ghost.small', { text: 'Clear', onclick: () => { sel = []; draw(); } });
       const bGo = el('button.btn.small', { text: 'Submit', onclick: submit });
       ctx.root.append(el('p.clue-line', { text: ctx.level.icon + ' Find four groups of four' }), el('div.stage.bd-stage', {}, solvedBox, grid), lives, el('div.row-btns.hide-done.bd-btns', {}, bShuffle, bClear, bGo));
-      // Scale each tile so its longest word fits on one line: a phone tile has room for about 4.7em.
-      const pen = document.createElement('canvas').getContext('2d'), ROOM = 4.7, SMALLEST = .5;
+      // Scale each tile so its longest word fits on one line: a phone tile has room for about 4.7em, less a little for font rounding.
+      const pen = document.createElement('canvas').getContext('2d'), ROOM = 4.5, SMALLEST = .5;
       const ems = w => { pen.font = '700 100px ' + getComputedStyle(document.body).fontFamily; return Math.max(...w.replace(/-/g, '- ').split(/[ \u00AD]/).map(x => pen.measureText(x).width)) / 100; };
       const size = w => Math.max(SMALLEST, Math.min(1.02, ROOM / ems(w))).toFixed(2);
       // A word still too wide at the smallest size gets a soft hyphen in the middle instead of breaking anywhere.

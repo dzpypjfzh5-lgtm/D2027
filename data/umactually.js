@@ -915,12 +915,12 @@
         "why": "Jasmine Bhullar brought glorious chaotic energy to the Dome as Coffin Run’s GM!"
       },
       {
-        "s": "Zac Oyama plays Lord Squing, a refined, bookish vampire scholar who spends the entire road trip quietly reading thick philosophical novels.",
+        "s": "Zac Oyama plays Squing, the first vampire Dracula ever sired, who spends the entire road trip quietly reading thick philosophical novels.",
         "opts": [
           "Um, actually, Squing is played by Carlos Luna, not Zac Oyama.",
           "Um, actually, Squing spends the trip writing love poems, not reading.",
           "Um, actually, Squing spends the trip eating letters, not reading novels.",
-          "Um, actually, Squing is Dracula’s personal lawyer, not a scholar."
+          "Um, actually, Squing is the last vampire Dracula sired, not the first."
         ],
         "a": 2,
         "why": "Squing fails one saving throw, eats a letter, and spends the rest of the campaign eating more of them."
@@ -1057,15 +1057,15 @@
         "why": "Anjali Bhimani brought glorious mango-aristocrat drama as Lady Amangeaux!"
       },
       {
-        "s": "Set two hundred years after the events of A Crown of Candy, The Ravening War explores how the five food kingdoms peacefully united in harmony.",
+        "s": "Aabria Iyengar’s Karna Solara is a Carolina Reaper pepper whose warlock powers come from the Bulb.",
         "opts": [
-          "Um, actually, it is set two hundred years before A Crown of Candy.",
-          "Um, actually, it is set twenty years after A Crown of Candy.",
-          "Um, actually, it is set at the same time as A Crown of Candy.",
-          "Um, actually, it is set twenty years before A Crown of Candy."
+          "Um, actually, Karna is a bell pepper, not a Carolina Reaper.",
+          "Um, actually, Karna’s powers come from the Mycelium, not the Bulb.",
+          "Um, actually, Anjali Bhimani plays Karna, not Aabria Iyengar.",
+          "Um, actually, Karna’s powers come from the Hungry One, not the Bulb."
         ],
         "a": 3,
-        "why": "Twenty years before A Crown of Candy — showing the bloody roots of the Ravening War!"
+        "why": "The Hungry One is the Bulb’s shadowy opposite, which is an awkward thing to serve when you work for a bishop."
       },
       {
         "s": "Lou Wilson’s towering warrior Thane Delissandro Katzon hails from the chilly Dairy Islands, defending cheese honour across Calorum.",
@@ -1466,7 +1466,7 @@
         "why": "Josh Ruben, Zac Oyama, and Brennan Lee Mulligan — the original Noise Boys and executive producers!"
       },
       {
-        "s": "In Game Changer’s legendary Season 2 episode “Yes or No”, Brennan delivers an all-time unhinged closing monologue after discovering that Lou Wilson was the only contestant allowed to win.",
+        "s": "In Game Changer’s legendary Season 2 episode “Yes or No”, Brennan delivers an all-time unhinged closing monologue after discovering that Zac Oyama was the only contestant allowed to win.",
         "opts": [
           "Um, actually, Ally Beardsley was the only contestant allowed to win.",
           "Um, actually, Brennan was the only contestant who could not win.",

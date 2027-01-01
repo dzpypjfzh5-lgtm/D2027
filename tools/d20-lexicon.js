@@ -175,7 +175,7 @@ const SEASON_LEX = {
     ['CHAPMAN', 'Vanellope ___’s surname', null],
     ['WEALWELL', 'Maxwell’s instantly-adopted brother from Episode 1', null],
     ['MECHLEOD', 'Olethra’s trusty mechanical brawler suit', null],
-    ['LUDMILLA', 'Queen of Zern in Cloudward, Ho!', null],
+    ['AERONAUT', 'Airship traveller, like any of the Zephyr’s crew', null],
     ['CLOUDWARD', '2025 steampunk Intrepid Heroes campaign, before “Ho!”', null],
     ['WINDRIDERS', 'Comfrey’s famed original skyship crew', '4,6'],
     ['EISENGEIST', 'Lord Mordecestershire’s scheming home nation', null]
@@ -246,14 +246,14 @@ const SEASON_LEX = {
     ['LEILAND', 'Matt Mercer’s hapless dread knight', null],
     ['VORPAHL', 'Amy ___, player of Efink Murderdeath', null],
     ['VOLCANO', 'Doom-mountain backdrop of Escape from the Bloodkeep', null],
-    ['SOKHBARR', 'Mike Trapp’s beast-master ranger with an eagle-cat', null],
-    ['KRAZTHUN', 'Leiland’s ominous true title', null],
+    ['SOKHBARR', 'Mike Trapp’s beast-master ranger with a scream beast', null],
+    ['KRAZTHUN', 'Leiland’s ominous dark-lord alias', null],
     ['HALFLING', 'Tiny barefoot foe mocked by the Vile Villains', null],
     ['BLOODKEEP', 'Dimension 20’s very first Side Quest fortress', null],
     ['MURDERDEATH', 'Efink’s subtly evil surname', null]
   ],
   tiny: [
-    ['BUG', 'What Agnes and Boomer essentially are', null],
+    ['BUG', 'What Boomer the Hercules beetle is', null],
     ['BEAN', 'Griffin McElroy’s tiny Bittyfolk monk', null],
     ['AGNES', 'Jessica Ross’s casino-running fairy bard', null],
     ['CARGO', '___ Jones, Travis McElroy’s transforming toy car', null],
@@ -368,7 +368,7 @@ const SEASON_LEX = {
     ['ASTROVSKY', 'Izzy Roland’s Dr. Aleksandr ___', null]
   ],
   acofaf: [
-    ['HOB', 'Major K.P. ___, Brennan’s ultra-honourable goblin officer', null],
+    ['HOB', 'Major K.P. ___, Brennan’s ultra-honourable Goblin Court officer', null],
     ['RUE', 'Delloso de la ___, Oscar Montoya’s Master of Ceremonies', null],
     ['FEY', 'A Court of ___ & Flowers', null],
     ['BINX', 'Surena Marie’s Arcane Trickster rogue ___ Choppley', null],
@@ -402,7 +402,7 @@ const SEASON_LEX = {
     ['RADISH', 'Bishop Raphaniel’s unassuming root-vegetable heritage', null],
     ['PREQUEL', 'Chronological relationship of Season 17 to A Crown of Candy', null],
     ['CHARLOCK', 'Bishop Raphaniel’s surname (“We’re all going to die!”)', null],
-    ['RAPHANIEL', 'Brennan’s fanatically unhinged vegetable cleric', null],
+    ['RAPHANIEL', 'Brennan’s fanatically unhinged radish clergyman', null],
     ['PROVOLONE', 'Colin’s cheesy surname', null],
     ['AMANGEAUX', 'Anjali Bhimani’s glamorous Fructeran noblewoman', null],
     ['RAVENING', 'The ___ War, DMed by Matthew Mercer', null]
@@ -451,10 +451,10 @@ const SEASON_LEX = {
     ['LILA', 'Izzy Roland’s fearless youngest stoat', null],
     ['BLUE', 'Mysterious radioactive energy mutating the forest', null],
     ['BAST', 'Last ___, the hidden stoat fortress', null],
-    ['VIOLA', 'Rashawn Nadine Scott’s loving stoat mum', null],
+    ['VIOLA', 'Rashawn Nadine Scott’s stoat, married to Thorn Vale', null],
     ['STOAT', 'Heroic mustelid species of the Season 20 family', null],
     ['LUKAS', 'Congested stoat Eloquence Bard who idolises Jaysohn', null],
-    ['THORN', 'Jasper William Cartwright’s gentle deer-druid dad ___ Vale', null],
+    ['THORN', 'Jasper William Cartwright’s stoat uncle and cleric ___ Vale', null],
     ['PHOEBE', 'Terrifying fifth First Stoat behind the meltdown', null],
     ['BURROW', '___’s End, Aabria Iyengar’s Watership-Down horror season', null],
     ['JAYSOHN', 'Siobhan’s gloriously chaotic stoat boy', null],

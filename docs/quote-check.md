@@ -4,17 +4,15 @@ Every quote in the game, and what backs it up. Nothing here was checked by watch
 
 | Status | Meaning | Count |
 |---|---|---|
-| Transcript | Found in the episode transcript linked. The Dimension 20 wiki publishes these on Google Docs; I searched the full text | 106 |
+| Transcript | Found in the episode transcript linked. The Dimension 20 wiki publishes these on Google Docs; I searched the full text | 110 |
 | Captions | Found in the official YouTube captions, at the time linked | 5 |
-| Text | On a fan wiki, TV Tropes or a quote list, mostly seen through search results | 7 |
-| **Open** | No source found. This does not prove it is false | 4 |
-| Clue | A fact question, not a quote | 3 |
+| Text | On a fan wiki, TV Tropes or a quote list, mostly seen through search results | 10 |
 
 Notes compare each line with the version before this check (commit 668168d).
 
 ## For the second check
 
-1. **Start with the lines marked Open, then Text and Captions.** City Council of Darkness, Toylight and Dropout have no transcripts on the wiki, so YouTube or the episodes are the way to check them.
+1. **Start with the lines marked Text and Captions.** City Council of Darkness, Toylight and Dropout have no transcripts on the wiki, so YouTube or the episodes are the way to check them.
 2. **Transcripts:** the wiki's [Episode Transcripts](https://dimension20.fandom.com/wiki/Episode_Transcripts) page links to one public Google Doc per episode. No sign-in is needed. Missing when checked: A Starstruck Odyssey Ep. 10 (dead link), Gladlands Eps. 2 and 6, and one of the four Titan Takedown episodes.
 3. **For each line, record** the episode, the time, the exact words and who says them.
 4. **Fix** the line in `tools/make-quotes.js`, run `node tools/make-quotes.js`, then `node tests/validate-data.js`. Never edit `data/quotes.js` by hand.
@@ -75,7 +73,7 @@ Notes compare each line with the version before this check (commit 668168d).
 |---|---|---|---|---|---|
 | 1 | Whatever moment you wake up, that’s the time to fight for the future. | Comfrey MacLeod (Brennan Lee Mulligan) | Transcript | [Cloudward, Ho! “Revelations in the Ruins”](https://docs.google.com/document/d/e/2PACX-1vRRzZ3t6_xSwxqyPF13xWd03PPZ3iHFO_Loqdu5U__NwNOvi0ovI-tMQ8WH9jNPWwFcFZiDCdDkxmIy/pub) | Answer was Montgomery LaMontgommery (Lou Wilson). |
 | 2 | Off with you, then! | Maxwell Gotch (Brian Murphy) | Transcript | [Cloudward, Ho! “The Path out of Gath”](https://docs.google.com/document/d/e/2PACX-1vQkrnX3GxLIVLG6-fYi4eKLXZSU9U4nra2RkdHOZEkADpwiOmZScbo-uc9NE8WpiuY0cbqr-W5j99Jd/pub) |  |
-| 3 | Which Cloudward, Ho! character does the crew of the Zephyr keep calling “so solid” and “so hot”? | Wealwell Gotch (Brennan Lee Mulligan) | Text | [Cloudward, Ho! characters](https://tvtropes.org/pmwiki/pmwiki.php/Characters/Dimension20CloudwardHo) | Wording corrected. This is said about Wealwell, not by him, so it is now a clue. |
+| 3 | You’re supposed to tell us if you’re cursed. | Marya Junková (Emily Axford) | Transcript | [Cloudward, Ho! “Secrets at the South Pole Station”](https://docs.google.com/document/d/e/2PACX-1vTPoMz8Ime_R3dKU86oChe6nVN0WvpQB0wvdmPpQ6KRJVC58E30AfWTasgDPUyX-1ZLfNVJfzTKSdLk/pub) | Replaced: the old item described Wealwell; it was not a quote. Answer was Wealwell Gotch (Brennan Lee Mulligan). |
 | 4 | “How did you get those?” — “I found ’em on the ground.” | Wealwell Gotch (Brennan Lee Mulligan) | Transcript | [Cloudward, Ho! “Mounting Mysteries at Mount Charuk”](https://docs.google.com/document/d/e/2PACX-1vSlM84_H-YzkCZrYq_vdh7W5EL92WRr07w_9DFZviPNjlrMrNdqmHzDZxGYNdWIl5o0KAY6jQr-3xcN/pub) | Wording corrected. Answer was Olethra MacLeod (Ally Beardsley). |
 | 5 | Hey, I don’t kiss and tell, baby. | Daisuke Bucklesby (Zac Oyama) | Transcript | [Cloudward, Ho! “On High We Go”](https://docs.google.com/document/d/e/2PACX-1vTLJuZKpNH3dxLrUv1nOpo7R3oNGM7AEflpgqNDVjn0usT460FTVEJTDPjdpyi55883bQ5OCidko5qL/pub) | Wording corrected. |
 
@@ -85,9 +83,9 @@ Notes compare each line with the version before this check (commit 668168d).
 |---|---|---|---|---|---|
 | 1 | Look, Koschei: This is Purpee… When you step in shit in Purpee, you’re gonna drag that shit all the way to your goddamn grave. I’m the motherfucking Prince of Purpee! | Zaeth (Zac Oyama) | Text | [City Council characters](https://tvtropes.org/pmwiki/pmwiki.php/Characters/Dimension20CityCouncilOfDarkness) | The title claim and the “step in shit” line are both there. Small wording differences are possible. |
 | 2 | Bring a fucking cobbler, idiots. | Zaeth (Zac Oyama) | Text | [City Council characters](https://tvtropes.org/pmwiki/pmwiki.php/Characters/Dimension20CityCouncilOfDarkness) | Wording corrected. Dropped an unsourced “Elysium” opening. |
-| 3 | My pupil has marked you for death. | Vesper (Emily Axford) | **Open** |  |  |
+| 3 | You have despoiled the Earth. You have destroyed something beautiful. Nuh uh. No way. Not on my watch. | Bigfoot (Brennan Lee Mulligan) | Text | [Bigfoot](https://dimension20.fandom.com/wiki/Bigfoot) | Replaced: no source for the old line. Answer was Vesper (Emily Axford). I read this wiki page directly. It gives no episode or time. |
 | 4 | He’s being so rude to Beth. He’s being mean to Beth! He’s a bad husband! | Mitch (Brian Murphy) | Text | [Mitch quotes](https://dimension20.fandom.com/wiki/Mitch_Frederick/Quotes) | Wording corrected. Ep. 2 at 44:19. I read this wiki page directly. |
-| 5 | You’re fired. | City Council of Darkness Finale (E14) | **Open** |  | The answer is an episode, not a speaker. Find who says it in Ep. 14. |
+| 5 | It’s good that I’m hungry ’cause I’m trying to eat a missile! | Vesper (Emily Axford) | Text | [Vesper quotes](https://dimension20.fandom.com/wiki/Vesper_Childers/Quotes) | Replaced: the old answer was an episode, not a speaker. Answer was City Council of Darkness Finale (E14). Ep. 1 at 1:20:00. I read this wiki page directly. |
 
 ### Toylight
 
@@ -164,9 +162,9 @@ Notes compare each line with the version before this check (commit 668168d).
 | # | Line | Answer | Status | Evidence | Notes |
 |---|---|---|---|---|---|
 | 1 | I just imagine myself one day being the first werewolf on Broadway. | Terry Talbo (Ify Nwadiwe) | Transcript | [Shriek Week “The Club Fair”](https://docs.google.com/document/d/e/2PACX-1vTq8bnNYyu1WYJfP7AUdg45sIEnh53HniOZ7cKQkcuETA5QutR7uSsmlKF1K27Uv8tGEygIPsGAQmSl/pub) | Replaced: no match for the old line. |
-| 2 | Which Bram University senior is a ghost, a psychology major, and the Ring Ghost’s sister? | Megan Mirror (Ally Beardsley) | Clue |  | Fact question, not a quote. |
+| 2 | Look. You don’t have to make up men who are just shoulders. You don’t have to do that. Not here. | Megan Mirror (Ally Beardsley) | Transcript | [Shriek Week “The Club Fair”](https://docs.google.com/document/d/e/2PACX-1vTq8bnNYyu1WYJfP7AUdg45sIEnh53HniOZ7cKQkcuETA5QutR7uSsmlKF1K27Uv8tGEygIPsGAQmSl/pub) | Replaced: the old item was a clue question. |
 | 3 | Guys want me and girls want to be me. | Tuti IV (Lily Du) | Transcript | [Shriek Week “The Club Fair”](https://docs.google.com/document/d/e/2PACX-1vTq8bnNYyu1WYJfP7AUdg45sIEnh53HniOZ7cKQkcuETA5QutR7uSsmlKF1K27Uv8tGEygIPsGAQmSl/pub) | Replaced: no match for the old line. |
-| 4 | Which Bram University senior is a vampire, an accounting major, and the daughter of The Count? | Seven (Dani Fernandez) | Clue |  | Fact question, not a quote. |
+| 4 | What was dating like, back in 12,000 BC? I’m so curious. | Seven (Dani Fernandez) | Transcript | [Shriek Week “The Club Fair”](https://docs.google.com/document/d/e/2PACX-1vTq8bnNYyu1WYJfP7AUdg45sIEnh53HniOZ7cKQkcuETA5QutR7uSsmlKF1K27Uv8tGEygIPsGAQmSl/pub) | Replaced: the old item was a clue question. |
 | 5 | If you’re convincing Mothman, that’s going to be a social roll. | Gabe Hicks (GM) | Transcript | [Shriek Week “The Club Fair”](https://docs.google.com/document/d/e/2PACX-1vTq8bnNYyu1WYJfP7AUdg45sIEnh53HniOZ7cKQkcuETA5QutR7uSsmlKF1K27Uv8tGEygIPsGAQmSl/pub) | Replaced: no match for the old line. |
 
 ### Coffin Run
@@ -206,7 +204,7 @@ Notes compare each line with the version before this check (commit 668168d).
 | 1 | I wanna disguise myself as the water. | Jujubee (Twyla) | Transcript | [Dungeons and Drag Queens “Welcome to the Underworld”](https://docs.google.com/document/d/e/2PACX-1vTZAoK5rrawtJAzXDOIEZcpOIjWQBJHDeAw80ptge7ZiiN4u6IlZBNoonX0Wuv5sJWRz7v7VVFxHa4b/pub) | Replaced: no match for the old line. |
 | 2 | My character’s not elvish, but she is an Elvish impersonator sometimes. | Alaska Thunderfuck (Princess) | Transcript | [Dungeons and Drag Queens “Queens on a Quest”](https://docs.google.com/document/d/e/2PACX-1vRvF-9Y-8MB2ZseCt6oBxy5Vz93qs--LsHi-UPvrNLM1u8YrdSX38evNILEYIdm55WZGx7jQ-8o0nhU/pub) | Replaced: no match for the old line. |
 | 3 | If we lose, it’s because y’all cursed these motherfuckin’ die. | Monét X Change (Troyánn) | Transcript | [Dungeons and Drag Queens “In the Heart of Death”](https://docs.google.com/document/d/e/2PACX-1vQ3dCZQQcR8j4JAdMWNXr7fwhkweuVzf13L45KMyyIzSa41H4Npc_GvZ3slMXt3gsKMQq4YR7ni9V-0/pub) | Replaced: no match for the old line. Answer was The Questing Queens (Dungeons & Drag Queens). |
-| 4 | Which of the Questing Queens is a merfolk fighter and an Arcane Archer? | Troyánn (Monét X Change) | Clue |  | Fact question, not a quote. |
+| 4 | I think that we should go to the tavern because I need one more kill to meet my quota for the month. | Troyánn (Monét X Change) | Transcript | [Dungeons and Drag Queens “Queens on a Quest”](https://docs.google.com/document/d/e/2PACX-1vRvF-9Y-8MB2ZseCt6oBxy5Vz93qs--LsHi-UPvrNLM1u8YrdSX38evNILEYIdm55WZGx7jQ-8o0nhU/pub) | Replaced: the old item was a clue question. |
 | 5 | You were Mr. Bean three seconds ago. Now you’re Simone Biles, oh okay. | Bob the Drag Queen (Gertrude) | Transcript | [Dungeons and Drag Queens “In the Heart of Death”](https://docs.google.com/document/d/e/2PACX-1vQ3dCZQQcR8j4JAdMWNXr7fwhkweuVzf13L45KMyyIzSa41H4Npc_GvZ3slMXt3gsKMQq4YR7ni9V-0/pub) | Replaced: no match for the old line. |
 
 ### Mentopolis
@@ -266,5 +264,5 @@ Notes compare each line with the version before this check (commit 668168d).
 | 1 | I’ve been here the whole time! | Sam Reich (Game Changer) | Text | [Game Changer](https://en.wikiquote.org/wiki/Game_Changer_(game_show)) | Sam’s catchphrase. |
 | 2 | I don’t NEED to walk to the front, because I know what my point total is. It’s a big ol’ GOOSE EGG, gang! | Brennan Lee Mulligan (Game Changer: Yes or No) | Text | [Game Changer quotes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/GameChangerDropout) | Game Changer S2 Ep. 6. |
 | 3 | Give me your teeth! | Zac Oyama (Game Changer: Noise Boys) | Text | [Noise Boys recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/GameChangerS4E3NoiseBoys) | The show was wrong: it is Game Changer S4 Ep. 3, not Make Some Noise. |
-| 4 | “Order eggs the wrong way.” — “Extra aged.” — “Meaning?” — “Chicken.” | Brennan Lee Mulligan (Make Some Noise) | **Open** |  |  |
-| 5 | I’m playing a piece of pocket lint on a bus — and somehow I’m emotionally invested! | Dimension 20: On a Bus! Cast (Game Changer) | **Open** |  | Looks written for the game. |
+| 4 | “Order eggs the wrong way.” — “Extra aged.” — “Meaning?” — “Chicken.” | Brennan Lee Mulligan (Make Some Noise) | Text | [Make Some Noise on TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Funny/MakeSomeNoiseDropout) | AGY reports the exact wording there. I saw only a search summary of the page. |
+| 5 | You have an awesome responsibility. You are the horizontal and the vertical. | Brennan Lee Mulligan (Dimension 20: On a Bus) | Text | [On a Bus on TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/WebVideo/Dimension20OnABus) | Replaced: the old line was not a quote. Seen through search results. AGY reports the second sentence in the official captions too. |

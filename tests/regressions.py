@@ -160,17 +160,14 @@ def check_crossword_saves(ctx, base):
     assert page.locator(".done-bar").count() == 0 and page.locator(".cw-c b").all_text_contents().count("") > 0, "stale save was loaded"
 
 def check_quote_marks(ctx, base):
-    """Quotes inside a spoken line are single, never doubled up, and clue cards are not shown as speech."""
+    """Quotes inside a spoken line are single, never doubled up."""
     page = open_game(ctx, base, "#/quotes/dropout", ".qt-card")
     for deck in page.evaluate("D20_DATA.quotes.map(d => d.id)"):
         page.evaluate("d => { D20.putSave('quotes', s => { s.state = {}; }); D20.go('quotes', d); }", deck)
         for i in range(5):
             page.locator(".qt-kicker", has_text=f" {i + 1} OF").wait_for(timeout=3000)
             line = page.locator(".qt-line").text_content()
-            q = page.evaluate("([d, i]) => D20_DATA.quotes.find(x => x.id === d).q[i]", [deck, i])
-            # A clue may quote words inside its question; a spoken line already sits in the outer pair.
-            assert "““" not in line and "””" not in line and (q.get("clue") or line.count("“") <= 1), line
-            assert line.startswith("“") != bool(q.get("clue")), line
+            assert line.startswith("“") and "““" not in line and "””" not in line and line.count("“") <= 1, line
             page.keyboard.press("1")
             page.keyboard.press("Enter")
 

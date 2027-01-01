@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const SEASONS = require('../data/seasons');
 
-// Format per item: { q, opts: [correct, d1, d2, d3], ctx } (add clue: true when q is a question, not a spoken line) — options get deterministically shuffled on build!
+// Format per item: { q, opts: [correct, d1, d2, d3], ctx } — options get deterministically shuffled on build!
 const RAW = {
   fh: [
     {
@@ -154,10 +154,9 @@ const RAW = {
       ctx: 'Maxwell Gotch’s gloriously posh, utterly fearless exclamation while leaping straight onto a speeding biplane mid-air!'
     },
     {
-      clue: true,
-      q: 'Which Cloudward, Ho! character does the crew of the Zephyr keep calling “so solid” and “so hot”?',
-      opts: ['Wealwell Gotch (Brennan Lee Mulligan)', 'Maxwell Gotch (Brian Murphy)', 'Comfrey MacLeod (Brennan Lee Mulligan)', 'Ludmilla (Brennan Lee Mulligan)'],
-      ctx: 'Maxwell starts calling his brother “so solid”, and the rest of the crew (and the cast) run with it.'
+      q: 'You’re supposed to tell us if you’re cursed.',
+      opts: ['Marya Junková (Emily Axford)', 'Olethra MacLeod (Ally Beardsley)', 'Wealwell Gotch (Brennan Lee Mulligan)', 'Daisuke Bucklesby (Zac Oyama)'],
+      ctx: 'The crew learns that Maxwell is the seventh Gotch son. Apparently everybody knows what that means.'
     },
     {
       q: '“How did you get those?” — “I found ’em on the ground.”',
@@ -182,9 +181,9 @@ const RAW = {
       ctx: 'Zaeth’s outrageously dramatic Elysium demands during City Council of Darkness’s chaotic municipal vampire drama.'
     },
     {
-      q: 'My pupil has marked you for death.',
-      opts: ['Vesper (Emily Axford)', 'Zaeth (Zac Oyama)', 'Mitch (Brian Murphy)', 'Lavonte (Lou Wilson)'],
-      ctx: 'One of City Council of Darkness’s most quotable deadpan-ominous lines that fans couldn’t stop repeating all summer 2026.'
+      q: 'You have despoiled the Earth. You have destroyed something beautiful. Nuh uh. No way. Not on my watch.',
+      opts: ['Bigfoot (Brennan Lee Mulligan)', 'Zaeth (Zac Oyama)', 'Mitch (Brian Murphy)', 'Vesper (Emily Axford)'],
+      ctx: 'Bigfoot has some words for several federal agents. It does not go well for them.'
     },
     {
       q: 'He’s being so rude to Beth. He’s being mean to Beth! He’s a bad husband!',
@@ -192,9 +191,9 @@ const RAW = {
       ctx: 'Mitch decides that Beth’s husband is the next injustice to feed on.'
     },
     {
-      q: 'You’re fired.',
-      opts: ['City Council of Darkness Finale (E14)', 'Mitch during Zoning Debate (E1)', 'The Dog Mayor of Purpee (E2)', 'The Camarilla Sheriff (E4)'],
-      ctx: 'Voted “quote of the episode” by fans in the Season 14 finale “An Undead Denouement”!'
+      q: 'It’s good that I’m hungry ’cause I’m trying to eat a missile!',
+      opts: ['Vesper (Emily Axford)', 'Zaeth (Zac Oyama)', 'Mitch (Brian Murphy)', 'Lavonte (Lou Wilson)'],
+      ctx: 'Vesper, also known as Bat Child, in the first episode.'
     }
   ],
   toylight: [
@@ -393,10 +392,9 @@ const RAW = {
       ctx: 'Terry on his dream. He is already getting ready for “As I Like It”, a remix of “As You Like It”.'
     },
     {
-      clue: true,
-      q: 'Which Bram University senior is a ghost, a psychology major, and the Ring Ghost’s sister?',
+      q: 'Look. You don’t have to make up men who are just shoulders. You don’t have to do that. Not here.',
       opts: ['Megan Mirror (Ally Beardsley)', 'Seven (Dani Fernandez)', 'Tuti IV (Lily Du)', 'Terry Talbo (Ify Nwadiwe)'],
-      ctx: 'Megan Mirror, Ally Beardsley’s ghost student at Bram University.'
+      ctx: 'Megan gently corrects her sister.'
     },
     {
       q: 'Guys want me and girls want to be me.',
@@ -404,10 +402,9 @@ const RAW = {
       ctx: 'Megan asks Tuti what her dream is for the year.'
     },
     {
-      clue: true,
-      q: 'Which Bram University senior is a vampire, an accounting major, and the daughter of The Count?',
-      opts: ['Seven (Dani Fernandez)', 'Megan Mirror (Ally Beardsley)', 'Terry Talbo (Ify Nwadiwe)', 'Tuti IV (Lily Du)'],
-      ctx: 'Seven, Dani Fernandez’s vampire. The Count loves to count, so of course his daughter studies accounting.'
+      q: 'What was dating like, back in 12,000 BC? I’m so curious.',
+      opts: ['Seven (Dani Fernandez)', 'Megan Mirror (Ally Beardsley)', 'Terry Talbo (Ify Nwadiwe)', 'Gabe Hicks (GM)'],
+      ctx: 'Seven puts the question to Tuti, the resident mummy.'
     },
     {
       q: 'If you’re convincing Mothman, that’s going to be a social roll.',
@@ -513,10 +510,9 @@ const RAW = {
       ctx: 'Monét gets the excuses in early, in the last episode of season one.'
     },
     {
-      clue: true,
-      q: 'Which of the Questing Queens is a merfolk fighter and an Arcane Archer?',
+      q: 'I think that we should go to the tavern because I need one more kill to meet my quota for the month.',
       opts: ['Troyánn (Monét X Change)', 'Princess (Alaska Thunderfuck)', 'Twyla (Jujubee)', 'Gertrude (Bob the Drag Queen)'],
-      ctx: 'Monét X Change’s Troyánn, the Questing Queens’ archer from under the sea.'
+      ctx: 'Troyánn has a practical reason to stop for a drink. Her target is called Mark Ronson.'
     },
     {
       q: 'You were Mr. Bean three seconds ago. Now you’re Simone Biles, oh okay.',
@@ -681,9 +677,9 @@ const RAW = {
       ctx: 'Three words of peak deadpan Noise Boys brilliance — and still one of the fastest laughs in Make Some Noise history.'
     },
     {
-      q: 'I’m playing a piece of pocket lint on a bus — and somehow I’m emotionally invested!',
-      opts: ['Dimension 20: On a Bus! Cast (Game Changer)', 'The Noise Boys (Make Some Noise)', 'Sam Reich (Game Changer)', 'Katie Marovitch (GM of On a Bus!)'],
-      ctx: 'Katie Marovitch’s legendary Game Changer pitch turned actual mini-campaign, starring Hat, Lint, Blue M&M, and Army Man.'
+      q: 'You have an awesome responsibility. You are the horizontal and the vertical.',
+      opts: ['Brennan Lee Mulligan (Dimension 20: On a Bus)', 'Matthew Mercer (Dimension 20: On a Bus)', 'Jasmine Bhullar (Dimension 20: On a Bus)', 'Aabria Iyengar (Dimension 20: On a Bus)'],
+      ctx: 'Brennan begs first-time Dragon Master Katie Marovitch to explain why anything is happening.'
     }
   ]
 };
@@ -711,7 +707,7 @@ for (const s of SEASONS) {
     }
     const a = tagged.findIndex(x => x.ok);
     dist[a]++;
-    return { ...(item.clue && { clue: true }), q: item.q, opts: tagged.map(x => x.text), a, ctx: item.ctx };
+    return { q: item.q, opts: tagged.map(x => x.text), a, ctx: item.ctx };
   });
   out.push({ id: s.id, q: qs });
 }

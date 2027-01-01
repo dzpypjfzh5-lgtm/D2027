@@ -157,7 +157,7 @@ const RAW = {
     w5: ['GOTCH','MARYA','MONTY','TORSE','RADIO','GULCH'],
     w6: ['ZEPHYR','STRAKA','TABIRA','AIRMAN','CIPHER','CLOUDS'],
     w7: ['MAXWELL','OLETHRA','COMFREY','DAISUKE','JUNKOVA','CHAPMAN'],
-    w8: ['WEALWELL','MECHLEOD','LUDMILLA','AIRSHIPS','AVIATORS','SKYSHIPS'],
+    w8: ['WEALWELL','MECHLEOD','AERONAUT','AIRSHIPS','AVIATORS','SKYSHIPS'],
     notes: {
       ZOOD: 'The fabled 28th lost continent of Gath that Professor Comfrey vanished seeking.',
       ZERN: 'The scarred twin realm entangled with Zood across the Biangle.',
@@ -177,7 +177,7 @@ const RAW = {
       CHAPMAN: 'Vanellope Chapman, Siobhan’s powerhouse Wind Rider.',
       WEALWELL: 'Wealwell Gotch — instantly adopted by the entire table in Episode 1.',
       MECHLEOD: 'Olethra’s trusty mechanical brawler suit.',
-      LUDMILLA: 'Queen Ludmilla of Zern.'
+      AERONAUT: 'Anyone who travels by airship, like the crew of the Zephyr.'
     }
   },
   ccod: {
@@ -239,8 +239,8 @@ const RAW = {
       MERCER: 'Matthew Mercer’s Dimension 20 debut as the hapless Kraz-Thun / Leiland.',
       LEILAND: 'Matt Mercer’s dread knight who could not roll above a 5 to save his life.',
       VORPAHL: 'Amy Vorpahl, who played Efink Murderdeath.',
-      SOKHBARR: 'Mike Trapp’s beast-master ranger with his beloved eagle-cat.',
-      KRAZTHUN: 'Leiland’s grand, ominous true title.'
+      SOKHBARR: 'Mike Trapp’s beast-master ranger with his beloved scream beast, J’er’em’ih.',
+      KRAZTHUN: 'Leiland’s grand, ominous dark-lord alias.'
     }
   },
   tiny: {
@@ -453,7 +453,7 @@ const RAW = {
       LILA: 'Izzy Roland’s fearless, terrifyingly observant youngest stoat.',
       BLUE: 'The mysterious radioactive energy shaping the Blue Forest.',
       BAST: 'Last Bast — the hidden stoat fortress.',
-      VIOLA: 'Rashawn Nadine Scott’s loving, formidable stoat matriarch.',
+      VIOLA: 'Rashawn Nadine Scott’s stoat paladin, Thorn’s wife and Tula’s sister.',
       STOAT: 'The heroic mustelid family at the centre of Burrow’s End.',
       LUKAS: 'The congested stoat Eloquence Bard who instantly pledged fealty to Jaysohn.',
       PHOEBE: 'The terrifying fifth First Stoat behind the Reactor Charlie meltdown.',

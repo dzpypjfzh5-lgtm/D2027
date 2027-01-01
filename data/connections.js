@@ -38,7 +38,7 @@
       { n: 'Crew of the Zephyr', w: ['OLETHRA', 'MAXWELL', 'MARYA', 'DAISUKE'] },
       { n: 'Fellow Wind Riders & Allies', w: ['MONTY', 'VANELLOPE', 'COMFREY', 'TORSE'] },
       { n: 'Places & Forces in the Skies', w: ['ZOOD', 'ZERN', 'GATH', 'TABIRA CITY'] },
-      { n: 'Gotch Drama & Villains', w: ['WEALWELL', 'MORDECESTERSHIRE', 'LUDMILLA', 'STRAKA'] }
+      { n: 'Gotch Drama & Villains', w: ['WEALWELL', 'MORDECESTERSHIRE', 'LUDMILA', 'STRAKA'] }
     ] },
     { id: 'ccod', g: [
       { n: 'Members of the Red Iron Coterie', w: ['VESPER', 'MITCH', 'ZAETH', 'LAVONTE'] },
