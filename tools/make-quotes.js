@@ -31,7 +31,7 @@ const RAW = {
     {
       q: 'Being mistaken about the nature of something and discovering its true nature is my favorite thing in the world to do.',
       opts: ['Ayda Aguefort (Brennan Lee Mulligan)', 'Adaine Abernant (Siobhan Thompson)', 'Riz Gukgak (Brian Murphy)', 'Kristen Applebees (Ally Beardsley)'],
-      ctx: 'Half-phoenix wizard Ayda Aguefort’s disarmingly pure outlook on learning — and why the entire fandom immediately adored her.'
+      ctx: 'Ayda Aguefort’s answer when Fig worries that Ayda thinks she is someone she isn’t.'
     }
   ],
   tuc: [
@@ -43,17 +43,17 @@ const RAW = {
     {
       q: 'Do you know how it feels to sit there in your room and say “it is what it is”? That never took someone from fucking nowhere to somewhere better.',
       opts: ['Sofia Lee (Emily Axford)', 'Kingston Brown (Lou Wilson)', 'Pete Conlan (Ally Beardsley)', 'Ricky Matsui (Zac Oyama)'],
-      ctx: 'Sofia’s heartfelt Chapter II rallying cry, turning Staten Island grit into genuine New York optimism.'
+      ctx: 'Sofia shouts down Tony Simos and his favourite motto. He is secretly recording her.'
     },
     {
       q: 'If we’re all admitting secrets, I wasn’t always a firefighter.',
       opts: ['Ricky Matsui (Zac Oyama)', 'Cody Walsh (Brian Murphy)', 'Kingston Brown (Lou Wilson)', 'Kugrash (Brian Murphy)'],
-      ctx: 'Sweet, impossibly wholesome Ricky Matsui dropping what he treats as a shocking confession — he used to be a regular guy before becoming a firefighter.'
+      ctx: 'Ricky’s big confession: before he was a firefighter, he was in high school.'
     },
     {
       q: 'I think I got into some bad trash. I don’t think I can come back from this one.',
       opts: ['Kugrash (Brian Murphy)', 'Kingston Brown (Lou Wilson)', 'Pete Conlan (Ally Beardsley)', 'Wally Claus (Brennan Lee Mulligan)'],
-      ctx: 'The heartbreakingly heroic moment before Kugrash consumes the Everything Bagel to save New York City at the climax of Chapter I.'
+      ctx: 'A fading Kugrash asks Kingston for one last favour in the Chapter I finale.'
     },
     {
       q: 'I found out, if you microwave cheese on a plate you can peel it off and then it’s like a crispy cracker.',
@@ -65,12 +65,12 @@ const RAW = {
     {
       q: 'Where is your Bulb now?',
       opts: ['Lapin Cadbury (Zac Oyama)', 'Amethar Rocks (Lou Wilson)', 'Liam Wilhelmina (Ally Beardsley)', 'Theobald Gumbar (Brian Murphy)'],
-      ctx: 'Chocolate-bunny warlock Lapin Cadbury’s spine-chilling retort to the Bulbian clergy — instantly etched into Dimension 20 legend.'
+      ctx: 'Lapin whispers it to Keradin, who is in chains and calling him an apostate.'
     },
     {
       q: 'I’m a war guy now.',
       opts: ['Liam Wilhelmina (Ally Beardsley)', 'Cumulous Rocks (Zac Oyama)', 'Amethar Rocks (Lou Wilson)', 'Ruby Rocks (Siobhan Thompson)'],
-      ctx: 'Sweet peppermint seed-guy Liam Wilhelmina announcing his dark, vengeful pivot after the devastating losses of Candia’s civil war.'
+      ctx: 'Liam, just back at the castle, tells Queen Caramelinda where he stands.'
     },
     {
       q: 'In sweetness, there is strength.',
@@ -85,7 +85,7 @@ const RAW = {
     {
       q: 'You’re ready to get slammed down, big style!',
       opts: ['Liam Wilhelmina (Ally Beardsley)', 'Theobald Gumbar (Brian Murphy)', 'Amethar Rocks (Lou Wilson)', 'Swifty (Brennan Lee Mulligan)'],
-      ctx: 'One of Liam’s peak chaotic-goblin exclamations during Calorum’s otherwise deadly political intrigue.'
+      ctx: 'Liam tries out some trash talk. Ruby’s reply: “What message board have you been reading?”'
     }
   ],
   aso: [
@@ -119,7 +119,7 @@ const RAW = {
     {
       q: 'Sometimes it feels like in my social interactions I set up hurdles that other people aren’t willing to jump.',
       opts: ['Ylfa Snorgelsson (Emily Axford)', 'Pinocchio (Lou Wilson)', 'Rosamund du Prix (Siobhan Thompson)', 'Gerard of Greenleigh (Brian Murphy)'],
-      ctx: 'Little Red Riding Hood (Ylfa) reflecting with devastating honesty while chatting with the Baba Yaga.'
+      ctx: 'Ylfa opens up to the Golden Goose, who replies that she is “a charming little girl”.'
     },
     {
       q: 'I want to watch the caterpillar chase the butterfly.',
@@ -146,12 +146,12 @@ const RAW = {
     {
       q: 'Whatever moment you wake up, that’s the time to fight for the future.',
       opts: ['Comfrey MacLeod (Brennan Lee Mulligan)', 'Montgomery LaMontgommery (Lou Wilson)', 'Maxwell Gotch (Brian Murphy)', 'Olethra MacLeod (Ally Beardsley)'],
-      ctx: 'The long-lost professor whose expedition cry gives Cloudward, Ho! its name.'
+      ctx: 'Comfrey on why she is frightened to travel any further into the future.'
     },
     {
       q: 'Off with you, then!',
       opts: ['Maxwell Gotch (Brian Murphy)', 'Wealwell Gotch (Brennan Lee Mulligan)', 'Daisuke Bucklesby (Zac Oyama)', 'Vanellope Chapman (Siobhan Thompson)'],
-      ctx: 'Maxwell Gotch’s gloriously posh, utterly fearless exclamation while leaping straight onto a speeding biplane mid-air!'
+      ctx: 'Maxwell has just leapt onto an enemy aircraft, lifted the pilot by the collar and dropped him.'
     },
     {
       q: 'You’re supposed to tell us if you’re cursed.',
@@ -172,13 +172,13 @@ const RAW = {
   ccod: [
     {
       q: 'Look, Koschei: This is Purpee… When you step in shit in Purpee, you’re gonna drag that shit all the way to your goddamn grave. I’m the motherfucking Prince of Purpee!',
-      opts: ['Zaeth (Zac Oyama)', 'Vesper (Emily Axford)', 'Mitch (Brian Murphy)', 'Lavonte (Lou Wilson)'],
+      opts: ['Zaeth (Zac Oyama)', 'Vesper (Emily Axford)', 'Mitch (Brian Murphy)', 'LaVonte (Lou Wilson)'],
       ctx: 'Zac Oyama delivering an ice-cold, instant-classic Vampire: The Masquerade monologue as Purpee’s undead Prince.'
     },
     {
       q: 'Bring a fucking cobbler, idiots.',
-      opts: ['Zaeth (Zac Oyama)', 'Vesper (Emily Axford)', 'Lavonte (Lou Wilson)', 'Brennan Lee Mulligan (Storyteller)'],
-      ctx: 'Zaeth’s outrageously dramatic Elysium demands during City Council of Darkness’s chaotic municipal vampire drama.'
+      opts: ['Zaeth (Zac Oyama)', 'Vesper (Emily Axford)', 'LaVonte (Lou Wilson)', 'Brennan Lee Mulligan (Storyteller)'],
+      ctx: 'Zaeth Bondana has firm views on what to bring.'
     },
     {
       q: 'You have despoiled the Earth. You have destroyed something beautiful. Nuh uh. No way. Not on my watch.',
@@ -187,12 +187,12 @@ const RAW = {
     },
     {
       q: 'He’s being so rude to Beth. He’s being mean to Beth! He’s a bad husband!',
-      opts: ['Mitch (Brian Murphy)', 'Zaeth (Zac Oyama)', 'Lavonte (Lou Wilson)', 'Vesper (Emily Axford)'],
+      opts: ['Mitch (Brian Murphy)', 'Zaeth (Zac Oyama)', 'LaVonte (Lou Wilson)', 'Vesper (Emily Axford)'],
       ctx: 'Mitch decides that Beth’s husband is the next injustice to feed on.'
     },
     {
       q: 'It’s good that I’m hungry ’cause I’m trying to eat a missile!',
-      opts: ['Vesper (Emily Axford)', 'Zaeth (Zac Oyama)', 'Mitch (Brian Murphy)', 'Lavonte (Lou Wilson)'],
+      opts: ['Vesper (Emily Axford)', 'Zaeth (Zac Oyama)', 'Mitch (Brian Murphy)', 'LaVonte (Lou Wilson)'],
       ctx: 'Vesper, also known as Bat Child, in the first episode.'
     }
   ],
@@ -237,7 +237,7 @@ const RAW = {
     {
       q: 'You sided with a guy called the Lord of Shadows! — “Yes!” — “Yaaaay!” — “STOP APPLAUDING!”',
       opts: ['Tavian confronting Markus (Brennan & Ify)', 'Leiland confronting Hamhead (Matt & Brennan)', 'Zaul’nazh addressing the council (Brennan)', 'Sokhbarr scolding John Feathers (Mike Trapp)'],
-      ctx: 'Every villain at the table immediately cheering Markus for joining the obviously evil Lord of Shadows, with Lilith defiantly clapping afterward.'
+      ctx: 'Tavian can’t insult his little brother Markus without the other villains cheering. “Stop applauding!”'
     },
     {
       q: '“Do I happen to see a parachuting halfling?” — “One last chance at vengeance!”',
@@ -254,12 +254,12 @@ const RAW = {
     {
       q: 'There is unrest in the house. I do not trust what is happening there.',
       opts: ['Car-Go Jones (Travis McElroy)', 'Rick Diggins (Justin McElroy)', 'Boomer Coleoptera (Clint McElroy)', 'Bean (Griffin McElroy)'],
-      ctx: 'Transforming toy-truck Team Dad Car-Go Jones speaking with grave Optimus-Prime solemnity about suburban house politics.'
+      ctx: 'Car-Go explains why he wanted to meet in a storm drain instead of the house.'
     },
     {
       q: 'I need no love from that bitch, Dylan.',
       opts: ['Rick Diggins Prime (Justin McElroy)', 'Agnes (Jessica Ross)', 'ti-83 (Lily Du)', 'Car-Go Jones (Travis McElroy)'],
-      ctx: 'Jaded action-figure master of disguise Rick Diggins Prime taking a massive cigar puff after being lost between car seats by his previous family.'
+      ctx: 'Rick Diggins Prime spent two years lost under a car seat, and he blames the children.'
     },
     {
       q: 'A peanut on a tray. A peanut! Son of a bitch!',
@@ -281,12 +281,12 @@ const RAW = {
     {
       q: 'I cry all the time.',
       opts: ['Cheese Stormcrank (Carlos Luna)', 'Sunny Biscotto (Marisha Ray)', 'Myrtle (Aabria Iyengar)', 'Marcid the Typhoon (B. Dave Walters)'],
-      ctx: '14-year-old hedge-wizard Cheese Stormcrank being refreshingly candid while scavenging Leviathan in his brother’s oversized tricorn hat.'
+      ctx: 'Cheese, on seeing his big brother Spaulding shed a tear.'
     },
     {
       q: 'I hope this doesn’t awaken anything in me.',
       opts: ['Cheese Stormcrank (Carlos Luna)', 'Bob Gainglynn (Krystina Arielle)', 'Sunny Biscotto (Marisha Ray)', 'Jack Brakkow (Matthew Mercer)'],
-      ctx: 'Cheese’s hilarious Episode 4 reaction upon seeing “Unlucky” Jack Brakkow cleaned up for the first time.'
+      ctx: 'Garthy O’Brien describes the ideal captain while gazing at Jack Brakkow. Cheese looks from one to the other.'
     },
     {
       q: 'I’ve been working on Sparkle Darts, check it out!',
@@ -296,7 +296,7 @@ const RAW = {
     {
       q: 'Better safe than sol-rry. Am I right?',
       opts: ['Sunny Biscotto (Marisha Ray)', 'Marcid the Typhoon (B. Dave Walters)', 'Myrtle (Aabria Iyengar)', 'Jack Brakkow (Matthew Mercer)'],
-      ctx: 'Sunny picks up a home-made staff and a barrel-lid shield, and makes a pun on her god, Sol.'
+      ctx: 'Sunny picks up a home-made staff and a barrel-lid shield, and makes a pun on Sol, her family’s god.'
     },
     {
       q: 'You do know that the saying, “drink like a fish” was not instructional, right?',
@@ -328,7 +328,7 @@ const RAW = {
     {
       q: 'I think I can cushion his fall in a defenestration of Prague. I’m going to take a shit out of the window for him to land in softly.',
       opts: ['Daisy D’umpstaire (Rekha Shankar)', 'Buckster $ Boyd (Sam Reich)', 'Lars Vandenchomp (Ally Beardsley)', 'Sylvester Cross (Grant O’Brien)'],
-      ctx: 'The infamous Mice & Murder Natural 20 moment that permanently altered Brennan Lee Mulligan’s brain chemistry.'
+      ctx: 'Daisy’s plan for saving a man who has just fallen out of a window. Rekha rolls a 13.'
     }
   ],
   mismag: [
@@ -355,14 +355,14 @@ const RAW = {
     {
       q: 'No, you don’t get to talk out of character! If you’re talking out of character, you have to admit that you’re Carlos Luna, okay?',
       opts: ['Brennan Lee Mulligan (Evan Kelmp)', 'Lou Wilson (Whitney Jammer)', 'Erika Ishii (K)', 'Aabria Iyengar (GM)'],
-      ctx: 'Season 2’s legendary fourth-wall meltdown when K’s talking tablet Tabby (voiced by Carlos Luna) starts roasting Evan out of character.'
+      ctx: 'Carlos Luna, playing Tabby, heckles the table from behind the character, and Brennan objects.'
     }
   ],
   seven: [
     {
       q: 'My dad doesn’t have any issues!',
       opts: ['Ostentatia Wallace (Izzy Roland)', 'Katja Cleaver (Rekha Shankar)', 'Penny Luckstone (Becca Scott)', 'Antiope Jones (Aabria Iyengar)'],
-      ctx: 'Ostentatia Wallace defending her aggressively supportive mobster-vibe dad with unshakable confidence — a fan-favourite line from The Seven.'
+      ctx: 'Zelda gently asks whether Ostentatia is all right. Zelda had not suggested he did.'
     },
     {
       q: 'Hey, you guys, I made you friendship bracelets.',
@@ -416,17 +416,17 @@ const RAW = {
     {
       q: 'I’ve heard of a CAT scan, but…',
       opts: ['Squing (Zac Oyama)', 'Wetzel (Carlos Luna)', 'May Wong (Erika Ishii)', 'Aleksandr (Izzy Roland)'],
-      ctx: 'Squing repeatedly shouting this setup mid-battle while attacking werewolves because he doesn’t actually know what a CAT scan is and hopes someone else supplies a punchline!'
+      ctx: 'Dr. Astrovsky’s X-ray machine has just lit up a werewolf’s skeleton, and Squing joins in.'
     },
     {
       q: 'Hey, buddy. You’re doing good. No need to cry in the bathtub.',
       opts: ['Wetzel (Carlos Luna)', 'Squing (Zac Oyama)', 'May Wong (Erika Ishii)', 'Dracula (Jasmine Bhullar)'],
-      ctx: 'Wetzel giving himself an encouraging pep talk in his pocket mirror — before accidentally upsetting vampire May Wong, who has no reflection.'
+      ctx: 'Wetzel shows Drago the pep talk he gives himself in his pocket mirror.'
     },
     {
       q: 'Welcome to the streets, fool!',
       opts: ['Wetzel (Carlos Luna)', 'Squing (Zac Oyama)', 'Aleksandr (Izzy Roland)', 'May Wong (Erika Ishii)'],
-      ctx: 'Carlos Luna’s beloved, endlessly quotable Coffin Run battle cry.'
+      ctx: 'Wetzel’s verdict after Squing eats Emilia’s paperwork.'
     },
     {
       q: '“A run to the coffin.” — “A fucking coffin run!”',
@@ -453,7 +453,7 @@ const RAW = {
     {
       q: 'There is one injury of yours that must be amended. You said that you felt alone. Never here. Not while I draw breath.',
       opts: ['Captain K.P. Hob (Brennan Lee Mulligan)', 'Rue (Oscar Montoya)', 'Prince Andhera (Omar Najam)', 'Lady Chirp Featherfowl (Emily Axford)'],
-      ctx: 'Goblin Court Captain K.P. Hob turning Regency courtly romance into pure swoon-worthy poetry — fans still cite this as top-tier D20 romance.'
+      ctx: 'K.P. Hob gives up the Goblin Court for Rue.'
     },
     {
       q: 'The screams come from when I now fight! Or… make love…',
@@ -463,7 +463,7 @@ const RAW = {
     {
       q: 'Have you read “The Green Hunter”? Everyone is talking about it.',
       opts: ['Lords of the Wing (Lou Wilson & Emily Axford)', 'Wuvvy (Aabria Iyengar)', 'Grandfather (Aabria Iyengar)', 'BINX Choppley (Surena Marie)'],
-      ctx: 'Squak and Chirp’s unhinged, totally-real Regency gossip obsession that somehow derailed the entire Fey Court.'
+      ctx: 'Squak and Chirp recommend a book to Captain Hob, without mentioning who wrote it.'
     }
   ],
   ravening: [
@@ -556,7 +556,7 @@ const RAW = {
     {
       q: 'Hey girl, hey!',
       opts: ['Viola (Rashawn Nadine Scott)', 'Lila (Izzy Roland)', 'Jaysohn (Siobhan Thompson)', 'Ava (Erika Ishii)'],
-      ctx: 'Rashawn Scott’s effortlessly warm, endlessly quoted catchphrase as Viola, lighting up the Blue Forest even in its darkest moments.'
+      ctx: 'Viola’s go-to greeting, which the rest of the family picks up.'
     },
     {
       q: 'Pick your one favorite organ and keep that ’cause we don’t have space for them all.',
@@ -672,9 +672,9 @@ const RAW = {
       ctx: 'Zac’s vaguely Slavic Tooth Fairy, from the Game Changer episode “Noise Boys” (Season 4, Episode 3).'
     },
     {
-      q: '“Order eggs the wrong way.” — “Extra aged.” — “Meaning?” — “Chicken.”',
+      q: '“Extra aged.” — “Meaning?” — “Chicken.”',
       opts: ['Brennan Lee Mulligan (Make Some Noise)', 'Josh Ruben (Make Some Noise)', 'Zac Oyama (Make Some Noise)', 'Ross Bryant (Make Some Noise)'],
-      ctx: 'Three words of peak deadpan Noise Boys brilliance — and still one of the fastest laughs in Make Some Noise history.'
+      ctx: 'From the minigame “Advanced Ways to Order Your Eggs” in the first episode of Make Some Noise.'
     },
     {
       q: 'You have an awesome responsibility. You are the horizontal and the vertical.',

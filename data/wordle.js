@@ -119,7 +119,7 @@
       "SKIP": "Norman “Skipper” Takamori — or rather, the brain slug piloting his skull.",
       "RIVA": "Siobhan’s telepathic aquatic alien who fell headlong into Pleasure Putty MLM.",
       "PLUG": "Plug of Plug’s Butt-Ugly Stuff Hut — tomorrow he’s gonna die (probably).",
-      "DUKE": "Loose Duke! He really WAS in the air vents the whole time.",
+      "DUKE": "Loose Duke, the courier holed up in Jackalope Ridge with a package.",
       "WURST": "The Red Hot — later renamed The Wurst, the crew’s beloved junker ship.",
       "BARRY": "Big Barry Syx! “THE BALL IS ROLLING UP!”",
       "SLUGS": "Cerebro-slugs like Skip who hijack unsuspecting starship captains.",
@@ -209,7 +209,7 @@
       "VENTRUE": "The blue-blood clan of both HJ Wingstreet and LaVonte Worthy.",
       "COTERIE": "The Red Iron Coterie — exiled from San Francisco to Purpee.",
       "CHILDERS": "Vesper Childers’s surname.",
-      "TOREADOR": "La Contesse Madeleine d’Artois’s artistic vampire clan."
+      "TOREADOR": "La Contesse Madelaine d’Artois’s artistic vampire clan."
     }
   },
   {
@@ -301,6 +301,7 @@
     "icon": "🔎",
     "words": "LARS LOAM CLUE HALL MICE MOLE\n    DAISY VICAR GRANT REKHA KATIE SKUNK\n    GANGIE MANORS MURDER BADGER BUTLER ESTATE\n    RAPHAEL MYSTERY WINDOWS MANSION BUTLERS SUSPECT\n    BUCKSTER PRESCOTT SHERLOCK SUSPECTS MANSIONS DETECTED",
     "notes": {
+      "SKUNK": "Buckster $ Boyd is a javelina, “otherwise known as a skunk pig”.",
       "LARS": "Lars Vandenchomp, Ally Beardsley’s fiercely loyal hound.",
       "LOAM": "Loam Hall — the lavish country estate where Squire Badger meets his end.",
       "DAISY": "Daisy D’umpstaire, Rekha Shankar’s raccoon rogue.",
@@ -379,7 +380,7 @@
     "icon": "🦇",
     "words": "ROAD VAMP BATS TOMB CAPE MOON\n    STAKE NIGHT CRYPT CLOAK ASHES DRIVE\n    SQUING WETZEL COFFIN CARLOS UNDEAD HEARSE\n    JASMINE BHULLAR DRACULA VAMPIRE STAKING COFFINS\n    ROADTRIP SUNLIGHT MIDNIGHT CARRIAGE SANGUINE BLOODRED",
     "notes": {
-      "SQUING": "Lord Squing, Zac Oyama’s letter-eating vampire who cannot read.",
+      "SQUING": "Squing, Zac Oyama’s letter-eating vampire, the first Dracula ever sired.",
       "WETZEL": "Carlos Luna’s human vampire-to-be, never far from a pocket mirror.",
       "COFFIN": "The cramped transport carrying a nearly-dead Dracula home.",
       "CARLOS": "Carlos Luna, Wetzel’s player (and Cheese Stormcrank!).",

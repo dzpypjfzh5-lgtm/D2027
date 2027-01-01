@@ -5,8 +5,8 @@ Every quote in the game, and what backs it up. Nothing here was checked by watch
 | Status | Meaning | Count |
 |---|---|---|
 | Transcript | Found in the episode transcript linked. The Dimension 20 wiki publishes these on Google Docs; I searched the full text | 110 |
-| Captions | Found in the official YouTube captions, at the time linked | 5 |
-| Text | On a fan wiki, TV Tropes or a quote list, mostly seen through search results | 10 |
+| Captions | Found in the official YouTube captions, at the time linked | 6 |
+| Text | On a fan wiki, TV Tropes or a quote list, mostly seen through search results | 9 |
 
 Notes compare each line with the version before this check (commit 668168d).
 
@@ -264,5 +264,5 @@ Notes compare each line with the version before this check (commit 668168d).
 | 1 | I’ve been here the whole time! | Sam Reich (Game Changer) | Text | [Game Changer](https://en.wikiquote.org/wiki/Game_Changer_(game_show)) | Sam’s catchphrase. |
 | 2 | I don’t NEED to walk to the front, because I know what my point total is. It’s a big ol’ GOOSE EGG, gang! | Brennan Lee Mulligan (Game Changer: Yes or No) | Text | [Game Changer quotes](https://tvtropes.org/pmwiki/pmwiki.php/Quotes/GameChangerDropout) | Game Changer S2 Ep. 6. |
 | 3 | Give me your teeth! | Zac Oyama (Game Changer: Noise Boys) | Text | [Noise Boys recap](https://tvtropes.org/pmwiki/pmwiki.php/Recap/GameChangerS4E3NoiseBoys) | The show was wrong: it is Game Changer S4 Ep. 3, not Make Some Noise. |
-| 4 | “Order eggs the wrong way.” — “Extra aged.” — “Meaning?” — “Chicken.” | Brennan Lee Mulligan (Make Some Noise) | Text | [Make Some Noise on TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Funny/MakeSomeNoiseDropout) | AGY reports the exact wording there. I saw only a search summary of the page. |
-| 5 | You have an awesome responsibility. You are the horizontal and the vertical. | Brennan Lee Mulligan (Dimension 20: On a Bus) | Text | [On a Bus on TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/WebVideo/Dimension20OnABus) | Replaced: the old line was not a quote. Seen through search results. AGY reports the second sentence in the official captions too. |
+| 4 | “Extra aged.” — “Meaning?” — “Chicken.” | Brennan Lee Mulligan (Make Some Noise) | Text | [Make Some Noise on TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Funny/MakeSomeNoiseDropout) | Wording corrected. Wording and episode (S1 Ep. 1) as reported by AGY, which found the official clip (https://www.youtube.com/watch?v=va51Oe34IPY) but not the exact time. |
+| 5 | You have an awesome responsibility. You are the horizontal and the vertical. | Brennan Lee Mulligan (Dimension 20: On a Bus) | Captions | [On a Bus (Extended Cut), 4:46](https://www.youtube.com/watch?v=plGNmsegcJc&t=286s) | Replaced: the old line was not a quote. Checked by AGY, not by me. TV Tropes has the same line. |

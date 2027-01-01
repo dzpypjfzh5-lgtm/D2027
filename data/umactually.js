@@ -37,7 +37,7 @@
         "why": "Gorgug fights tooth and nail with Professor Henry Hopclap to multiclass Barbarian/Artificer!"
       },
       {
-        "s": "After Fig spends two entire seasons accusing barbarian teacher Porter Cliffbreaker of being secretly evil, Junior Year reveals that Porter is actually a loyal paladin of Helio plotting to resurrect Sol.",
+        "s": "After Fig spends two entire seasons accusing barbarian teacher Porter Cliffbreaker of being secretly evil, Junior Year reveals that Porter is secretly plotting to resurrect the sun god Sol.",
         "opts": [
           "Um, actually, it is Riz who spends two seasons accusing Porter, not Fig.",
           "Um, actually, Porter teaches Aguefort’s bards, not its barbarians.",
@@ -206,15 +206,15 @@
         "why": "THE BALL IS ROLLING UP! Instant serotonin for every Starstruck fan."
       },
       {
-        "s": "Zac Oyama plays Norman “Skipper” Takamori — actually a cerebro-slug piloting Norman’s body — who spends half the season insisting that a fugitive named Loose Duke is hiding inside the ship’s air vents, which turns out to be completely false.",
+        "s": "Early in A Starstruck Odyssey, Zac Oyama’s Captain Norman “The Skipper” Takamori has his body taken over by a stray computer virus, which tells the crew to call it Skip.",
         "opts": [
-          "Um, actually, Skip is a computer virus in Norman’s body, not a cerebro-slug.",
-          "Um, actually, Loose Duke really was hiding in the vents the whole time.",
-          "Um, actually, the fugitive in the story is named Slim Jim, not Loose Duke.",
-          "Um, actually, Skip thinks the fugitive is in the cargo hold, not the vents."
+          "Um, actually, Norman is played by Lou Wilson, not Zac Oyama.",
+          "Um, actually, a cerebro-slug takes over his body, not a computer virus.",
+          "Um, actually, a vengeful ghost takes over his body, not a computer virus.",
+          "Um, actually, the new captain asks to be called Norm, not Skip."
         ],
         "a": 1,
-        "why": "The payoff when Brennan finally reveals Loose Duke was in the vents the whole time is pure D20 bliss."
+        "why": "“Call me Skip.” Brennan’s own recap calls being brain-slugged “something of an improvement” for the captain."
       },
       {
         "s": "Ally Beardsley plays Margaret Encino, a sharp corporate executive who steers the crew of The Wurst from her tablet, while Siobhan Thompson’s Riva gets sucked into selling a pyramid-scheme product called Happy Slime.",
@@ -394,7 +394,7 @@
           "Um, actually, Vesper and Mitch are both Ventrue, not Toreador."
         ],
         "a": 2,
-        "why": "Nosferatu superhero-and-sidekick bodyguards! Siobhan’s La Contesse Madeleine d’Artois is the Toreador."
+        "why": "Nosferatu superhero-and-sidekick bodyguards! Siobhan’s La Contesse Madelaine d’Artois is the Toreador."
       },
       {
         "s": "Lou Wilson plays LaVonte Worthy and Ally Beardsley plays finance-bro vampire HJ Wingstreet, a scheming duo both belonging to the rebellious Brujah clan.",
@@ -768,7 +768,7 @@
         "why": "Three years later! Running on the custom “Never Stop Making Magic” hybrid system."
       },
       {
-        "s": "During Evan Kelmp’s legendary Episode 1 magical duel, Brennan sends chills down the table by calmly warning his pompous opponent, “I’m going to report you to the Headmaster!”",
+        "s": "During Evan Kelmp’s legendary magical duel in Episode 4, Brennan sends chills down the table by calmly warning his pompous opponent, “I’m going to report you to the Headmaster!”",
         "opts": [
           "Um, actually, Evan warns him, “You should have stayed in bed today.”",
           "Um, actually, it is Jammer who fights the magical duel, not Evan.",
@@ -1223,7 +1223,7 @@
           "Um, actually, Zac Oyama plays Thorn Vale, not Lou Wilson."
         ],
         "a": 0,
-        "why": "Jasper William Cartwright (of Three Black Halflings!) brought huge heart as stoat dad Thorn Vale."
+        "why": "Jasper William Cartwright (of Three Black Halflings!) brought huge heart as Thorn Vale, Viola’s husband and the kids’ uncle."
       },
       {
         "s": "As the stoats explore the eerie Blue Forest and Last Bast, they uncover the shocking truth that the glowing magical power called “Blue” is actually spilled faerie dust.",
@@ -1248,15 +1248,15 @@
         "why": "Phoebe! Meanwhile poor sweet mint-loving Lukas just wanted to clear his sinuses."
       },
       {
-        "s": "After Brennan’s Tula spends her entire Lay on Hands pool to heal a terrifyingly mutated wolf weapon (“The Wolf of Theseus”), Aabria reveals his art card with the dramatic boss title “The Alpha Beast”.",
+        "s": "After Brennan’s Tula heals and calms a terrifyingly mutated wolf (“the Wolf of Theseus”), the players adopt it and name it “Sir Howls-a-Lot”.",
         "opts": [
-          "Um, actually, the card calls him “The Last Wolf”, not “The Alpha Beast”.",
+          "Um, actually, they name it “Big Bad Steve”, not “Sir Howls-a-Lot”.",
           "Um, actually, it is Ava who heals the mutated wolf, not Tula.",
-          "Um, actually, the card calls him “The Goodest Boy”, not “The Alpha Beast”.",
+          "Um, actually, they name it “MeatWolf”, not “Sir Howls-a-Lot”.",
           "Um, actually, the mutated creature is a bear, not a wolf."
         ],
         "a": 2,
-        "why": "“The Goodest Boy.” Pure Aabria Iyengar magic."
+        "why": "MeatWolf! Rashawn Nadine Scott suggests it, then adds: “My new band.”"
       }
     ]
   },
