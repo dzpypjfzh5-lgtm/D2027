@@ -24,12 +24,12 @@ const RAW = {
       ctx: 'Gorgug’s immortal Freshman Year refrain, asked earnestly of almost every older man (and orc) he meets in Elmville.'
     },
     {
-      q: 'You’re not a coward, Adaine. You have a medical condition!',
+      q: 'You are not a coward. You have a goddamn medical condition, alright?',
       opts: ['Jawbone O’Shaughnessey (Brennan Lee Mulligan)', 'Arthur Aguefort (Brennan Lee Mulligan)', 'Gilear Faeth (Brennan Lee Mulligan)', 'Sandra Lynn Faeth (Brennan Lee Mulligan)'],
       ctx: 'Reformed werewolf and Aguefort guidance counsellor Jawbone comforting Adaine through a panic attack — one of Dimension 20’s warmest moments.'
     },
     {
-      q: 'Being mistaken about something and discovering its true nature is my favourite thing in the world to do.',
+      q: 'Being mistaken about the nature of something and discovering its true nature is one of my favourite things in the world to do.',
       opts: ['Ayda Aguefort (Brennan Lee Mulligan)', 'Adaine Abernant (Siobhan Thompson)', 'Riz Gukgak (Brian Murphy)', 'Kristen Applebees (Ally Beardsley)'],
       ctx: 'Half-phoenix wizard Ayda Aguefort’s disarmingly pure outlook on learning — and why the entire fandom immediately adored her.'
     }
@@ -68,7 +68,7 @@ const RAW = {
       ctx: 'Chocolate-bunny warlock Lapin Cadbury’s spine-chilling retort to the Bulbian clergy — instantly etched into Dimension 20 legend.'
     },
     {
-      q: 'I am a war guy now.',
+      q: 'I’m a war guy now.',
       opts: ['Liam Wilhelmina (Ally Beardsley)', 'Cumulous Rocks (Zac Oyama)', 'Amethar Rocks (Lou Wilson)', 'Ruby Rocks (Siobhan Thompson)'],
       ctx: 'Sweet peppermint seed-guy Liam Wilhelmina announcing his dark, vengeful pivot after the devastating losses of Candia’s civil war.'
     },
@@ -100,7 +100,7 @@ const RAW = {
       ctx: 'Corporate powerhouse Margaret Encino ruthlessly grilling a rival mid-combat while banking on her phone — peak Starstruck energy.'
     },
     {
-      q: 'You give me a bag of drugs, you’ll never see me again.',
+      q: 'If you give me a bag of drugs, you’ll never see me again.',
       opts: ['Plug (Brennan Lee Mulligan)', 'Loose Duke (Brennan Lee Mulligan)', 'Big Barry Syx (Brian Murphy)', 'Gunnie (Lou Wilson)'],
       ctx: 'Baustin’s delightfully sketchy proprietor of Plug’s Butt-Ugly Stuff Hut keeping his business model refreshingly transparent.'
     },
@@ -110,9 +110,9 @@ const RAW = {
       ctx: 'Brain-slug Skip piloting Norman Takamori’s body and bluffing his way through human conversation with the same deadpan two-word catchphrase.'
     },
     {
-      q: 'I got your proldier’s licence right here!',
-      opts: ['Gunthrie “Gunnie” Miggles-Rashbax (Lou Wilson)', 'Big Barry Syx (Brian Murphy)', 'Margaret Encino (Ally Beardsley)', 'Sundry Sidney (Emily Axford)'],
-      ctx: 'Gunnie firing back in true space-trucker fashion when galactic bureaucracy gets in the way of the Wurst crew.'
+      q: 'I got my proldier’s licence right here.',
+      opts: ['Skip / Norman Takamori (Zac Oyama)', 'Gunthrie “Gunnie” Miggles-Rashbax (Lou Wilson)', 'Big Barry Syx (Brian Murphy)', 'Margaret Encino (Ally Beardsley)'],
+      ctx: 'Asked to show an operating licence that doesn’t exist, mild-mannered Skip produces a gun instead, and everybody rolls initiative.'
     }
   ],
   neverafter: [
@@ -132,9 +132,9 @@ const RAW = {
       ctx: 'One of Neverafter’s most beloved, tear-jerking lines from Episode 4 as the fairy-tale party binds together against the dark.'
     },
     {
-      q: 'I’m the Prince of Shoeburg!',
-      opts: ['Gerard of Greenleigh (Brian Murphy)', 'Pinocchio (Lou Wilson)', 'Puss in Boots (Zac Oyama)', 'Alphonse the Mule (Brennan Lee Mulligan)'],
-      ctx: 'Murph’s pompous-yet-pathetic frog prince desperately clinging to royal dignity while covered in swamp muck.'
+      q: 'I’m the Prince of Shoeberg, motherfucker!',
+      opts: ['Pinocchio (Lou Wilson)', 'Gerard of Greenleigh (Brian Murphy)', 'Puss in Boots (Zac Oyama)', 'Alphonse the Mule (Brennan Lee Mulligan)'],
+      ctx: 'Pinocchio’s fake royal title snowballs once real royals Gerard and Rosamund believe him.'
     },
     {
       q: 'It is never wrong to tell the truth about who you are.',
@@ -145,8 +145,8 @@ const RAW = {
   cloudward: [
     {
       q: 'Whatever moment you wake up, that’s the time to fight for the future.',
-      opts: ['Montgomery LaMontgommery (Lou Wilson)', 'Maxwell Gotch (Brian Murphy)', 'Olethra MacLeod (Ally Beardsley)', 'Marya Junková (Emily Axford)'],
-      ctx: 'An inspiring Cloudward, Ho! rally cry that fans immediately started cross-stitching onto pillows across the internet.'
+      opts: ['Comfrey MacLeod (Brennan Lee Mulligan)', 'Montgomery LaMontgommery (Lou Wilson)', 'Maxwell Gotch (Brian Murphy)', 'Olethra MacLeod (Ally Beardsley)'],
+      ctx: 'The long-lost professor whose expedition cry gives Cloudward, Ho! its name.'
     },
     {
       q: 'Off with you, then!',
@@ -154,9 +154,10 @@ const RAW = {
       ctx: 'Maxwell Gotch’s gloriously posh, utterly fearless exclamation while leaping straight onto a speeding biplane mid-air!'
     },
     {
-      q: 'So solid, so hot.',
+      clue: true,
+      q: 'Which Cloudward, Ho! character does the crew of the Zephyr keep calling “so solid” and “so hot”?',
       opts: ['Wealwell Gotch (Brennan Lee Mulligan)', 'Maxwell Gotch (Brian Murphy)', 'Comfrey MacLeod (Brennan Lee Mulligan)', 'Ludmilla (Brennan Lee Mulligan)'],
-      ctx: 'Peak Wealwell Gotch delusion — Maxwell’s insufferably “solid” brother who somehow stole the entire fandom’s heart in Cloudward, Ho!'
+      ctx: 'Maxwell starts calling his brother “so solid”, and the rest of the crew (and the cast) run with it.'
     },
     {
       q: '“Where did you get katanas?” — “I found them on the ground!”',
@@ -176,7 +177,7 @@ const RAW = {
       ctx: 'Zac Oyama delivering an ice-cold, instant-classic Vampire: The Masquerade monologue as Purpee’s undead Prince.'
     },
     {
-      q: 'Here I am in the full light of my Elysium… Bring a cobbler, idiots!',
+      q: 'Bring a fucking cobbler, idiots.',
       opts: ['Zaeth (Zac Oyama)', 'Vesper (Emily Axford)', 'Lavonte (Lou Wilson)', 'Brennan Lee Mulligan (Storyteller)'],
       ctx: 'Zaeth’s outrageously dramatic Elysium demands during City Council of Darkness’s chaotic municipal vampire drama.'
     },
@@ -198,19 +199,19 @@ const RAW = {
   ],
   toylight: [
     {
-      q: 'Well, no, that depends on a number of factors — yeah, a lot of you will die. I’m going to be honest, you’re going to all have to fight.',
+      q: '“That depends on a number of factors.” — “A lot of you will die.” — “Yeah, I’m going to be honest. You’re going to all have to fight.”',
       opts: ['The Intrepid Heroes briefing the nursery toys', 'Miss Adelaide (Brennan Lee Mulligan)', 'The Underlord (Brennan Lee Mulligan)', 'Baba the Bear (Siobhan Thompson)'],
       ctx: 'Zero sugar-coating in Toylight’s premiere “Sing A Song of Six” when the tiny nursery toys nervously ask if they’ll all be okay!'
     },
     {
-      q: 'No she won’t! If I see she’s about to die, I’ll kill myself!',
+      q: 'No, she won’t. If I see she’s about to die, I’ll kill myself.',
       opts: ['Tom the nursery healer (Brennan Lee Mulligan)', 'Clyde Horsey (Brian Murphy)', 'Wyon the Plush Lion (Lou Wilson)', 'Tinsley the Tin Soldier (Zac Oyama)'],
-      ctx: 'An absurdly dark, split-your-sides Episode 1 beat when Molly says she isn’t afraid and fellow healer Tom vows the least helpful plan imaginable.'
+      ctx: 'The party has just told a toy named Molly that she’ll die first. Fellow infirmary volunteer Tom offers the least helpful reassurance imaginable.'
     },
     {
-      q: 'I think if you’re the healers, though, don’t run into battle! — “Well, we drew lots to see who would work where.”',
-      opts: ['The nursery toy militia (Brennan Lee Mulligan)', 'Cutie Pie the Kewpie Doll (Emily Axford)', 'Constance (Siobhan Thompson)', 'Calypso (Ally Beardsley)'],
-      ctx: 'Toylight’s hilarious Episode 1 logistics crisis: Adelaide’s nursery toys assigned battlefield medics completely at random.'
+      q: 'Well, we drew lots to see who would work where. But truth be told, we don’t know any medicine. You know what we do know how to do is roll.',
+      opts: ['A nursery infirmary medic (Brennan Lee Mulligan)', 'Cutie Pie the Kewpie Doll (Emily Axford)', 'Constance (Siobhan Thompson)', 'Calypso (Ally Beardsley)'],
+      ctx: 'The party has just advised the healers not to run into battle. It turns out Adelaide’s toys were assigned to the infirmary completely at random.'
     },
     {
       q: 'We’re all going to be all right until Miss Adelaide gets back, aren’t we?',
@@ -218,9 +219,9 @@ const RAW = {
       ctx: 'The innocent setup right before the party brutally reminds them this is a lethal Crown-of-Candy-style toy war!'
     },
     {
-      q: 'We’ll go talk to Blue Henry instead of asking everybody else — thank you so much.',
-      opts: ['The Toylight Party (Episode 1)', 'Baba the Bear (Siobhan Thompson)', 'Pimploe (Lou Wilson)', 'The Tea Candle Knight (Brennan Lee Mulligan)'],
-      ctx: 'Trying to keep nursery morale intact while tracking down Blue Henry from Miss Adelaide’s bedside table.'
+      q: 'We’ll go talk to Blue Henry instead of asking everybody else. Thank you so much.',
+      opts: ['Ol’ Clyde Horsey (Brian Murphy)', 'Baba the Bear (Siobhan Thompson)', 'Pimploe (Lou Wilson)', 'The Tea Candle Knight (Brennan Lee Mulligan)'],
+      ctx: 'Sing A Song of Six: the infirmary toys have no answers, but the jar from Miss Adelaide’s bedside table might.'
     }
   ],
   bloodkeep: [
@@ -257,7 +258,7 @@ const RAW = {
       ctx: 'Transforming toy-truck Team Dad Car-Go Jones speaking with grave Optimus-Prime solemnity about suburban house politics.'
     },
     {
-      q: 'I need no love from that kid Dylan.',
+      q: 'I need no love from that bitch, Dylan.',
       opts: ['Rick Diggins Prime (Justin McElroy)', 'Agnes (Jessica Ross)', 'ti-83 (Lily Du)', 'Car-Go Jones (Travis McElroy)'],
       ctx: 'Jaded action-figure master of disguise Rick Diggins Prime taking a massive cigar puff after being lost between car seats by his previous family.'
     },
@@ -321,9 +322,9 @@ const RAW = {
       ctx: 'Sam Reich’s oil-baron peccary instantly reversing course the second Brennan reminds him of the murder contract still hanging over his head.'
     },
     {
-      q: 'I am a very modern, spirited, progressive woman — and I’m also 6’8”, so let’s just break their skulls.',
-      opts: ['Mice & Murder Finale Energy (Katie / Gangie)', 'Daisy D’umpstaire (Rekha Shankar)', 'Vicar Ian Prescott (Raphael Chestang)', 'Sylvester Cross (Grant O’Brien)'],
-      ctx: 'Peak Loam Hall chaos when polite Agatha-Christie parlour manners collide head-on with CollegeHumor comedy.'
+      q: 'I’m a very modern, spirited woman, and I’m also 6 foot 8, so let’s just break their fucking skulls.',
+      opts: ['Constance Brockhollow (Brennan Lee Mulligan)', 'Gangie Green (Katie Marovitch)', 'Daisy D’umpstaire (Rekha Shankar)', 'Lucretia Brockhollow (Brennan Lee Mulligan)'],
+      ctx: 'The late Squire’s towering badger daughter on how to deal with the police.'
     },
     {
       q: 'I’m going to roll to… poop out the window onto him.',
@@ -380,9 +381,9 @@ const RAW = {
       ctx: 'Horse-girl energy cranked to eleven as Katja and the Seven Maidens storm across Spyre.'
     },
     {
-      q: 'In the same way that your heart feels and your mind thinks, you, mortal beings, are the instrument by which the universe cares.',
-      opts: ['Brennan Lee Mulligan (DM)', 'Aabria Iyengar (Antiope)', 'Erika Ishii (Danielle)', 'Izzy Roland (Ostentatia)'],
-      ctx: 'One of Brennan’s most quoted philosophical speeches in Spyre — proving tabletop comedy can pivot to pure poetry in seconds.'
+      q: 'Fuck dragons, let’s go!',
+      opts: ['Antiope Jones (Aabria Iyengar)', 'Katja Cleaver (Rekha Shankar)', 'Danielle Barkstock (Erika Ishii)', 'Sam Nightingale (Persephone Valentine)'],
+      ctx: 'Aabria Iyengar’s fighter sums up the Maidens’ whole approach to planning.'
     }
   ],
   shriek: [
@@ -431,9 +432,9 @@ const RAW = {
       ctx: 'Carlos Luna’s beloved, endlessly quotable Coffin Run battle cry.'
     },
     {
-      q: 'A run to the coffin. A coffin run!',
-      opts: ['The Fang Gang', 'Dracula (Jasmine Bhullar)', 'The Monster Hunters (Jasmine Bhullar)', 'Zarb (Jasmine Bhullar)'],
-      ctx: 'The gloriously self-aware title-drop as Dracula’s chaotic entourage tries to haul their boss back to Transylvania.'
+      q: '“A run to the coffin.” — “A fucking coffin run!”',
+      opts: ['Drago & Wetzel (Jasmine Bhullar & Carlos Luna)', 'Dracula & Squing (Jasmine Bhullar & Zac Oyama)', 'May Wong & Aleksandr (Erika Ishii & Izzy Roland)', 'Squing & Wetzel (Zac Oyama & Carlos Luna)'],
+      ctx: 'Jasmine and Carlos stumble into the perfect title drop at the emotional climax of the finale.'
     },
     {
       q: 'Look, I can’t read — so obviously I’m just going to eat this letter.',
@@ -525,9 +526,9 @@ const RAW = {
   ],
   mentopolis: [
     {
-      q: 'You think people make choices? No, people think they make choices. They think they’re going to steer right or steer left, but they didn’t build the roads. The big choices already got made for them a long time ago.',
+      q: 'Did you know that more than half the bones in your body are in your hands and feet?',
       opts: ['The Fix (Hank Green)', 'Hunch Curio (Mike Trapp)', 'Conrad Schintz (Alex Song-Xia)', 'Imelda Pulse (Siobhan Thompson)'],
-      ctx: 'Hank Green dropping an unexpectedly bone-chilling noir monologue as Elias Hodge’s personification of Hyperfixation.'
+      ctx: 'Hank Green’s signature Mentopolis bit: a true anatomy fact that turns into a threat.'
     },
     {
       q: 'What are you, four separate dogs?!',
@@ -540,9 +541,9 @@ const RAW = {
       ctx: 'Hank Green’s signature Mentopolis bit: weaponizing genuine, weirdly specific science trivia as noir mobster intimidation.'
     },
     {
-      q: 'Completely normal citizen of Mentopolis here — definitely not an obvious alias!',
-      opts: ['Stacy Fakename (Brennan Lee Mulligan)', 'Dan Fucks (Freddie Wong)', 'Hunch Curio (Mike Trapp)', 'Conrad Schintz (Alex Song-Xia)'],
-      ctx: 'Brennan leaning gleefully into brain-noir absurdity with Elias Hodge’s least convincing alias.'
+      q: 'When I’m fighting, the name’s Stacy Fakename.',
+      opts: ['Hunch Curio (Mike Trapp)', 'Dan Fucks (Freddie Wong)', 'Conrad Schintz (Alex Song-Xia)', 'Imelda Pulse (Siobhan Thompson)'],
+      ctx: 'Hunch reaches for Mentopolis’s least convincing alias, which the whole party ends up borrowing.'
     },
     {
       q: 'I’m literally Elias’s Conscience — somebody has to keep this skull from catching fire!',
@@ -671,8 +672,8 @@ const RAW = {
     },
     {
       q: 'Give me your teeth!',
-      opts: ['Zac Oyama (Make Some Noise)', 'Josh Ruben (Make Some Noise)', 'Brennan Lee Mulligan (Make Some Noise)', 'Jacob Wysocki (Make Some Noise)'],
-      ctx: 'Zac Oyama’s unhinged, zero-context Make Some Noise one-liner that fans still want printed on T-shirts.'
+      opts: ['Zac Oyama (Game Changer: Noise Boys)', 'Josh Ruben (Game Changer: Noise Boys)', 'Brennan Lee Mulligan (Game Changer: Noise Boys)', 'Sam Reich (Game Changer: Noise Boys)'],
+      ctx: 'Zac’s vaguely Slavic Tooth Fairy, from the Game Changer episode “Noise Boys” (Season 4, Episode 3).'
     },
     {
       q: '“Order eggs the wrong way.” — “Extra aged.” — “Meaning?” — “Chicken.”',

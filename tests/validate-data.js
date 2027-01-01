@@ -225,7 +225,13 @@ const CAST = {
   acofaf: { 'Rue': 'Oscar Montoya', 'BINX': 'Surena Marie', 'Gwyndolin': 'Surena Marie', 'Prince Andhera': 'Omar Najam' }
 };
 let castChecked = 0;
-D.quotes.forEach(d => d.q.forEach((q, qi) => q.opts.forEach(o => {
+// "Drago & Wetzel (Jasmine Bhullar & Carlos Luna)" is checked as two people.
+const people = o => {
+  const m = o.match(/^(.+?) \((.+)\)$/); if (!m) return [o];
+  const a = m[1].split(' & '), b = m[2].split(' & ');
+  return a.length > 1 && a.length === b.length ? a.map((x, i) => `${x} (${b[i]})`) : [o];
+};
+D.quotes.forEach(d => d.q.forEach((q, qi) => q.opts.flatMap(people).forEach(o => {
   const m = o.match(/^(.+?) \((.+)\)$/), cast = CAST[d.id]; if (!m || !cast) return;
   for (const c in cast) {
     const [who, as] = m[1].startsWith(c) ? [m[2], m[1]] : m[2].startsWith(c) ? [m[1], m[2]] : [];
@@ -235,9 +241,13 @@ D.quotes.forEach(d => d.q.forEach((q, qi) => q.opts.forEach(o => {
 })));
 ok(`Quote the Dome casting: ${castChecked} options agree with the cast list`);
 
-// Not a failure yet: a deck where the longest option is nearly always right can be beaten without reading it.
+// The right answer must not stand out by its shape: chance is about 31 of 125, and it was 115 before the options were rewritten.
 const longest = D.umactually.reduce((n, d) => n + d.q.filter(q => q.opts[q.a].length >= Math.max(...q.opts.map(o => o.length))).length, 0);
-console.log(`NOTE: in ${longest} of ${totalUm} Um, Actually questions the correct option is also the longest`);
+if (longest > totalUm * 0.36) fail(`Um, Actually: the correct option is the longest in ${longest} of ${totalUm} questions, which gives the answer away`);
+D.umactually.forEach(d => d.q.forEach((q, qi) => q.opts.forEach(o => {
+  if (/\(|!$/.test(o)) fail(`umactually ${d.id} q${qi}: "${o}" has brackets or a closing "!"; move the extra detail to why`);
+})));
+ok(`Um, Actually options: the correct one is longest in ${longest} of ${totalUm}, with no brackets or closing exclamation marks`);
 
 // 9. Index counts match
 const C = D.counts;
