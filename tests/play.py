@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """End-to-end Playwright browser tests for D2027 across desktop & mobile viewports.
 Opens the hub, toggles Dome/Dropout themes & dark mode, plays & solves a puzzle in
-ALL SEVEN games, verifies localStorage persistence across reload, and checks all 7 D20 runes light up!"""
+ALL EIGHT games, verifies localStorage persistence across reload, and checks all 8 D20 runes light up!"""
 
 import os, sys, time, threading, http.server, socketserver
 from playwright.sync_api import sync_playwright
@@ -21,11 +21,11 @@ def start_server():
     t.start()
     return httpd, port
 
-def close_help_if_open(page):
-    btn = page.locator(".sheet.on .sheet-body .btn").first
-    if btn.is_visible(timeout=500):
-        btn.click()
-        page.wait_for_timeout(260)
+def close_first_visit_help(page):
+    """Every game opens its rules once per browser context. Wait for that sheet (is_visible() does not wait):
+    a sheet left open turns the next hash navigation into "Back closes the sheet" and the test never arrives."""
+    page.locator(".sheet.on .sheet-body .btn", has_text="Roll for initiative").click(timeout=5000)
+    page.locator(".sheet").wait_for(state="detached", timeout=5000)
 
 def run_tests():
     httpd, port = start_server()
@@ -35,7 +35,7 @@ def run_tests():
 
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        # --- Desktop flow: play & solve all 7 games ---
+        # --- Desktop flow: play & solve all 8 games ---
         ctx = browser.new_context(viewport={"width": 1280, "height": 840})
         page = ctx.new_page()
         page.on("console", lambda m: console_errors.append(m.text) if m.type == "error" else None)
@@ -63,7 +63,7 @@ def run_tests():
         # 1. Roll for Word (Wordle) — solve Fantasy High word directly
         page.goto(base + "#/wordle/fh-6")
         page.locator(".yl-board").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         target_word = page.evaluate("D20_DATA.wordle[0].words.trim().split(/\\s+/)[6]")
         for ch in target_word:
             page.keyboard.press(ch)
@@ -77,7 +77,7 @@ def run_tests():
         # 2. Party Bonds (Connections) — solve Fantasy High board
         page.goto(base + "#/bonds/fh")
         page.locator(".bd-grid").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         groups = page.evaluate("D20_DATA.connections[0].g")
         for g in groups:
             for w in g["w"]:
@@ -92,7 +92,7 @@ def run_tests():
         # 3. The Mini (5x5 Crossword) — solve Fantasy High via keyboard
         page.goto(base + "#/mini/fh")
         page.locator(".cw-grid").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         grid_str = page.evaluate("D20_DATA.mini[0].g")
         for idx, ch in enumerate(grid_str):
             if ch == "#":
@@ -109,7 +109,7 @@ def run_tests():
         # 4. Strands of Fate — solve Fantasy High via tap-path
         page.goto(base + "#/strands/fh")
         page.locator(".tn-grid").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         strands_data = page.evaluate("D20_DATA.strands[0]")
         all_paths = [strands_data["s"]["p"]] + [w["p"] for w in strands_data["w"]]
         for path in all_paths:
@@ -126,7 +126,7 @@ def run_tests():
         # 5. Box of Doom (Letter Boxed) — solve Fantasy High with 2-word solution
         page.goto(base + "#/boxofdoom/fh")
         page.locator(".bx-box").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         sol = page.evaluate("D20_DATA.boxofdoom[0].sol")
         for ch in sol[0]:
             page.keyboard.press(ch)
@@ -143,7 +143,7 @@ def run_tests():
         # 6. The Dome (11x11 Crossword) — test typing + Reveal Grid to complete
         page.goto(base + "#/dome/fh")
         page.locator(".cw-grid").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         # Open Check & Reveal menu -> Reveal Grid -> confirm
         page.locator('.tools button[aria-label="Check and reveal"]').click()
         page.locator(".sheet.on .help-grid button", has_text="Grid").nth(1).click()
@@ -156,7 +156,7 @@ def run_tests():
         # 7. Um, Actually... — answer all 5 Fantasy High questions perfectly
         page.goto(base + "#/umactually/fh")
         page.locator(".um-card").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         um_qs = page.evaluate("D20_DATA.umactually[0].q")
         for qi, q in enumerate(um_qs):
             page.locator(".um-opt").nth(q["a"]).click()
@@ -172,7 +172,7 @@ def run_tests():
         # 8. Quote the Dome — answer all 5 Fantasy High quotes perfectly
         page.goto(base + "#/quotes/fh")
         page.locator(".qt-card").wait_for(state="visible", timeout=5000)
-        close_help_if_open(page)
+        close_first_visit_help(page)
         qt_qs = page.evaluate("D20_DATA.quotes[0].q")
         for qi, q in enumerate(qt_qs):
             page.locator(".um-opt").nth(q["a"]).click()
@@ -217,7 +217,7 @@ def run_tests():
             mp.goto(base + route)
             mp.locator(sel).first.wait_for(state="visible", timeout=5000)
             if route:
-                close_help_if_open(mp)
+                close_first_visit_help(mp)
             overflow = mp.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth")
             assert overflow <= 1, f"Mobile horizontal overflow ({overflow}px) on route {route}"
         print("PASS: Mobile 390x844 viewport has zero horizontal overflow across hub + all 8 games")
