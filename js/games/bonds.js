@@ -24,14 +24,19 @@
       const bClear = el('button.btn.ghost.small', { text: 'Clear', onclick: () => { sel = []; draw(); } });
       const bGo = el('button.btn.small', { text: 'Submit', onclick: submit });
       ctx.root.append(el('p.clue-line', { text: ctx.level.icon + ' Find four groups of four' }), el('div.stage.bd-stage', {}, solvedBox, grid), lives, el('div.row-btns.hide-done.bd-btns', {}, bShuffle, bClear, bGo));
-      const size = w => { const longest = Math.max(...w.split(/[\s-]/).map(x => x.length)); return longest > 12 ? .58 : longest > 10 ? .66 : longest > 8 ? .76 : longest > 6 ? .88 : 1.02; };
+      // Scale each tile so its longest word fits on one line: a phone tile has room for about 4.7em.
+      const pen = document.createElement('canvas').getContext('2d'), ROOM = 4.7, SMALLEST = .5;
+      const ems = w => { pen.font = '700 100px ' + getComputedStyle(document.body).fontFamily; return Math.max(...w.replace(/-/g, '- ').split(/[ \u00AD]/).map(x => pen.measureText(x).width)) / 100; };
+      const size = w => Math.max(SMALLEST, Math.min(1.02, ROOM / ems(w))).toFixed(2);
+      // A word still too wide at the smallest size gets a soft hyphen in the middle instead of breaking anywhere.
+      const label = w => w.split(' ').map(x => ems(x) * SMALLEST > ROOM ? x.slice(0, x.length >> 1) + '\u00AD' + x.slice(x.length >> 1) : x).join(' ');
 
       function draw() {
         solvedBox.innerHTML = '';
         S.solved.forEach(g => solvedBox.append(el('div.bd-group', { 'data-g': g }, el('b', { text: D20.typo(G[g].n) }), el('span', { text: G[g].w.join(', ') }))));
         grid.innerHTML = '';
         S.order.filter(i => !S.solved.includes(i >> 2)).forEach(i => grid.append(el('button.bd-t', {
-          'data-i': i, 'aria-pressed': String(sel.includes(i)), style: '--fs:' + size(word(i)), text: word(i), onclick: () => tap(i)
+          'data-i': i, 'aria-pressed': String(sel.includes(i)), style: '--fs:' + size(label(word(i))), text: label(word(i)), onclick: () => tap(i)
         })));
         grid.hidden = S.solved.length === 4; paint();
       }
@@ -99,8 +104,9 @@
         D20.putSave('bonds', s => { s.done[ctx.level.id] = s.done[ctx.level.id] || { m: wrongs(), at: Date.now() }; });
       }
       draw(); if (S.over) ctx.doneBar(null, { next: 'Next season' });
+      if (document.fonts && document.fonts.status !== 'loaded') document.fonts.ready.then(() => { if (!dead && !busy) draw(); });
       return {
-        onKey(k) { if (k === 'ENTER') submit(); else if (k === 'BACK') { sel.pop(); paint(); } else return false; },
+        onKey(k) { if (S.over) return false; if (k === 'ENTER') submit(); else if (k === 'BACK') { sel.pop(); paint(); } else return false; },
         destroy() { dead = true; }
       };
     }

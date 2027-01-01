@@ -51,7 +51,7 @@
           b.dataset.k = S.h >= 0 && S.hs > 1 && hs.has(i) && !owner[i] ? words[S.h].p.indexOf(i) + 1 : '';
         });
         const have = Math.floor(S.x.length / 3) - S.used, part = have > 0 ? 3 : S.x.length % 3;
-        hintBtn.disabled = have < 1 || !!S.over;
+        hintBtn.disabled = have < 1 || !!S.over || !canHint();
         hintBtn.querySelector('i').style.width = part / 3 * 100 + '%';
         hintBtn.querySelector('span').textContent = have > 1 ? 'Hint ×' + have : 'Hint';
         count.innerHTML = '<b>' + S.f.length + '</b> of <b>' + words.length + '</b> found' + (S.f.includes(0) ? '' : ', Spangram hidden');
@@ -88,12 +88,18 @@
         else { say('Not in the word list', 'no'); grid.classList.remove('shake'); void grid.offsetWidth; grid.classList.add('shake'); }
         draw();
       }
+      // Words a fresh hint could go to: never one already fully revealed, and the Spangram only once no theme word is left.
+      function hintable() {
+        const open = words.map((_, i) => i).filter(i => !S.f.includes(i) && !(i === S.h && S.hs > 1)), theme = open.filter(i => i);
+        return theme.length ? theme : open;
+      }
+      function canHint() { return (S.h >= 0 && S.hs === 1) || hintable().length > 0; }
       function hint() {
-        if (Math.floor(S.x.length / 3) - S.used < 1 || S.over) return;
+        if (Math.floor(S.x.length / 3) - S.used < 1 || S.over || !canHint()) return;
         S.used++;
         if (S.h >= 0 && S.hs === 1) { S.hs = 2; S.log.push('i'); }
         else {
-          const open = words.map((_, i) => i).filter(i => !S.f.includes(i) && (i || S.f.length === words.length - 1));
+          const open = hintable();
           S.h = open[Math.floor(Math.random() * open.length)]; S.hs = 1; S.log.push('i');
         }
         ctx.save(S); path = []; draw();

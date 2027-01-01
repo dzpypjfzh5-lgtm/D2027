@@ -22,7 +22,9 @@
     }
     const all = slots.a.concat(slots.d);
     const blank = () => ({ v: [...g].map(c => c === '#' ? '#' : '.').join(''), rev: [], bad: [], help: 0, over: '' });
-    let S = ctx.saved && ctx.saved.v && ctx.saved.v.length === N ? Object.assign(blank(), ctx.saved) : blank(), cell = 0, dir = 'a', warned = false, away = false;
+    // Ignore a save whose black squares don't match: it belongs to an older version of this grid.
+    const fits = s => s && typeof s.v === 'string' && s.v.length === N && [...s.v].every((c, i) => (c === '#') === block(i)) && (!s.over || s.v === g);
+    let S = fits(ctx.saved) ? Object.assign(blank(), ctx.saved) : blank(), cell = 0, dir = 'a', warned = false, away = false;
     const val = i => S.v[i] === '.' ? '' : S.v[i];
     const put = (i, c) => { S.v = S.v.slice(0, i) + (c || '.') + S.v.slice(i + 1); S.bad = S.bad.filter(x => x !== i); };
     const slotAt = (i, d) => (d === 'a' ? inA : inD)[i];
@@ -138,7 +140,7 @@
       D20.toast(!f.length ? (list.length === 1 ? 'That square is empty' : 'Nothing to check yet') : bad.length ? bad.length + (bad.length === 1 ? ' letter is' : ' letters are') + ' wrong' : 'All correct so far!');
     }
     function reveal(list) {
-      list.filter(i => val(i) !== g[i]).forEach(i => { put(i, g[i]); S.rev.push(i); });
+      list.filter(i => val(i) !== g[i]).forEach(i => { put(i, g[i]); if (!S.rev.includes(i)) S.rev.push(i); });
       S.help++; ctx.save(S); if (!test()) draw();
     }
     function helpMenu() {
